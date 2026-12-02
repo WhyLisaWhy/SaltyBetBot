@@ -926005,5 +926005,140 @@
     "sum": 137832412,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 29270
+    },
+    "date": 1796203127983,
+    "duration": 120001,
+    "left": {
+      "bet_amount": 745068,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Maleficent",
+      "normal_bettors": 17,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2198664,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 8,
+      "name": "Azazel",
+      "normal_bettors": 29,
+      "win_streak": 2
+    },
+    "sum": 137841580,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 3865
+    },
+    "date": 1796203332181,
+    "duration": 144201,
+    "left": {
+      "bet_amount": 650496,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 3,
+      "name": "Enya",
+      "normal_bettors": 26,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1910722,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 8,
+      "name": "Zagi",
+      "normal_bettors": 19,
+      "win_streak": 0
+    },
+    "sum": 137812310,
+    "tier": "P",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 28978
+    },
+    "date": 1796203492181,
+    "duration": 103999,
+    "left": {
+      "bet_amount": 1251201,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Rouga zanma",
+      "normal_bettors": 10,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2126556,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 10,
+      "name": "Belmod",
+      "normal_bettors": 32,
+      "win_streak": 3
+    },
+    "sum": 137823596,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 35860
+    },
+    "date": 1796203638381,
+    "duration": 85997,
+    "left": {
+      "bet_amount": 704444,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 2,
+      "name": "Elecman mvc",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1682225,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 10,
+      "name": "Jade",
+      "normal_bettors": 23,
+      "win_streak": -3
+    },
+    "sum": 137794618,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 383
+    },
+    "date": 1796203773982,
+    "duration": 75600,
+    "left": {
+      "bet_amount": 6915241,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 13,
+      "name": "Soul ninja mk2",
+      "normal_bettors": 28,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 773714,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 2,
+      "name": "Lanky kong",
+      "normal_bettors": 14,
+      "win_streak": -11
+    },
+    "sum": 137758758,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
