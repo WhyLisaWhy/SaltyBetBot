@@ -923440,5 +923440,113 @@
     "sum": 2474,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 26596
+    },
+    "date": 1796186847178,
+    "duration": 166199,
+    "left": {
+      "bet_amount": 1907106,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 8,
+      "name": "Victor von gerdenheim",
+      "normal_bettors": 33,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1166010,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Saizo",
+      "normal_bettors": 13,
+      "win_streak": -2
+    },
+    "sum": 137393653,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1796187023179,
+    "duration": 116003,
+    "left": {
+      "bet_amount": 1816260,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 9,
+      "name": "Pikkon",
+      "normal_bettors": 23,
+      "win_streak": -14
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2457299,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Carl clover",
+      "normal_bettors": 25,
+      "win_streak": -4
+    },
+    "sum": 137409691,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 12781
+    },
+    "date": 1796187217376,
+    "duration": 135996,
+    "left": {
+      "bet_amount": 1873621,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 10,
+      "name": "Mk-paragus",
+      "normal_bettors": 27,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1325612,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Heavyweight champion balrog",
+      "normal_bettors": 20,
+      "win_streak": 3
+    },
+    "sum": 137409690,
+    "tier": "X",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 26973
+    },
+    "date": 1796187367581,
+    "duration": 90200,
+    "left": {
+      "bet_amount": 2503095,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 8,
+      "name": "Roy fe",
+      "normal_bettors": 24,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1366451,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Puppet yukino",
+      "normal_bettors": 20,
+      "win_streak": -1
+    },
+    "sum": 137418672,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
