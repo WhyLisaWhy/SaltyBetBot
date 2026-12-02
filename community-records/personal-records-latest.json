@@ -932188,5 +932188,140 @@
     "sum": 137406276,
     "tier": "P",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 16633
+    },
+    "date": 1796248828187,
+    "duration": 120208,
+    "left": {
+      "bet_amount": 489537,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Ryu sf3",
+      "normal_bettors": 8,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3776169,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 14,
+      "name": "Mech-hisui EX",
+      "normal_bettors": 24,
+      "win_streak": 2
+    },
+    "sum": 137401433,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 16351
+    },
+    "date": 1796249024182,
+    "duration": 136002,
+    "left": {
+      "bet_amount": 896657,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 3,
+      "name": "Super soldier",
+      "normal_bettors": 11,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2573464,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 11,
+      "name": "Metabee EX6",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "sum": 137403580,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 2689
+    },
+    "date": 1796249160380,
+    "duration": 80001,
+    "left": {
+      "bet_amount": 773820,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 4,
+      "name": "Grand dad",
+      "normal_bettors": 14,
+      "win_streak": -6
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3209201,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Green lantern lucario",
+      "normal_bettors": 15,
+      "win_streak": -3
+    },
+    "sum": 137387229,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 21547
+    },
+    "date": 1796249322782,
+    "duration": 108402,
+    "left": {
+      "bet_amount": 2203596,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 6,
+      "name": "Erisnomia",
+      "normal_bettors": 23,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1272600,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Perfecti ex",
+      "normal_bettors": 8,
+      "win_streak": 1
+    },
+    "sum": 137398343,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1796249814980,
+    "duration": 220200,
+    "left": {
+      "bet_amount": 130694,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 14,
+      "name": "Bridget",
+      "normal_bettors": 35,
+      "win_streak": 7
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 27107,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 2,
+      "name": "Bloody",
+      "normal_bettors": 14,
+      "win_streak": 3
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
