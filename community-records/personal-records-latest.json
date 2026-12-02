@@ -927760,5 +927760,113 @@
     "sum": 137673582,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 38805
+    },
+    "date": 1796217655382,
+    "duration": 100003,
+    "left": {
+      "bet_amount": 1309582,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Youmu konpaku EX",
+      "normal_bettors": 16,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1659828,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 7,
+      "name": "Atomic r chelnov",
+      "normal_bettors": 29,
+      "win_streak": -1
+    },
+    "sum": 137632013,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 23365
+    },
+    "date": 1796217839379,
+    "duration": 129998,
+    "left": {
+      "bet_amount": 2175513,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 13,
+      "name": "Ss3youmu",
+      "normal_bettors": 31,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1073617,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 3,
+      "name": "Lion",
+      "normal_bettors": 12,
+      "win_streak": -2
+    },
+    "sum": 137661931,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 19671
+    },
+    "date": 1796218045578,
+    "duration": 139999,
+    "left": {
+      "bet_amount": 2170335,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Cheap evil ryu",
+      "normal_bettors": 23,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1458737,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 8,
+      "name": "Luigi ssbb",
+      "normal_bettors": 24,
+      "win_streak": 7
+    },
+    "sum": 137673340,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1796218181779,
+    "duration": 79998,
+    "left": {
+      "bet_amount": 10941784,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 9,
+      "name": "Faydal",
+      "normal_bettors": 19,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1201304,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 6,
+      "name": "Queen beryl",
+      "normal_bettors": 28,
+      "win_streak": 1
+    },
+    "sum": 137686443,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
