@@ -926491,5 +926491,59 @@
     "sum": 2483,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 4477
+    },
+    "date": 1796207799583,
+    "duration": 226203,
+    "left": {
+      "bet_amount": 435020,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Leo-o",
+      "normal_bettors": 16,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 406198,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 14,
+      "name": "Hanzou hattori",
+      "normal_bettors": 35,
+      "win_streak": 4
+    },
+    "sum": 4477,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 8615
+    },
+    "date": 1796208080582,
+    "duration": 221002,
+    "left": {
+      "bet_amount": 681903,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 20,
+      "name": "Robo-ky EX",
+      "normal_bettors": 33,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 290339,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Leo-o",
+      "normal_bettors": 16,
+      "win_streak": 2
+    },
+    "sum": 8615,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
