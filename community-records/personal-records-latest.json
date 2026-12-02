@@ -932080,5 +932080,113 @@
     "sum": 137451688,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 20898
+    },
+    "date": 1796248167580,
+    "duration": 120001,
+    "left": {
+      "bet_amount": 809250,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Alice smt",
+      "normal_bettors": 10,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1472439,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 8,
+      "name": "Nakoruru ex EX3",
+      "normal_bettors": 18,
+      "win_streak": -2
+    },
+    "sum": 137416809,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 18083
+    },
+    "date": 1796248327780,
+    "duration": 104199,
+    "left": {
+      "bet_amount": 3002925,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 12,
+      "name": "Sasuke uchiha",
+      "normal_bettors": 19,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1192400,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Solid snake EX",
+      "normal_bettors": 12,
+      "win_streak": 1
+    },
+    "sum": 137395911,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 3581
+    },
+    "date": 1796248523781,
+    "duration": 130004,
+    "left": {
+      "bet_amount": 1138884,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 6,
+      "name": "Sailor mercury EX2",
+      "normal_bettors": 18,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1260344,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Richter belmont",
+      "normal_bettors": 10,
+      "win_streak": 3
+    },
+    "sum": 137403049,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 4843
+    },
+    "date": 1796248647977,
+    "duration": 69948,
+    "left": {
+      "bet_amount": 5918889,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 11,
+      "name": "Manjimaru EX3",
+      "normal_bettors": 25,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 462763,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 2,
+      "name": "Agumon",
+      "normal_bettors": 6,
+      "win_streak": 0
+    },
+    "sum": 137406276,
+    "tier": "P",
+    "winner": "Left"
   }
 ]
