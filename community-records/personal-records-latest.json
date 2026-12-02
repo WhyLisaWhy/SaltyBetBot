@@ -923170,5 +923170,113 @@
     "sum": 2261,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 2520
+    },
+    "date": 1796183380393,
+    "duration": 160013,
+    "left": {
+      "bet_amount": 287825,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 10,
+      "name": "Dragon",
+      "normal_bettors": 33,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 105982,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Tails",
+      "normal_bettors": 32,
+      "win_streak": -7
+    },
+    "sum": 2520,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 3440
+    },
+    "date": 1796183596580,
+    "duration": 160202,
+    "left": {
+      "bet_amount": 52109,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 0,
+      "name": "Pocket sol badguy",
+      "normal_bettors": 22,
+      "win_streak": -3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 360866,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 14,
+      "name": "Headdy",
+      "normal_bettors": 36,
+      "win_streak": -1
+    },
+    "sum": 3440,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 3933
+    },
+    "date": 1796183756779,
+    "duration": 104200,
+    "left": {
+      "bet_amount": 437915,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 14,
+      "name": "Sakura kinomoto",
+      "normal_bettors": 39,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 51539,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "War",
+      "normal_bettors": 22,
+      "win_streak": -8
+    },
+    "sum": 3933,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 4392
+    },
+    "date": 1796184036982,
+    "duration": 220202,
+    "left": {
+      "bet_amount": 113547,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Benten",
+      "normal_bettors": 27,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 417713,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 12,
+      "name": "Amano fs",
+      "normal_bettors": 34,
+      "win_streak": 3
+    },
+    "sum": 4392,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
