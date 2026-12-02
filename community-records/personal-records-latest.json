@@ -931162,5 +931162,113 @@
     "sum": 137517431,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 20567
+    },
+    "date": 1796241908603,
+    "duration": 110022,
+    "left": {
+      "bet_amount": 7712432,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 13,
+      "name": "Lin EX3",
+      "normal_bettors": 36,
+      "win_streak": 9
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 627048,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 3,
+      "name": "Thin nen",
+      "normal_bettors": 10,
+      "win_streak": -6
+    },
+    "sum": 137478299,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 28167
+    },
+    "date": 1796242092781,
+    "duration": 124153,
+    "left": {
+      "bet_amount": 1919811,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 9,
+      "name": "Honoka",
+      "normal_bettors": 27,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1073397,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Barbarccia",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "sum": 137479967,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 15117
+    },
+    "date": 1796242242780,
+    "duration": 90003,
+    "left": {
+      "bet_amount": 564650,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 2,
+      "name": "Lucy diclonius",
+      "normal_bettors": 8,
+      "win_streak": -6
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 5028031,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 13,
+      "name": "Powered ciel",
+      "normal_bettors": 39,
+      "win_streak": -1
+    },
+    "sum": 137451800,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 31188
+    },
+    "date": 1796242464979,
+    "duration": 166198,
+    "left": {
+      "bet_amount": 868720,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Duran",
+      "normal_bettors": 9,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1599392,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 7,
+      "name": "Jyuzumaru",
+      "normal_bettors": 32,
+      "win_streak": -1
+    },
+    "sum": 137453493,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
