@@ -925600,5 +925600,113 @@
     "sum": 137904855,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 10779
+    },
+    "date": 1796200527981,
+    "duration": 104200,
+    "left": {
+      "bet_amount": 801802,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Sakagami tomoyo",
+      "normal_bettors": 12,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2112778,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 8,
+      "name": "Mevella",
+      "normal_bettors": 31,
+      "win_streak": 4
+    },
+    "sum": 137930960,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 19588
+    },
+    "date": 1796200757983,
+    "duration": 163979,
+    "left": {
+      "bet_amount": 2006188,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 10,
+      "name": "Tomoe mami",
+      "normal_bettors": 26,
+      "win_streak": 4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1000919,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Wonder Woman Reloaded",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "sum": 137920181,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 21908
+    },
+    "date": 1796200968180,
+    "duration": 153999,
+    "left": {
+      "bet_amount": 990958,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Mad grinder",
+      "normal_bettors": 14,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1647601,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 8,
+      "name": "Maxim kischine",
+      "normal_bettors": 28,
+      "win_streak": -3
+    },
+    "sum": 137900593,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1796201118404,
+    "duration": 90022,
+    "left": {
+      "bet_amount": 597874,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Kunoichi roll",
+      "normal_bettors": 8,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 7424954,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 13,
+      "name": "Alpha candy",
+      "normal_bettors": 36,
+      "win_streak": -1
+    },
+    "sum": 137878685,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
