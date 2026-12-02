@@ -923062,5 +923062,113 @@
     "sum": 1550,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1948
+    },
+    "date": 1796182435579,
+    "duration": 366202,
+    "left": {
+      "bet_amount": 162328,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 15,
+      "name": "Amano fs",
+      "normal_bettors": 36,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 57073,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "More suave dude",
+      "normal_bettors": 24,
+      "win_streak": 3
+    },
+    "sum": 1948,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 2625
+    },
+    "date": 1796182695778,
+    "duration": 199998,
+    "left": {
+      "bet_amount": 135545,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 9,
+      "name": "Stern",
+      "normal_bettors": 31,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 111181,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Aqua",
+      "normal_bettors": 30,
+      "win_streak": 1
+    },
+    "sum": 2625,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1796182909981,
+    "duration": 159972,
+    "left": {
+      "bet_amount": 100531,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Chunli_a",
+      "normal_bettors": 23,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 217647,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 12,
+      "name": "Zero Marrow",
+      "normal_bettors": 39,
+      "win_streak": 7
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 2261
+    },
+    "date": 1796183166180,
+    "duration": 195992,
+    "left": {
+      "bet_amount": 37417,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 1,
+      "name": "Rock EX3",
+      "normal_bettors": 18,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 324522,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 14,
+      "name": "Tiria",
+      "normal_bettors": 44,
+      "win_streak": -1
+    },
+    "sum": 2261,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
