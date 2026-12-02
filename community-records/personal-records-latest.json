@@ -930325,5 +930325,113 @@
     "sum": 137658709,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 25604
+    },
+    "date": 1796236440181,
+    "duration": 109999,
+    "left": {
+      "bet_amount": 1402900,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Absolute_white_len",
+      "normal_bettors": 16,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1153775,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 8,
+      "name": "Orochi ioro",
+      "normal_bettors": 26,
+      "win_streak": -1
+    },
+    "sum": 137682883,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 19364
+    },
+    "date": 1796236620377,
+    "duration": 125994,
+    "left": {
+      "bet_amount": 2487428,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 11,
+      "name": "Sayia-f",
+      "normal_bettors": 31,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1327521,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Cook kawasaki",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "sum": 137703563,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 3369
+    },
+    "date": 1796236830581,
+    "duration": 150203,
+    "left": {
+      "bet_amount": 767539,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 3,
+      "name": "Aokiji kuzan",
+      "normal_bettors": 14,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2485935,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 9,
+      "name": "Pinocchio skinfaxi",
+      "normal_bettors": 26,
+      "win_streak": 1
+    },
+    "sum": 137684199,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 28936
+    },
+    "date": 1796237020580,
+    "duration": 136002,
+    "left": {
+      "bet_amount": 1575650,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 7,
+      "name": "Copy marisa",
+      "normal_bettors": 28,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1660782,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Saya EX",
+      "normal_bettors": 18,
+      "win_streak": -1
+    },
+    "sum": 137680830,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
