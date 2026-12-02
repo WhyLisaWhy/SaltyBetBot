@@ -929110,5 +929110,86 @@
     "sum": 137596964,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 10060
+    },
+    "date": 1796226574380,
+    "duration": 80002,
+    "left": {
+      "bet_amount": 2768577,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 13,
+      "name": "Vergil umvc3",
+      "normal_bettors": 32,
+      "win_streak": 4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1129601,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 2,
+      "name": "Kamen rider amazon alpha",
+      "normal_bettors": 14,
+      "win_streak": -2
+    },
+    "sum": 137566409,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 10750
+    },
+    "date": 1796226758579,
+    "duration": 129999,
+    "left": {
+      "bet_amount": 850704,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Gotenks ssj EX",
+      "normal_bettors": 11,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2384884,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 11,
+      "name": "Garjian's el fuerte",
+      "normal_bettors": 32,
+      "win_streak": 5
+    },
+    "sum": 137570499,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 27188
+    },
+    "date": 1796226948781,
+    "duration": 130201,
+    "left": {
+      "bet_amount": 2200043,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 9,
+      "name": "Order-ky",
+      "normal_bettors": 23,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1094668,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Bc-sakura",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "sum": 137574317,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
