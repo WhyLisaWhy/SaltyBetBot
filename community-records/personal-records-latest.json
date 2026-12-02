@@ -926383,5 +926383,113 @@
     "sum": 5070,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 7102
+    },
+    "date": 1796206692780,
+    "duration": 240200,
+    "left": {
+      "bet_amount": 546533,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 12,
+      "name": "Robo-ky EX",
+      "normal_bettors": 38,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 45922,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Momomeno",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "sum": 7102,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 7692
+    },
+    "date": 1796206902982,
+    "duration": 154200,
+    "left": {
+      "bet_amount": 567399,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 10,
+      "name": "Dante M",
+      "normal_bettors": 38,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 102217,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 12,
+      "name": "Leo-o",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "sum": 7692,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1796207203180,
+    "duration": 240199,
+    "left": {
+      "bet_amount": 287960,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 11,
+      "name": "Hanzou hattori",
+      "normal_bettors": 36,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 174104,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Saiyaman",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 2483
+    },
+    "date": 1796207513380,
+    "duration": 250200,
+    "left": {
+      "bet_amount": 339159,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Nrvnqsr chaos aa",
+      "normal_bettors": 20,
+      "win_streak": 6
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 419992,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 12,
+      "name": "Robo-ky EX",
+      "normal_bettors": 30,
+      "win_streak": 3
+    },
+    "sum": 2483,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
