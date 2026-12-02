@@ -931432,5 +931432,140 @@
     "sum": 137478340,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 8091
+    },
+    "date": 1796243671996,
+    "duration": 126015,
+    "left": {
+      "bet_amount": 2099143,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 10,
+      "name": "Hihumi",
+      "normal_bettors": 29,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 811019,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 2,
+      "name": "Uminin",
+      "normal_bettors": 15,
+      "win_streak": -3
+    },
+    "sum": 137478633,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 17338
+    },
+    "date": 1796243902181,
+    "duration": 172204,
+    "left": {
+      "bet_amount": 1527980,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 7,
+      "name": "Kibanohara ethica",
+      "normal_bettors": 24,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2082101,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 7,
+      "name": "Zako-dan",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "sum": 137481748,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 11427
+    },
+    "date": 1796244132381,
+    "duration": 180200,
+    "left": {
+      "bet_amount": 552397,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Ayu&misuzu&mizuka",
+      "normal_bettors": 11,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3726985,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 10,
+      "name": "A-yuki",
+      "normal_bettors": 36,
+      "win_streak": -1
+    },
+    "sum": 137464410,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 8129
+    },
+    "date": 1796244278377,
+    "duration": 85987,
+    "left": {
+      "bet_amount": 9401632,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 10,
+      "name": "Yuyuko saigyouji",
+      "normal_bettors": 33,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 681910,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 3,
+      "name": "Quicksilver",
+      "normal_bettors": 13,
+      "win_streak": -14
+    },
+    "sum": 137466099,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 10374
+    },
+    "date": 1796244446578,
+    "duration": 109984,
+    "left": {
+      "bet_amount": 780671,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 3,
+      "name": "Goku el dios excelente",
+      "normal_bettors": 10,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3593136,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 12,
+      "name": "K'_sv",
+      "normal_bettors": 33,
+      "win_streak": -1
+    },
+    "sum": 137466689,
+    "tier": "X",
+    "winner": "Right"
   }
 ]
