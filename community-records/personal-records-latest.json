@@ -932323,5 +932323,113 @@
     "sum": 1550,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1868
+    },
+    "date": 1796250091180,
+    "duration": 216198,
+    "left": {
+      "bet_amount": 138699,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 14,
+      "name": "Ultraman gaia_a",
+      "normal_bettors": 29,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 20485,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 2,
+      "name": "True power sol",
+      "normal_bettors": 12,
+      "win_streak": 1
+    },
+    "sum": 1868,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1796250275178,
+    "duration": 129999,
+    "left": {
+      "bet_amount": 59109,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Michael jackson",
+      "normal_bettors": 13,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 129210,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 11,
+      "name": "Doomsday",
+      "normal_bettors": 30,
+      "win_streak": 6
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 4852
+    },
+    "date": 1796250373379,
+    "duration": 41997,
+    "left": {
+      "bet_amount": 214333,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 12,
+      "name": "Shishioh-kofm",
+      "normal_bettors": 34,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 37100,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 2,
+      "name": "Mettaton neo",
+      "normal_bettors": 12,
+      "win_streak": -14
+    },
+    "sum": 4852,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 5674
+    },
+    "date": 1796250621579,
+    "duration": 190197,
+    "left": {
+      "bet_amount": 73739,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Galacta knight",
+      "normal_bettors": 21,
+      "win_streak": -4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 212827,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 12,
+      "name": "Blanka mvc",
+      "normal_bettors": 30,
+      "win_streak": 1
+    },
+    "sum": 5674,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
