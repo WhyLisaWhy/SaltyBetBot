@@ -932674,5 +932674,32 @@
     "sum": 6709,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1796253524780,
+    "duration": 333203,
+    "left": {
+      "bet_amount": 321759,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 17,
+      "name": "Ultraman gaia_a",
+      "normal_bettors": 29,
+      "win_streak": 6
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 366345,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Pocket Ken",
+      "normal_bettors": 14,
+      "win_streak": 2
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
