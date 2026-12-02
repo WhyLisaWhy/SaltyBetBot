@@ -923278,5 +923278,86 @@
     "sum": 4392,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 5574
+    },
+    "date": 1796184313179,
+    "duration": 216199,
+    "left": {
+      "bet_amount": 99940,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Stern",
+      "normal_bettors": 16,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 480513,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 11,
+      "name": "Zero Marrow",
+      "normal_bettors": 46,
+      "win_streak": 8
+    },
+    "sum": 5574,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 6721
+    },
+    "date": 1796184577376,
+    "duration": 210197,
+    "left": {
+      "bet_amount": 525598,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 14,
+      "name": "Tiria",
+      "normal_bettors": 43,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 108446,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Dragon",
+      "normal_bettors": 21,
+      "win_streak": 4
+    },
+    "sum": 6721,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 8091
+    },
+    "date": 1796184883581,
+    "duration": 250200,
+    "left": {
+      "bet_amount": 139313,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 14,
+      "name": "Headdy",
+      "normal_bettors": 22,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 549062,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 9,
+      "name": "Sakura kinomoto",
+      "normal_bettors": 41,
+      "win_streak": 3
+    },
+    "sum": 8091,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
