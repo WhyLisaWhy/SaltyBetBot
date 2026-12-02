@@ -928705,5 +928705,140 @@
     "sum": 137580217,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 37984
+    },
+    "date": 1796223810179,
+    "duration": 200200,
+    "left": {
+      "bet_amount": 2463561,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 12,
+      "name": "A_nayuki",
+      "normal_bettors": 30,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1420029,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Evil ken",
+      "normal_bettors": 15,
+      "win_streak": -3
+    },
+    "sum": 137553326,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 18855
+    },
+    "date": 1796224014386,
+    "duration": 144208,
+    "left": {
+      "bet_amount": 1083282,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "D4 griffon",
+      "normal_bettors": 12,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1603933,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 9,
+      "name": "Zatracenie",
+      "normal_bettors": 30,
+      "win_streak": 2
+    },
+    "sum": 137515342,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 22986
+    },
+    "date": 1796224170577,
+    "duration": 96199,
+    "left": {
+      "bet_amount": 1350547,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 7,
+      "name": "Rugal bernstein",
+      "normal_bettors": 24,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1660150,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Masaru_takahara",
+      "normal_bettors": 20,
+      "win_streak": -2
+    },
+    "sum": 137527929,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 21946
+    },
+    "date": 1796224354580,
+    "duration": 124001,
+    "left": {
+      "bet_amount": 1394674,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 8,
+      "name": "Momo-kirby",
+      "normal_bettors": 19,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1107365,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 4,
+      "name": "Zako-dan",
+      "normal_bettors": 21,
+      "win_streak": 1
+    },
+    "sum": 137546373,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 494
+    },
+    "date": 1796224536783,
+    "duration": 126201,
+    "left": {
+      "bet_amount": 977854,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Maxima XIII",
+      "normal_bettors": 10,
+      "win_streak": -5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4327489,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 9,
+      "name": "Kingpin",
+      "normal_bettors": 34,
+      "win_streak": 0
+    },
+    "sum": 137563529,
+    "tier": "P",
+    "winner": "Right"
   }
 ]
