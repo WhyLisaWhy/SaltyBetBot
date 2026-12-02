@@ -929299,5 +929299,86 @@
     "sum": 2828,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 3921
+    },
+    "date": 1796228377781,
+    "duration": 282205,
+    "left": {
+      "bet_amount": 122076,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Goenitz EX3",
+      "normal_bettors": 18,
+      "win_streak": -4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 236176,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 11,
+      "name": "New kiwami",
+      "normal_bettors": 37,
+      "win_streak": -3
+    },
+    "sum": 3921,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 5915
+    },
+    "date": 1796228617996,
+    "duration": 180019,
+    "left": {
+      "bet_amount": 159530,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 9,
+      "name": "Zabi",
+      "normal_bettors": 24,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 258041,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 9,
+      "name": "God bizarro",
+      "normal_bettors": 29,
+      "win_streak": -4
+    },
+    "sum": 5915,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1796228788180,
+    "duration": 109998,
+    "left": {
+      "bet_amount": 230591,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Dress cinderella mio EX7",
+      "normal_bettors": 26,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 315357,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 15,
+      "name": "Master juzo",
+      "normal_bettors": 29,
+      "win_streak": -1
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
