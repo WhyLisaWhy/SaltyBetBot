@@ -924871,5 +924871,113 @@
     "sum": 137919937,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 134
+    },
+    "date": 1796195926180,
+    "duration": 70002,
+    "left": {
+      "bet_amount": 633689,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 1,
+      "name": "Lanky kong",
+      "normal_bettors": 12,
+      "win_streak": -10
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 9353098,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 12,
+      "name": "Nikki chan",
+      "normal_bettors": 29,
+      "win_streak": -1
+    },
+    "sum": 137893500,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 25059
+    },
+    "date": 1796196046379,
+    "duration": 59990,
+    "left": {
+      "bet_amount": 1168124,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "International karateka",
+      "normal_bettors": 19,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1494984,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 7,
+      "name": "Sion_wrestling",
+      "normal_bettors": 23,
+      "win_streak": 2
+    },
+    "sum": 137893510,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1879
+    },
+    "date": 1796196250580,
+    "duration": 144198,
+    "left": {
+      "bet_amount": 847905,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 5,
+      "name": "Hoshi kage",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4717856,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Mega man mythos",
+      "normal_bettors": 27,
+      "win_streak": 2
+    },
+    "sum": 137868451,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 30781
+    },
+    "date": 1796196422578,
+    "duration": 105972,
+    "left": {
+      "bet_amount": 634166,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Nashu EX7",
+      "normal_bettors": 11,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 5315968,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 13,
+      "name": "Gonzales",
+      "normal_bettors": 34,
+      "win_streak": 6
+    },
+    "sum": 137866572,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
