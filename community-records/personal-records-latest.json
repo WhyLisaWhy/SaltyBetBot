@@ -931567,5 +931567,113 @@
     "sum": 137466689,
     "tier": "X",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1796244608783,
+    "duration": 102202,
+    "left": {
+      "bet_amount": 1942274,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 8,
+      "name": "Maou",
+      "normal_bettors": 28,
+      "win_streak": -14
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 6935090,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 6,
+      "name": "Poulet",
+      "normal_bettors": 22,
+      "win_streak": -4
+    },
+    "sum": 137456315,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1175
+    },
+    "date": 1796244802779,
+    "duration": 129996,
+    "left": {
+      "bet_amount": 4603231,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 10,
+      "name": "Mr2.bon kure",
+      "normal_bettors": 31,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 861417,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 2,
+      "name": "Steve austin",
+      "normal_bettors": 17,
+      "win_streak": -7
+    },
+    "sum": 137456314,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 17591
+    },
+    "date": 1796245012980,
+    "duration": 150000,
+    "left": {
+      "bet_amount": 2602544,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 9,
+      "name": "Waddledee EX3",
+      "normal_bettors": 29,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1178818,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 4,
+      "name": "Balrog EX4",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "sum": 137456534,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 3996
+    },
+    "date": 1796245159181,
+    "duration": 86202,
+    "left": {
+      "bet_amount": 813907,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Bloodtide",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 5705403,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 12,
+      "name": "Blue mary rb",
+      "normal_bettors": 34,
+      "win_streak": 9
+    },
+    "sum": 137464449,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
