@@ -922333,5 +922333,86 @@
     "sum": 137327745,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1796177185768,
+    "duration": 120197,
+    "left": {
+      "bet_amount": 962528,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 3,
+      "name": "King k. rool",
+      "normal_bettors": 12,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2686674,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 9,
+      "name": "Cyber akuma mvc",
+      "normal_bettors": 33,
+      "win_streak": 1
+    },
+    "sum": 137302770,
+    "tier": "P",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 33122
+    },
+    "date": 1796177445769,
+    "duration": 200001,
+    "left": {
+      "bet_amount": 2263938,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 9,
+      "name": "Priecia",
+      "normal_bettors": 30,
+      "win_streak": 6
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1319781,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Umbreon",
+      "normal_bettors": 18,
+      "win_streak": 2
+    },
+    "sum": 137302769,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 547
+    },
+    "date": 1796177651969,
+    "duration": 149997,
+    "left": {
+      "bet_amount": 1304774,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 4,
+      "name": "Kaede_hioh",
+      "normal_bettors": 27,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1766695,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Date masamune",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "sum": 137321800,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
