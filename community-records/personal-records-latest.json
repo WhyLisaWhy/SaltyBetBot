@@ -931810,5 +931810,113 @@
     "sum": 137411263,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 31727
+    },
+    "date": 1796246430181,
+    "duration": 196197,
+    "left": {
+      "bet_amount": 3479983,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 13,
+      "name": "Haku-len",
+      "normal_bettors": 33,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 765372,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 3,
+      "name": "Andromeda shun",
+      "normal_bettors": 13,
+      "win_streak": -5
+    },
+    "sum": 137414258,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 5357
+    },
+    "date": 1796246560379,
+    "duration": 70198,
+    "left": {
+      "bet_amount": 6902886,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 14,
+      "name": "Juggernaut f",
+      "normal_bettors": 36,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 637069,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 3,
+      "name": "R-mai",
+      "normal_bettors": 10,
+      "win_streak": -13
+    },
+    "sum": 137421173,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1964
+    },
+    "date": 1796246760381,
+    "duration": 144002,
+    "left": {
+      "bet_amount": 7855814,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 10,
+      "name": "Dante",
+      "normal_bettors": 31,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 582799,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Akito(coh)",
+      "normal_bettors": 11,
+      "win_streak": -3
+    },
+    "sum": 137421668,
+    "tier": "P",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 30127
+    },
+    "date": 1796246910581,
+    "duration": 89996,
+    "left": {
+      "bet_amount": 903718,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 2,
+      "name": "Mallow smrpg",
+      "normal_bettors": 8,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2239327,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 12,
+      "name": "Washizu iwao",
+      "normal_bettors": 22,
+      "win_streak": 4
+    },
+    "sum": 137421814,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
