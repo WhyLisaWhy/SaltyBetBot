@@ -932593,5 +932593,86 @@
     "sum": 1550,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1922
+    },
+    "date": 1796252665180,
+    "duration": 350201,
+    "left": {
+      "bet_amount": 203380,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 12,
+      "name": "Morrongon",
+      "normal_bettors": 15,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 129008,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 10,
+      "name": "Pocket Ken",
+      "normal_bettors": 27,
+      "win_streak": 1
+    },
+    "sum": 1922,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 4908
+    },
+    "date": 1796252849380,
+    "duration": 124201,
+    "left": {
+      "bet_amount": 327976,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 16,
+      "name": "Ultraman gaia_a",
+      "normal_bettors": 30,
+      "win_streak": 5
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 122089,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Michael jackson",
+      "normal_bettors": 13,
+      "win_streak": 2
+    },
+    "sum": 4908,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 6709
+    },
+    "date": 1796253131581,
+    "duration": 222201,
+    "left": {
+      "bet_amount": 450414,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 21,
+      "name": "Blanka mvc",
+      "normal_bettors": 30,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 76319,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Pocket Ken",
+      "normal_bettors": 9,
+      "win_streak": 2
+    },
+    "sum": 6709,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
