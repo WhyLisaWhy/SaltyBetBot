@@ -926545,5 +926545,140 @@
     "sum": 8615,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 36599
+    },
+    "date": 1796209592979,
+    "duration": 130000,
+    "left": {
+      "bet_amount": 2572557,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 12,
+      "name": "Manifest yuki",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1027295,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Zeorymer",
+      "normal_bettors": 23,
+      "win_streak": 1
+    },
+    "sum": 137771037,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 988
+    },
+    "date": 1796209777181,
+    "duration": 124202,
+    "left": {
+      "bet_amount": 7386365,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 11,
+      "name": "Miyabi",
+      "normal_bettors": 29,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1286967,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Silvermoon",
+      "normal_bettors": 14,
+      "win_streak": 1
+    },
+    "sum": 137734438,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1796209949182,
+    "duration": 116001,
+    "left": {
+      "bet_amount": 485472,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 1,
+      "name": "Mestre kame",
+      "normal_bettors": 8,
+      "win_streak": -14
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4568675,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 12,
+      "name": "Queen beryl",
+      "normal_bettors": 32,
+      "win_streak": -14
+    },
+    "sum": 137733450,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 16010
+    },
+    "date": 1796210067385,
+    "duration": 60008,
+    "left": {
+      "bet_amount": 688888,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Zenia saturn",
+      "normal_bettors": 9,
+      "win_streak": -8
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2217561,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 9,
+      "name": "Hutari ha precure",
+      "normal_bettors": 31,
+      "win_streak": -2
+    },
+    "sum": 137733449,
+    "tier": "X",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 9749
+    },
+    "date": 1796210243582,
+    "duration": 110201,
+    "left": {
+      "bet_amount": 547019,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Ella",
+      "normal_bettors": 10,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 5102394,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 15,
+      "name": "Dhaos ND3",
+      "normal_bettors": 31,
+      "win_streak": -3
+    },
+    "sum": 137717439,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
