@@ -923359,5 +923359,59 @@
     "sum": 8091,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 10115
+    },
+    "date": 1796185239778,
+    "duration": 296200,
+    "left": {
+      "bet_amount": 175829,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 11,
+      "name": "Amano fs",
+      "normal_bettors": 21,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 650529,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 11,
+      "name": "Zero Marrow",
+      "normal_bettors": 42,
+      "win_streak": 9
+    },
+    "sum": 10115,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1796185429979,
+    "duration": 129974,
+    "left": {
+      "bet_amount": 341519,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 11,
+      "name": "Tiria",
+      "normal_bettors": 29,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 571656,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 13,
+      "name": "Sakura kinomoto",
+      "normal_bettors": 34,
+      "win_streak": 4
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
