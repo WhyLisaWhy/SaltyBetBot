@@ -929191,5 +929191,113 @@
     "sum": 137574317,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 28099
+    },
+    "date": 1796227089782,
+    "duration": 85001,
+    "left": {
+      "bet_amount": 808824,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Shen EX2",
+      "normal_bettors": 14,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3193555,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 8,
+      "name": "Zenon",
+      "normal_bettors": 28,
+      "win_streak": -1
+    },
+    "sum": 137627635,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1796227601181,
+    "duration": 236198,
+    "left": {
+      "bet_amount": 131791,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 14,
+      "name": "Omega rugal 98",
+      "normal_bettors": 36,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 53002,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Decarabia",
+      "normal_bettors": 20,
+      "win_streak": -2
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1796227795379,
+    "duration": 133999,
+    "left": {
+      "bet_amount": 150959,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 11,
+      "name": "A-rugal",
+      "normal_bettors": 42,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 125711,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Boss black battler",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 2828
+    },
+    "date": 1796228035661,
+    "duration": 174279,
+    "left": {
+      "bet_amount": 93354,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Mouri alice",
+      "normal_bettors": 18,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 238747,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 13,
+      "name": "Broken",
+      "normal_bettors": 38,
+      "win_streak": -2
+    },
+    "sum": 2828,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
