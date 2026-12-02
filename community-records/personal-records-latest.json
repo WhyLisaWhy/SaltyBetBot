@@ -926221,5 +926221,113 @@
     "sum": 2473,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 3119
+    },
+    "date": 1796204875381,
+    "duration": 130203,
+    "left": {
+      "bet_amount": 79953,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Geese ex xi",
+      "normal_bettors": 22,
+      "win_streak": -11
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 165813,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 8,
+      "name": "Momomeno",
+      "normal_bettors": 34,
+      "win_streak": -2
+    },
+    "sum": 3119,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 4596
+    },
+    "date": 1796205169578,
+    "duration": 240197,
+    "left": {
+      "bet_amount": 206627,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 10,
+      "name": "Ikkaku",
+      "normal_bettors": 32,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 102772,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Dante M",
+      "normal_bettors": 20,
+      "win_streak": 2
+    },
+    "sum": 4596,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1796205481850,
+    "duration": 256221,
+    "left": {
+      "bet_amount": 56902,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Leo-o",
+      "normal_bettors": 18,
+      "win_streak": -3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 335727,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 10,
+      "name": "Tenko-abab",
+      "normal_bettors": 36,
+      "win_streak": 2
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1796205821982,
+    "duration": 286202,
+    "left": {
+      "bet_amount": 337476,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 13,
+      "name": "Hanzou hattori",
+      "normal_bettors": 31,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 136668,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 1,
+      "name": "Assasincross",
+      "normal_bettors": 20,
+      "win_streak": -3
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
