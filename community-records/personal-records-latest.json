@@ -928462,5 +928462,113 @@
     "sum": 137558330,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 12225
+    },
+    "date": 1796222196981,
+    "duration": 190191,
+    "left": {
+      "bet_amount": 971015,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 1,
+      "name": "Iari",
+      "normal_bettors": 13,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3816912,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 16,
+      "name": "The moon",
+      "normal_bettors": 36,
+      "win_streak": 3
+    },
+    "sum": 137592383,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 35464
+    },
+    "date": 1796222393179,
+    "duration": 136199,
+    "left": {
+      "bet_amount": 2631328,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 14,
+      "name": "Tohru adachi",
+      "normal_bettors": 29,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1182611,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 2,
+      "name": "Nina",
+      "normal_bettors": 17,
+      "win_streak": -2
+    },
+    "sum": 137595484,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 23362
+    },
+    "date": 1796222597181,
+    "duration": 144000,
+    "left": {
+      "bet_amount": 673293,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 2,
+      "name": "Jin kisaragi",
+      "normal_bettors": 11,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2441896,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 13,
+      "name": "Mecha-king ghidorah",
+      "normal_bettors": 32,
+      "win_streak": -2
+    },
+    "sum": 137560020,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 22708
+    },
+    "date": 1796222723428,
+    "duration": 66049,
+    "left": {
+      "bet_amount": 876969,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 1,
+      "name": "Wonder woman revolutions",
+      "normal_bettors": 12,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2867100,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 15,
+      "name": "Nmori_yagami",
+      "normal_bettors": 36,
+      "win_streak": 2
+    },
+    "sum": 137536658,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
