@@ -928840,5 +928840,140 @@
     "sum": 137563529,
     "tier": "P",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1796224678980,
+    "duration": 82181,
+    "left": {
+      "bet_amount": 1046782,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 5,
+      "name": "Reimi jyahana",
+      "normal_bettors": 23,
+      "win_streak": -14
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 10195801,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 9,
+      "name": "Juggernaut",
+      "normal_bettors": 21,
+      "win_streak": -4
+    },
+    "sum": 137563641,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 24973
+    },
+    "date": 1796224836982,
+    "duration": 100000,
+    "left": {
+      "bet_amount": 1569130,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 2,
+      "name": "Forione",
+      "normal_bettors": 19,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1871576,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 11,
+      "name": "Moriya ex",
+      "normal_bettors": 24,
+      "win_streak": 5
+    },
+    "sum": 137563642,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1221
+    },
+    "date": 1796224987179,
+    "duration": 86191,
+    "left": {
+      "bet_amount": 8565531,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 12,
+      "name": "Ty",
+      "normal_bettors": 31,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 679575,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 2,
+      "name": "Yuri sakazaki",
+      "normal_bettors": 12,
+      "win_streak": -2
+    },
+    "sum": 137538669,
+    "tier": "P",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 18728
+    },
+    "date": 1796225151380,
+    "duration": 104202,
+    "left": {
+      "bet_amount": 1337107,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 6,
+      "name": "Dante de cerbero",
+      "normal_bettors": 20,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1357117,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Oswald avery",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "sum": 137538766,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 10358
+    },
+    "date": 1796225271384,
+    "duration": 60003,
+    "left": {
+      "bet_amount": 1488195,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Imr-765-s_kisaragi",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1705673,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 9,
+      "name": "Samus mvc",
+      "normal_bettors": 28,
+      "win_streak": 13
+    },
+    "sum": 137556967,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
