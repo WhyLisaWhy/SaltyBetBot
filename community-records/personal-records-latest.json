@@ -923413,5 +923413,32 @@
     "sum": 1550,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 2474
+    },
+    "date": 1796185899975,
+    "duration": 409994,
+    "left": {
+      "bet_amount": 117948,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Zero Marrow",
+      "normal_bettors": 26,
+      "win_streak": 10
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 948801,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 20,
+      "name": "Sakura kinomoto",
+      "normal_bettors": 44,
+      "win_streak": 4
+    },
+    "sum": 2474,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
