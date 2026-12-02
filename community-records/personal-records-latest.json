@@ -924304,5 +924304,113 @@
     "sum": 137407771,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 28126
+    },
+    "date": 1796192305380,
+    "duration": 130004,
+    "left": {
+      "bet_amount": 560295,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 2,
+      "name": "K-ko",
+      "normal_bettors": 13,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 8663325,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 16,
+      "name": "Dr. nucleus",
+      "normal_bettors": 32,
+      "win_streak": -1
+    },
+    "sum": 137407877,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 22538
+    },
+    "date": 1796192539615,
+    "duration": 174234,
+    "left": {
+      "bet_amount": 1020468,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Red frame",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3010564,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 11,
+      "name": "Devilbat-schilt",
+      "normal_bettors": 24,
+      "win_streak": -2
+    },
+    "sum": 137821977,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 29268
+    },
+    "date": 1796192711783,
+    "duration": 110201,
+    "left": {
+      "bet_amount": 1351215,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Another agito",
+      "normal_bettors": 15,
+      "win_streak": -6
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1287626,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 7,
+      "name": "M.bison sf2ww",
+      "normal_bettors": 25,
+      "win_streak": -2
+    },
+    "sum": 137799439,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 20182
+    },
+    "date": 1796192915982,
+    "duration": 150203,
+    "left": {
+      "bet_amount": 1967925,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 6,
+      "name": "Gold lightan",
+      "normal_bettors": 23,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 898952,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 5,
+      "name": "Wakasagi-hime",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "sum": 137826739,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
