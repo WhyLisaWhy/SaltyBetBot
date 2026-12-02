@@ -929596,5 +929596,32 @@
     "sum": 2789,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 2912
+    },
+    "date": 1796231141991,
+    "duration": 316215,
+    "left": {
+      "bet_amount": 951968,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 17,
+      "name": "A-rugal",
+      "normal_bettors": 31,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 213365,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 15,
+      "name": "Shiki_sv",
+      "normal_bettors": 30,
+      "win_streak": 8
+    },
+    "sum": 2912,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
