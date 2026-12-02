@@ -929380,5 +929380,113 @@
     "sum": 1550,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1796229072379,
+    "duration": 224198,
+    "left": {
+      "bet_amount": 488855,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 17,
+      "name": "Oyashirorika",
+      "normal_bettors": 30,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 120810,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 2,
+      "name": "Maximum maxime",
+      "normal_bettors": 27,
+      "win_streak": -3
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1796229482827,
+    "duration": 340245,
+    "left": {
+      "bet_amount": 629834,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 16,
+      "name": "Shiki_sv",
+      "normal_bettors": 43,
+      "win_streak": 6
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 25883,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 1,
+      "name": "Jumbo ozaki",
+      "normal_bettors": 15,
+      "win_streak": -3
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1614
+    },
+    "date": 1796229754981,
+    "duration": 206161,
+    "left": {
+      "bet_amount": 64325,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Decarabia",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 605617,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 14,
+      "name": "A-rugal",
+      "normal_bettors": 41,
+      "win_streak": 1
+    },
+    "sum": 1614,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1785
+    },
+    "date": 1796230085178,
+    "duration": 266201,
+    "left": {
+      "bet_amount": 607776,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 13,
+      "name": "Broken",
+      "normal_bettors": 38,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 56784,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "New kiwami",
+      "normal_bettors": 21,
+      "win_streak": 1
+    },
+    "sum": 1785,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
