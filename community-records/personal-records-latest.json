@@ -941962,5 +941962,113 @@
     "sum": 3278,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 29850
+    },
+    "date": 1796324953978,
+    "duration": 89997,
+    "left": {
+      "bet_amount": 1039081,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Lasher",
+      "normal_bettors": 21,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2130804,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 11,
+      "name": "Harman",
+      "normal_bettors": 25,
+      "win_streak": -1
+    },
+    "sum": 137693999,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 7230
+    },
+    "date": 1796325124182,
+    "duration": 109998,
+    "left": {
+      "bet_amount": 883548,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 3,
+      "name": "The mythical dacentrurian 2",
+      "normal_bettors": 17,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2052527,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 10,
+      "name": "Minato arisato",
+      "normal_bettors": 29,
+      "win_streak": 1
+    },
+    "sum": 137753502,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 33167
+    },
+    "date": 1796325284380,
+    "duration": 96192,
+    "left": {
+      "bet_amount": 1940156,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Alien baltan",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2403535,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 9,
+      "name": "Amiba EX",
+      "normal_bettors": 32,
+      "win_streak": 1
+    },
+    "sum": 137746272,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 11479
+    },
+    "date": 1796325434382,
+    "duration": 90000,
+    "left": {
+      "bet_amount": 802400,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Cable",
+      "normal_bettors": 10,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3004202,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 13,
+      "name": "Mauru by inverse",
+      "normal_bettors": 34,
+      "win_streak": -1
+    },
+    "sum": 137713105,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
