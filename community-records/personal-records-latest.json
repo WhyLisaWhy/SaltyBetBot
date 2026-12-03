@@ -942583,5 +942583,59 @@
     "sum": 137617481,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1114
+    },
+    "date": 1796329305378,
+    "duration": 176000,
+    "left": {
+      "bet_amount": 3435119,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 12,
+      "name": "Stronk guy",
+      "normal_bettors": 33,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1035981,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Alien queen",
+      "normal_bettors": 18,
+      "win_streak": -1
+    },
+    "sum": 137627160,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 35494
+    },
+    "date": 1796329515580,
+    "duration": 154201,
+    "left": {
+      "bet_amount": 1687031,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 7,
+      "name": "Helion z",
+      "normal_bettors": 35,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1262233,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Black cat",
+      "normal_bettors": 16,
+      "win_streak": -6
+    },
+    "sum": 137627496,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
