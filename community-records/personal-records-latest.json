@@ -935617,5 +935617,86 @@
     "sum": 15888,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 17001
+    },
+    "date": 1796274258181,
+    "duration": 274199,
+    "left": {
+      "bet_amount": 487733,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 14,
+      "name": "Shana_k",
+      "normal_bettors": 35,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 65903,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Terumi",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "sum": 17001,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 19221
+    },
+    "date": 1796274404394,
+    "duration": 86012,
+    "left": {
+      "bet_amount": 29095,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 0,
+      "name": "Kamen rider knight",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 690651,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 14,
+      "name": "Magaki xi",
+      "normal_bettors": 40,
+      "win_streak": 1
+    },
+    "sum": 19221,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 20009
+    },
+    "date": 1796274588446,
+    "duration": 124068,
+    "left": {
+      "bet_amount": 391602,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Dd fei fei",
+      "normal_bettors": 19,
+      "win_streak": 6
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 207039,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 10,
+      "name": "Mina 02um",
+      "normal_bettors": 41,
+      "win_streak": 8
+    },
+    "sum": 20009,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
