@@ -935428,5 +935428,113 @@
     "sum": 1550,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1796272500778,
+    "duration": 214195,
+    "left": {
+      "bet_amount": 122438,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Shadow agent",
+      "normal_bettors": 19,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 114899,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 8,
+      "name": "Terumi",
+      "normal_bettors": 36,
+      "win_streak": -1
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 3180
+    },
+    "date": 1796272801174,
+    "duration": 244191,
+    "left": {
+      "bet_amount": 71968,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Kamen rider knight",
+      "normal_bettors": 22,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 243356,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 15,
+      "name": "Zero suicide",
+      "normal_bettors": 36,
+      "win_streak": 3
+    },
+    "sum": 3180,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1796272981187,
+    "duration": 124008,
+    "left": {
+      "bet_amount": 200904,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Houjyou torami",
+      "normal_bettors": 23,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 232533,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 14,
+      "name": "Magaki xi",
+      "normal_bettors": 30,
+      "win_streak": -2
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 2881
+    },
+    "date": 1796273271383,
+    "duration": 230202,
+    "left": {
+      "bet_amount": 114680,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 3,
+      "name": "Dd fei fei",
+      "normal_bettors": 22,
+      "win_streak": 5
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 279279,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 12,
+      "name": "Politank-z",
+      "normal_bettors": 35,
+      "win_streak": 5
+    },
+    "sum": 2881,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
