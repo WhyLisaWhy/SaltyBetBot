@@ -938344,5 +938344,86 @@
     "sum": 137659590,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 22731
+    },
+    "date": 1796293299181,
+    "duration": 86003,
+    "left": {
+      "bet_amount": 751347,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Happosai",
+      "normal_bettors": 18,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1479517,
+      "ignored_bettors": 14,
+      "illuminati_bettors": 7,
+      "name": "Turf EX3",
+      "normal_bettors": 24,
+      "win_streak": -4
+    },
+    "sum": 137636983,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 7247
+    },
+    "date": 1796293469379,
+    "duration": 116195,
+    "left": {
+      "bet_amount": 556098,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Kensuke kudou",
+      "normal_bettors": 10,
+      "win_streak": -9
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4358110,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 14,
+      "name": "Rumine",
+      "normal_bettors": 32,
+      "win_streak": 1
+    },
+    "sum": 137648352,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 25202
+    },
+    "date": 1796293679383,
+    "duration": 150004,
+    "left": {
+      "bet_amount": 2209615,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 9,
+      "name": "Linne",
+      "normal_bettors": 21,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 892755,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 3,
+      "name": "Nana diclonius",
+      "normal_bettors": 17,
+      "win_streak": 1
+    },
+    "sum": 137649276,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
