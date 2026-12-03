@@ -941152,5 +941152,113 @@
     "sum": 137519519,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 4937
+    },
+    "date": 1796313915382,
+    "duration": 83997,
+    "left": {
+      "bet_amount": 809830,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 5,
+      "name": "Sailor neptune ex",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2134823,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 8,
+      "name": "Spitfire_m",
+      "normal_bettors": 25,
+      "win_streak": -1
+    },
+    "sum": 137520264,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 18038
+    },
+    "date": 1796314137581,
+    "duration": 166201,
+    "left": {
+      "bet_amount": 909297,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Polnareff (part 5)",
+      "normal_bettors": 13,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2134044,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 12,
+      "name": "Hulk mvc2",
+      "normal_bettors": 31,
+      "win_streak": -1
+    },
+    "sum": 137515327,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 13245
+    },
+    "date": 1796314377783,
+    "duration": 186201,
+    "left": {
+      "bet_amount": 2959984,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 12,
+      "name": "Basketball len",
+      "normal_bettors": 29,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 849611,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Erisnomia",
+      "normal_bettors": 19,
+      "win_streak": -2
+    },
+    "sum": 137497289,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 31285
+    },
+    "date": 1796314577978,
+    "duration": 140182,
+    "left": {
+      "bet_amount": 2105149,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Z kim",
+      "normal_bettors": 18,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1642212,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 8,
+      "name": "Kohaku EX2",
+      "normal_bettors": 28,
+      "win_streak": 1
+    },
+    "sum": 137484044,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
