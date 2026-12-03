@@ -942367,5 +942367,113 @@
     "sum": 137572040,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 34709
+    },
+    "date": 1796327547980,
+    "duration": 205924,
+    "left": {
+      "bet_amount": 2019711,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 11,
+      "name": "The vampire savior",
+      "normal_bettors": 29,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1164528,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Hellboy ex",
+      "normal_bettors": 15,
+      "win_streak": 1
+    },
+    "sum": 137562597,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 23050
+    },
+    "date": 1796327792178,
+    "duration": 183995,
+    "left": {
+      "bet_amount": 1624941,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 6,
+      "name": "Arrange mukuro",
+      "normal_bettors": 22,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 939459,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Reaper",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "sum": 137582272,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 19502
+    },
+    "date": 1796327978462,
+    "duration": 126071,
+    "left": {
+      "bet_amount": 1489943,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 4,
+      "name": "Lazy garfield",
+      "normal_bettors": 22,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1517804,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 9,
+      "name": "Magaki xi",
+      "normal_bettors": 22,
+      "win_streak": 4
+    },
+    "sum": 137621186,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 4785
+    },
+    "date": 1796328164581,
+    "duration": 126150,
+    "left": {
+      "bet_amount": 1152882,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "T.hawk sf2",
+      "normal_bettors": 15,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1510080,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 6,
+      "name": "Sp-athena",
+      "normal_bettors": 26,
+      "win_streak": 1
+    },
+    "sum": 137601684,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
