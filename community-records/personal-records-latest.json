@@ -935698,5 +935698,113 @@
     "sum": 20009,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 54520
+    },
+    "date": 1796274924781,
+    "duration": 276201,
+    "left": {
+      "bet_amount": 223586,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Red arremer",
+      "normal_bettors": 25,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 422849,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 14,
+      "name": "Itoshiki nozomu",
+      "normal_bettors": 32,
+      "win_streak": 5
+    },
+    "sum": 54520,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 34354
+    },
+    "date": 1796275110980,
+    "duration": 130200,
+    "left": {
+      "bet_amount": 180749,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Shana_k",
+      "normal_bettors": 16,
+      "win_streak": 5
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 464604,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 13,
+      "name": "Magaki xi",
+      "normal_bettors": 39,
+      "win_streak": 2
+    },
+    "sum": 137416,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 25766
+    },
+    "date": 1796275300980,
+    "duration": 135996,
+    "left": {
+      "bet_amount": 655810,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 15,
+      "name": "Mina 02um",
+      "normal_bettors": 40,
+      "win_streak": 9
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 130136,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 10,
+      "name": "Red arremer",
+      "normal_bettors": 16,
+      "win_streak": 3
+    },
+    "sum": 103062,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 52229
+    },
+    "date": 1796275533384,
+    "duration": 172202,
+    "left": {
+      "bet_amount": 429264,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 14,
+      "name": "Magaki xi",
+      "normal_bettors": 35,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 296940,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Red arremer",
+      "normal_bettors": 18,
+      "win_streak": 3
+    },
+    "sum": 77296,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
