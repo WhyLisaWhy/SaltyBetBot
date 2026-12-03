@@ -942070,5 +942070,113 @@
     "sum": 137713105,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1796325580580,
+    "duration": 90199,
+    "left": {
+      "bet_amount": 1812114,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 7,
+      "name": "Midoriko",
+      "normal_bettors": 27,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1156757,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 5,
+      "name": "Hoimislime",
+      "normal_bettors": 14,
+      "win_streak": -4
+    },
+    "sum": 137716160,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 35738
+    },
+    "date": 1796325730580,
+    "duration": 90000,
+    "left": {
+      "bet_amount": 1734155,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 7,
+      "name": "Jin mvc1",
+      "normal_bettors": 21,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1336078,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 6,
+      "name": "Mg_snorlax",
+      "normal_bettors": 20,
+      "win_streak": 2
+    },
+    "sum": 137716159,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 21927
+    },
+    "date": 1796325884781,
+    "duration": 100202,
+    "left": {
+      "bet_amount": 939721,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Lf2 - firen",
+      "normal_bettors": 11,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1684122,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 7,
+      "name": "Bai-hu EX",
+      "normal_bettors": 34,
+      "win_streak": 3
+    },
+    "sum": 137680421,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 27659
+    },
+    "date": 1796326094977,
+    "duration": 150196,
+    "left": {
+      "bet_amount": 805560,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Ken sftm",
+      "normal_bettors": 14,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1835362,
+      "ignored_bettors": 15,
+      "illuminati_bettors": 10,
+      "name": "Deathsarus",
+      "normal_bettors": 29,
+      "win_streak": 1
+    },
+    "sum": 137692499,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
