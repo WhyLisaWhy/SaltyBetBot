@@ -937939,5 +937939,113 @@
     "sum": 137763281,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1796290584981,
+    "duration": 149997,
+    "left": {
+      "bet_amount": 1953699,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 7,
+      "name": "Asamiya saki x",
+      "normal_bettors": 20,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1345930,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Aya hasebe",
+      "normal_bettors": 21,
+      "win_streak": 4
+    },
+    "sum": 137753822,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 9455
+    },
+    "date": 1796290739179,
+    "duration": 99999,
+    "left": {
+      "bet_amount": 883952,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Zexion kh",
+      "normal_bettors": 12,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1871047,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 9,
+      "name": "Kunio kun",
+      "normal_bettors": 30,
+      "win_streak": -1
+    },
+    "sum": 137753821,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 30616
+    },
+    "date": 1796290915389,
+    "duration": 120209,
+    "left": {
+      "bet_amount": 869804,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Mack",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4675624,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 11,
+      "name": "Revenge of mr. x",
+      "normal_bettors": 24,
+      "win_streak": -2
+    },
+    "sum": 137758266,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 19431
+    },
+    "date": 1796291115381,
+    "duration": 146000,
+    "left": {
+      "bet_amount": 891255,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 6,
+      "name": "Kunio kun",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1356569,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Dr manhattan -mgmx-",
+      "normal_bettors": 19,
+      "win_streak": -4
+    },
+    "sum": 137727650,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
