@@ -937372,5 +937372,113 @@
     "sum": 137832710,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 20699
+    },
+    "date": 1796286788183,
+    "duration": 80190,
+    "left": {
+      "bet_amount": 1897097,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 9,
+      "name": "Geese EX2",
+      "normal_bettors": 24,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1471295,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Thin yusuke",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "sum": 137865564,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1923
+    },
+    "date": 1796286918182,
+    "duration": 74001,
+    "left": {
+      "bet_amount": 7021778,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 13,
+      "name": "Hotaride",
+      "normal_bettors": 32,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1117433,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Ky-pw",
+      "normal_bettors": 11,
+      "win_streak": 1
+    },
+    "sum": 137844865,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1230
+    },
+    "date": 1796287058381,
+    "duration": 84200,
+    "left": {
+      "bet_amount": 2239661,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 7,
+      "name": "Blanka ssf2hd",
+      "normal_bettors": 30,
+      "win_streak": 5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1144688,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Kunio_k",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "sum": 137845171,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1796287500584,
+    "duration": 146004,
+    "left": {
+      "bet_amount": 2423441,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 10,
+      "name": "Momasusta",
+      "normal_bettors": 25,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 763683,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 2,
+      "name": "Sion",
+      "normal_bettors": 13,
+      "win_streak": -1
+    },
+    "sum": 137845800,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
