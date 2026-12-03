@@ -938938,5 +938938,140 @@
     "sum": 137653633,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1209
+    },
+    "date": 1796299497982,
+    "duration": 154001,
+    "left": {
+      "bet_amount": 3978049,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 11,
+      "name": "Shanoa",
+      "normal_bettors": 30,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 639549,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 5,
+      "name": "Rocky",
+      "normal_bettors": 14,
+      "win_streak": -5
+    },
+    "sum": 137654927,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 23684
+    },
+    "date": 1796299678180,
+    "duration": 124199,
+    "left": {
+      "bet_amount": 2222949,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 10,
+      "name": "Ran yakumo",
+      "normal_bettors": 28,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 703608,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Condor EX",
+      "normal_bettors": 12,
+      "win_streak": -4
+    },
+    "sum": 137653718,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 31376
+    },
+    "date": 1796299828385,
+    "duration": 90203,
+    "left": {
+      "bet_amount": 824631,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Biscuit-oliva",
+      "normal_bettors": 13,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2019605,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 10,
+      "name": "Mask the griffon",
+      "normal_bettors": 31,
+      "win_streak": -1
+    },
+    "sum": 137630034,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 9225
+    },
+    "date": 1796299998381,
+    "duration": 113999,
+    "left": {
+      "bet_amount": 2547122,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 11,
+      "name": "Element kofm",
+      "normal_bettors": 25,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 825599,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Tenma-sama",
+      "normal_bettors": 22,
+      "win_streak": 2
+    },
+    "sum": 137598658,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1796300110580,
+    "duration": 52198,
+    "left": {
+      "bet_amount": 2343877,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 8,
+      "name": "Bigcore-custom",
+      "normal_bettors": 30,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1317780,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Dio brando",
+      "normal_bettors": 11,
+      "win_streak": -2
+    },
+    "sum": 137601638,
+    "tier": "P",
+    "winner": "Right"
   }
 ]
