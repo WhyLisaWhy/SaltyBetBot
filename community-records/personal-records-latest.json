@@ -941908,5 +941908,32 @@
     "sum": 1550,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1796320356381,
+    "duration": 246203,
+    "left": {
+      "bet_amount": 241134,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 12,
+      "name": "Shocker",
+      "normal_bettors": 25,
+      "win_streak": 5
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 270509,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 16,
+      "name": "Nami",
+      "normal_bettors": 32,
+      "win_streak": 2
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
