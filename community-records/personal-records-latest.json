@@ -934618,5 +934618,113 @@
     "sum": 137674209,
     "tier": "X",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 2708
+    },
+    "date": 1796267046581,
+    "duration": 204202,
+    "left": {
+      "bet_amount": 58946933,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 12,
+      "name": "Hirasawa_yui",
+      "normal_bettors": 31,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 548846,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 7,
+      "name": "George goodlake",
+      "normal_bettors": 11,
+      "win_streak": -2
+    },
+    "sum": 137662846,
+    "tier": "P",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 34202
+    },
+    "date": 1796267178580,
+    "duration": 76000,
+    "left": {
+      "bet_amount": 3721351,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 13,
+      "name": "Deluxe adon",
+      "normal_bettors": 31,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 692311,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 3,
+      "name": "Ssf2x ryu",
+      "normal_bettors": 13,
+      "win_streak": -1
+    },
+    "sum": 137662872,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 8623
+    },
+    "date": 1796267362779,
+    "duration": 120000,
+    "left": {
+      "bet_amount": 448263,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Duck hunt dog",
+      "normal_bettors": 9,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4208147,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 11,
+      "name": "Overcoat kars",
+      "normal_bettors": 36,
+      "win_streak": -2
+    },
+    "sum": 137838062,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 22148
+    },
+    "date": 1796267492981,
+    "duration": 74191,
+    "left": {
+      "bet_amount": 993203,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Setsuna 02um",
+      "normal_bettors": 13,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3388562,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 11,
+      "name": "Burning futo",
+      "normal_bettors": 32,
+      "win_streak": -2
+    },
+    "sum": 137838979,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
