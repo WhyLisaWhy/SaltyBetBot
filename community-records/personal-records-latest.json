@@ -934888,5 +934888,113 @@
     "sum": 137821992,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 35295
+    },
+    "date": 1796268759981,
+    "duration": 114199,
+    "left": {
+      "bet_amount": 602074,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Kurosaki shun",
+      "normal_bettors": 15,
+      "win_streak": -6
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2390296,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 10,
+      "name": "Shingo EX2",
+      "normal_bettors": 30,
+      "win_streak": -5
+    },
+    "sum": 137787907,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 7239
+    },
+    "date": 1796268929980,
+    "duration": 110000,
+    "left": {
+      "bet_amount": 3175065,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 12,
+      "name": "Mirror cube square",
+      "normal_bettors": 32,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2312337,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Kencyan",
+      "normal_bettors": 15,
+      "win_streak": -5
+    },
+    "sum": 137752612,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 3927
+    },
+    "date": 1796269160183,
+    "duration": 154004,
+    "left": {
+      "bet_amount": 1332758,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Rouge unsou",
+      "normal_bettors": 11,
+      "win_streak": -7
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3551469,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 11,
+      "name": "Hyper broli",
+      "normal_bettors": 32,
+      "win_streak": -2
+    },
+    "sum": 137745373,
+    "tier": "X",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 25021
+    },
+    "date": 1796269330388,
+    "duration": 110207,
+    "left": {
+      "bet_amount": 3020764,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 7,
+      "name": "Namikiyo",
+      "normal_bettors": 22,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1084441,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Soul aino",
+      "normal_bettors": 20,
+      "win_streak": -1
+    },
+    "sum": 137741446,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
