@@ -932971,5 +932971,86 @@
     "sum": 137437470,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 25246
+    },
+    "date": 1796256209980,
+    "duration": 113985,
+    "left": {
+      "bet_amount": 708290,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 2,
+      "name": "Biscuit-oliva",
+      "normal_bettors": 10,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2399525,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 10,
+      "name": "Genjuro kibagami",
+      "normal_bettors": 14,
+      "win_streak": 2
+    },
+    "sum": 137421627,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 44226
+    },
+    "date": 1796256396179,
+    "duration": 130200,
+    "left": {
+      "bet_amount": 1882333,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 9,
+      "name": "Zabi",
+      "normal_bettors": 13,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 785413,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Fire-donald",
+      "normal_bettors": 11,
+      "win_streak": -3
+    },
+    "sum": 137396381,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 36578
+    },
+    "date": 1796256660378,
+    "duration": 204195,
+    "left": {
+      "bet_amount": 1014458,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Lancer EX2",
+      "normal_bettors": 12,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1526998,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 8,
+      "name": "Akiha vermillion",
+      "normal_bettors": 13,
+      "win_streak": -1
+    },
+    "sum": 137496724,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
