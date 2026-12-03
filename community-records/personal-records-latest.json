@@ -935320,5 +935320,113 @@
     "sum": 137932750,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1796271453987,
+    "duration": 64008,
+    "left": {
+      "bet_amount": 4728113,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 10,
+      "name": "Pokita",
+      "normal_bettors": 34,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 655690,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 4,
+      "name": "Knuckle joe sdx",
+      "normal_bettors": 9,
+      "win_streak": -2
+    },
+    "sum": 137937182,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 7790
+    },
+    "date": 1796271610181,
+    "duration": 100199,
+    "left": {
+      "bet_amount": 4112832,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 9,
+      "name": "Dark warrior 2",
+      "normal_bettors": 26,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1131608,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Talon",
+      "normal_bettors": 17,
+      "win_streak": -2
+    },
+    "sum": 137937181,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 16363
+    },
+    "date": 1796271750381,
+    "duration": 80200,
+    "left": {
+      "bet_amount": 2980530,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 10,
+      "name": "Boss black battler",
+      "normal_bettors": 30,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1103025,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Chie_rumiko",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "sum": 137939321,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1796272230581,
+    "duration": 210203,
+    "left": {
+      "bet_amount": 74552,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 8,
+      "name": "Shana_k",
+      "normal_bettors": 19,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 104080,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 9,
+      "name": "K9999-kofm",
+      "normal_bettors": 36,
+      "win_streak": 7
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
