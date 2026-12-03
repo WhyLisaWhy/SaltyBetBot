@@ -938857,5 +938857,86 @@
     "sum": 1550,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 28478
+    },
+    "date": 1796298947647,
+    "duration": 186264,
+    "left": {
+      "bet_amount": 1709697,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 9,
+      "name": "Hogyoku aizen",
+      "normal_bettors": 27,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 946723,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 5,
+      "name": "Oliver",
+      "normal_bettors": 13,
+      "win_streak": -3
+    },
+    "sum": 137662855,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 38510
+    },
+    "date": 1796299087781,
+    "duration": 84202,
+    "left": {
+      "bet_amount": 1034594,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Platonic twins",
+      "normal_bettors": 19,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2030583,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 9,
+      "name": "Karma_0.85",
+      "normal_bettors": 22,
+      "win_streak": 1
+    },
+    "sum": 137634377,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 6205
+    },
+    "date": 1796299283784,
+    "duration": 136002,
+    "left": {
+      "bet_amount": 510009,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Gohan z2",
+      "normal_bettors": 14,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2439719,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 13,
+      "name": "Dark samus",
+      "normal_bettors": 29,
+      "win_streak": 1
+    },
+    "sum": 137653633,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
