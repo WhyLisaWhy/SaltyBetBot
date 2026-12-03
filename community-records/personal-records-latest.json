@@ -935536,5 +935536,86 @@
     "sum": 2881,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 9726
+    },
+    "date": 1796273447581,
+    "duration": 116199,
+    "left": {
+      "bet_amount": 432784,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 10,
+      "name": "Mina 02um",
+      "normal_bettors": 33,
+      "win_streak": 7
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 133162,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Android 18 EX3",
+      "normal_bettors": 22,
+      "win_streak": 2
+    },
+    "sum": 9726,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 12653
+    },
+    "date": 1796273627783,
+    "duration": 120203,
+    "left": {
+      "bet_amount": 128394,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 2,
+      "name": "Hamburglar",
+      "normal_bettors": 22,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 489589,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 13,
+      "name": "Red arremer",
+      "normal_bettors": 34,
+      "win_streak": 1
+    },
+    "sum": 12653,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 15888
+    },
+    "date": 1796273927988,
+    "duration": 240209,
+    "left": {
+      "bet_amount": 44290,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Seyren_windsor",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 616630,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 13,
+      "name": "Itoshiki nozomu",
+      "normal_bettors": 34,
+      "win_streak": 4
+    },
+    "sum": 15888,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
