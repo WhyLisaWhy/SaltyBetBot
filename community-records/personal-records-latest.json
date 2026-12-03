@@ -941935,5 +941935,32 @@
     "sum": 1550,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 3278
+    },
+    "date": 1796320737382,
+    "duration": 325003,
+    "left": {
+      "bet_amount": 254868,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 17,
+      "name": "Link (kid)",
+      "normal_bettors": 35,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 373361,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 12,
+      "name": "Shocker",
+      "normal_bettors": 22,
+      "win_streak": 5
+    },
+    "sum": 3278,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
