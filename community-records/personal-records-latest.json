@@ -942475,5 +942475,113 @@
     "sum": 137601684,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 25132
+    },
+    "date": 1796328394779,
+    "duration": 170198,
+    "left": {
+      "bet_amount": 1373154,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Motaro",
+      "normal_bettors": 14,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2477189,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 11,
+      "name": "Koumakan sakuya",
+      "normal_bettors": 36,
+      "win_streak": -1
+    },
+    "sum": 137596899,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 28080
+    },
+    "date": 1796328594782,
+    "duration": 139992,
+    "left": {
+      "bet_amount": 1817714,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 9,
+      "name": "Actual zeroko",
+      "normal_bettors": 25,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1281705,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 5,
+      "name": "Vise",
+      "normal_bettors": 17,
+      "win_streak": -2
+    },
+    "sum": 137571767,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 11261
+    },
+    "date": 1796328919188,
+    "duration": 260210,
+    "left": {
+      "bet_amount": 1985177,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 8,
+      "name": "Always bet kintaro",
+      "normal_bettors": 32,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1195525,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Mickey mouse ex",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "sum": 137610737,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 41462
+    },
+    "date": 1796329065187,
+    "duration": 86004,
+    "left": {
+      "bet_amount": 821195,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Ace in the hole",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3476349,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 12,
+      "name": "Extrahighfairy",
+      "normal_bettors": 31,
+      "win_streak": -1
+    },
+    "sum": 137617481,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
