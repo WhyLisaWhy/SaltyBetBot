@@ -941422,5 +941422,113 @@
     "sum": 137732409,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 32949
+    },
+    "date": 1796315668778,
+    "duration": 120200,
+    "left": {
+      "bet_amount": 1469031,
+      "ignored_bettors": 15,
+      "illuminati_bettors": 7,
+      "name": "Dio M",
+      "normal_bettors": 22,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1234522,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Heidern 98",
+      "normal_bettors": 20,
+      "win_streak": 4
+    },
+    "sum": 137701291,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 14150
+    },
+    "date": 1796315909087,
+    "duration": 180306,
+    "left": {
+      "bet_amount": 1020214,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Jedah dohma",
+      "normal_bettors": 12,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3193282,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 13,
+      "name": "Soul aino",
+      "normal_bettors": 32,
+      "win_streak": 1
+    },
+    "sum": 137728373,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1796316060980,
+    "duration": 92001,
+    "left": {
+      "bet_amount": 2266791,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 5,
+      "name": "Q-mantha",
+      "normal_bettors": 8,
+      "win_streak": -14
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4319323,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 9,
+      "name": "Slightly pissed off ryu",
+      "normal_bettors": 34,
+      "win_streak": -1
+    },
+    "sum": 137714223,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 3116
+    },
+    "date": 1796316289179,
+    "duration": 169997,
+    "left": {
+      "bet_amount": 3492697,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 12,
+      "name": "Bousou oni-chiduru K",
+      "normal_bettors": 31,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 910957,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "The world-dio EX3",
+      "normal_bettors": 16,
+      "win_streak": -4
+    },
+    "sum": 137714224,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
