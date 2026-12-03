@@ -941719,5 +941719,86 @@
     "sum": 1550,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1796318390980,
+    "duration": 162189,
+    "left": {
+      "bet_amount": 327536,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 10,
+      "name": "Ugly raditz",
+      "normal_bettors": 26,
+      "win_streak": -5
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 276708,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 10,
+      "name": "Rose",
+      "normal_bettors": 30,
+      "win_streak": -14
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 2854
+    },
+    "date": 1796318739181,
+    "duration": 296202,
+    "left": {
+      "bet_amount": 222235,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Nami",
+      "normal_bettors": 23,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 511678,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 19,
+      "name": "Pucca-toppo",
+      "normal_bettors": 33,
+      "win_streak": -1
+    },
+    "sum": 2854,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1796318979431,
+    "duration": 180252,
+    "left": {
+      "bet_amount": 175971,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Barry burton",
+      "normal_bettors": 15,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 719856,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 17,
+      "name": "A-utsuho",
+      "normal_bettors": 43,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
