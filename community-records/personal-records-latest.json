@@ -943987,5 +943987,113 @@
     "sum": 137728786,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 6446
+    },
+    "date": 1796338028181,
+    "duration": 100002,
+    "left": {
+      "bet_amount": 2246283,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 11,
+      "name": "Ouyang feng",
+      "normal_bettors": 27,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 985182,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Akatsuki musashi",
+      "normal_bettors": 17,
+      "win_streak": -1
+    },
+    "sum": 137699436,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 27612
+    },
+    "date": 1796338230380,
+    "duration": 146201,
+    "left": {
+      "bet_amount": 1480953,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 10,
+      "name": "Koishi",
+      "normal_bettors": 25,
+      "win_streak": 5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1358333,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Nemesis",
+      "normal_bettors": 18,
+      "win_streak": -3
+    },
+    "sum": 137702256,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 3330
+    },
+    "date": 1796338370580,
+    "duration": 80000,
+    "left": {
+      "bet_amount": 3065938,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 12,
+      "name": "Adol christin",
+      "normal_bettors": 27,
+      "win_streak": 8
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 798957,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Sp-athena",
+      "normal_bettors": 18,
+      "win_streak": 2
+    },
+    "sum": 137727119,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 27266
+    },
+    "date": 1796338564781,
+    "duration": 130204,
+    "left": {
+      "bet_amount": 1299204,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Albion",
+      "normal_bettors": 13,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2522332,
+      "ignored_bettors": 14,
+      "illuminati_bettors": 9,
+      "name": "Mw-bernkastel",
+      "normal_bettors": 31,
+      "win_streak": 5
+    },
+    "sum": 137727986,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
