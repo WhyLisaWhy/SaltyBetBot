@@ -938047,5 +938047,113 @@
     "sum": 137727650,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 18913
+    },
+    "date": 1796291255578,
+    "duration": 79996,
+    "left": {
+      "bet_amount": 1010888,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Line moon",
+      "normal_bettors": 13,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1131576,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 5,
+      "name": "Angry ninja",
+      "normal_bettors": 24,
+      "win_streak": 2
+    },
+    "sum": 137708219,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1966
+    },
+    "date": 1796291415581,
+    "duration": 103999,
+    "left": {
+      "bet_amount": 656519,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Shadow dio",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2434285,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 10,
+      "name": "Chougai",
+      "normal_bettors": 26,
+      "win_streak": -2
+    },
+    "sum": 137724838,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 32136
+    },
+    "date": 1796291581787,
+    "duration": 105997,
+    "left": {
+      "bet_amount": 903446,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Natural miku",
+      "normal_bettors": 12,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1277349,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 6,
+      "name": "A-shura",
+      "normal_bettors": 24,
+      "win_streak": -3
+    },
+    "sum": 137722872,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1796291725981,
+    "duration": 84198,
+    "left": {
+      "bet_amount": 7800414,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 7,
+      "name": "Currymeshi",
+      "normal_bettors": 26,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 765143,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Bristol",
+      "normal_bettors": 13,
+      "win_streak": 1
+    },
+    "sum": 137766748,
+    "tier": "P",
+    "winner": "Left"
   }
 ]
