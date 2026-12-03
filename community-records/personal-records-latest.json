@@ -943582,5 +943582,113 @@
     "sum": 137776857,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 16213
+    },
+    "date": 1796335424181,
+    "duration": 103999,
+    "left": {
+      "bet_amount": 2039558,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 9,
+      "name": "Orochi shermie",
+      "normal_bettors": 24,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1041134,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 7,
+      "name": "Gouki sf3",
+      "normal_bettors": 19,
+      "win_streak": -7
+    },
+    "sum": 137783322,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 20350
+    },
+    "date": 1796335606375,
+    "duration": 126196,
+    "left": {
+      "bet_amount": 1188462,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 8,
+      "name": "Kim as",
+      "normal_bettors": 18,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2510621,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 8,
+      "name": "Samus aran",
+      "normal_bettors": 24,
+      "win_streak": 1
+    },
+    "sum": 137767109,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 26283
+    },
+    "date": 1796335790580,
+    "duration": 120199,
+    "left": {
+      "bet_amount": 1662100,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 10,
+      "name": "Makao and joma",
+      "normal_bettors": 27,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2356785,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Hero m",
+      "normal_bettors": 20,
+      "win_streak": 2
+    },
+    "sum": 137746759,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 17866
+    },
+    "date": 1796335966609,
+    "duration": 116028,
+    "left": {
+      "bet_amount": 976245,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Princess silver",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1831697,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 10,
+      "name": "Maria",
+      "normal_bettors": 28,
+      "win_streak": 2
+    },
+    "sum": 137765091,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
