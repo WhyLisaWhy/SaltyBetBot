@@ -941800,5 +941800,113 @@
     "sum": 1550,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1796319175386,
+    "duration": 142003,
+    "left": {
+      "bet_amount": 424372,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Link (kid)",
+      "normal_bettors": 22,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 510591,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 18,
+      "name": "Tomoko",
+      "normal_bettors": 35,
+      "win_streak": 4
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1796319369579,
+    "duration": 134001,
+    "left": {
+      "bet_amount": 242871,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 14,
+      "name": "Binran",
+      "normal_bettors": 35,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 232339,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Shocker",
+      "normal_bettors": 25,
+      "win_streak": 4
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1796319755981,
+    "duration": 330401,
+    "left": {
+      "bet_amount": 162303,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Ugly raditz",
+      "normal_bettors": 21,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 437219,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 21,
+      "name": "Nami",
+      "normal_bettors": 40,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1796320050223,
+    "duration": 240244,
+    "left": {
+      "bet_amount": 336606,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 21,
+      "name": "A-utsuho",
+      "normal_bettors": 40,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 392343,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Link (kid)",
+      "normal_bettors": 18,
+      "win_streak": 3
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
