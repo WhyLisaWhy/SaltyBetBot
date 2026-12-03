@@ -940450,5 +940450,113 @@
     "sum": 137526870,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1796309229582,
+    "duration": 149996,
+    "left": {
+      "bet_amount": 7502073,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 13,
+      "name": "Krizalid-kofm-kbr",
+      "normal_bettors": 32,
+      "win_streak": 4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 536766,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 4,
+      "name": "Grandmaster miyako",
+      "normal_bettors": 9,
+      "win_streak": -4
+    },
+    "sum": 137502149,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 14951
+    },
+    "date": 1796309499981,
+    "duration": 216203,
+    "left": {
+      "bet_amount": 1306569,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 8,
+      "name": "Turn-a",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1353071,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Luffy mvc",
+      "normal_bettors": 28,
+      "win_streak": 1
+    },
+    "sum": 137502150,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 27236
+    },
+    "date": 1796309649982,
+    "duration": 90000,
+    "left": {
+      "bet_amount": 1802181,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 8,
+      "name": "Mallow smrpg",
+      "normal_bettors": 18,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 998280,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 6,
+      "name": "Zeeky h. bomb",
+      "normal_bettors": 21,
+      "win_streak": -3
+    },
+    "sum": 137487199,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 24267
+    },
+    "date": 1796309910183,
+    "duration": 200204,
+    "left": {
+      "bet_amount": 1537689,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 8,
+      "name": "Kenoh EX2",
+      "normal_bettors": 26,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 992206,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "I-no(ac)",
+      "normal_bettors": 18,
+      "win_streak": -2
+    },
+    "sum": 137459963,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
