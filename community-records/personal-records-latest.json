@@ -933484,5 +933484,140 @@
     "sum": 137485299,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 16972
+    },
+    "date": 1796259756780,
+    "duration": 106001,
+    "left": {
+      "bet_amount": 1200616,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 8,
+      "name": "Gillius",
+      "normal_bettors": 13,
+      "win_streak": 4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3903320,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Snake eyes",
+      "normal_bettors": 13,
+      "win_streak": 1
+    },
+    "sum": 137488608,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 13820
+    },
+    "date": 1796259966981,
+    "duration": 156200,
+    "left": {
+      "bet_amount": 2689643,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 11,
+      "name": "Kuuga",
+      "normal_bettors": 14,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 815653,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Order sol hnk",
+      "normal_bettors": 12,
+      "win_streak": 1
+    },
+    "sum": 137543017,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 22519
+    },
+    "date": 1796260227182,
+    "duration": 200202,
+    "left": {
+      "bet_amount": 1008249,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Chiyo mihama EX",
+      "normal_bettors": 8,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1489438,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 8,
+      "name": "Magical elf jinny",
+      "normal_bettors": 16,
+      "win_streak": 5
+    },
+    "sum": 137529197,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 19860
+    },
+    "date": 1796260381379,
+    "duration": 94199,
+    "left": {
+      "bet_amount": 691604,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Stevareno",
+      "normal_bettors": 10,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4884974,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 14,
+      "name": "Arietta",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "sum": 137506678,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1796260509381,
+    "duration": 72001,
+    "left": {
+      "bet_amount": 21409275,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 13,
+      "name": "Tomoko",
+      "normal_bettors": 31,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 629540,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 3,
+      "name": "Makoto kikuchi K",
+      "normal_bettors": 11,
+      "win_streak": -14
+    },
+    "sum": 137509479,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
