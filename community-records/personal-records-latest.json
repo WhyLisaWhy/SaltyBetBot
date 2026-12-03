@@ -938830,5 +938830,32 @@
     "sum": 1764,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1796297766416,
+    "duration": 395991,
+    "left": {
+      "bet_amount": 555637,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 19,
+      "name": "Flan-b",
+      "normal_bettors": 27,
+      "win_streak": 5
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 163217,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Cliff-tsunade-godaime",
+      "normal_bettors": 20,
+      "win_streak": 2
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
