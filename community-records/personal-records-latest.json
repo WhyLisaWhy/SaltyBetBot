@@ -941611,5 +941611,113 @@
     "sum": 3333,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 3827
+    },
+    "date": 1796317506181,
+    "duration": 170200,
+    "left": {
+      "bet_amount": 130631,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Dr. ray stantz",
+      "normal_bettors": 29,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 187785,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 11,
+      "name": "Link (kid)",
+      "normal_bettors": 30,
+      "win_streak": 1
+    },
+    "sum": 3827,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 6437
+    },
+    "date": 1796317716381,
+    "duration": 154200,
+    "left": {
+      "bet_amount": 270012,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 15,
+      "name": "Tomoko",
+      "normal_bettors": 41,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 108934,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Rena ryuuguu",
+      "normal_bettors": 17,
+      "win_streak": 2
+    },
+    "sum": 6437,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 8974
+    },
+    "date": 1796317988580,
+    "duration": 216201,
+    "left": {
+      "bet_amount": 347418,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 15,
+      "name": "Terry ex02",
+      "normal_bettors": 38,
+      "win_streak": 5
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 74972,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Binran",
+      "normal_bettors": 17,
+      "win_streak": 2
+    },
+    "sum": 8974,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1796318168804,
+    "duration": 116224,
+    "left": {
+      "bet_amount": 365677,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 17,
+      "name": "Diba",
+      "normal_bettors": 37,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 195655,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Shocker",
+      "normal_bettors": 25,
+      "win_streak": 3
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
