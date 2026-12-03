@@ -939802,5 +939802,113 @@
     "sum": 137606250,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1796304946379,
+    "duration": 184199,
+    "left": {
+      "bet_amount": 1575964,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 7,
+      "name": "A-karasu",
+      "normal_bettors": 27,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 972531,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Dd jiemeihua",
+      "normal_bettors": 13,
+      "win_streak": -3
+    },
+    "sum": 137575047,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1241
+    },
+    "date": 1796305096377,
+    "duration": 89997,
+    "left": {
+      "bet_amount": 6509273,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 13,
+      "name": "Zorf giudecca",
+      "normal_bettors": 30,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 642405,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 5,
+      "name": "Arima_miyako",
+      "normal_bettors": 13,
+      "win_streak": -8
+    },
+    "sum": 137575046,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 23460
+    },
+    "date": 1796305322580,
+    "duration": 160201,
+    "left": {
+      "bet_amount": 1223977,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Satan(zayin)",
+      "normal_bettors": 16,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2158169,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 9,
+      "name": "Dark queen carmilla",
+      "normal_bettors": 26,
+      "win_streak": 1
+    },
+    "sum": 137575169,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 11828
+    },
+    "date": 1796305528777,
+    "duration": 150197,
+    "left": {
+      "bet_amount": 2473712,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 11,
+      "name": "Lenneth vp",
+      "normal_bettors": 26,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1016993,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Jill ex",
+      "normal_bettors": 17,
+      "win_streak": -3
+    },
+    "sum": 137588331,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
