@@ -936265,5 +936265,113 @@
     "sum": 137943011,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 33928
+    },
+    "date": 1796279792582,
+    "duration": 86205,
+    "left": {
+      "bet_amount": 1347657,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Yukkuri",
+      "normal_bettors": 18,
+      "win_streak": -5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1283720,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 7,
+      "name": "Mito_mashiro",
+      "normal_bettors": 25,
+      "win_streak": -1
+    },
+    "sum": 137921149,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 21518
+    },
+    "date": 1796279968582,
+    "duration": 120000,
+    "left": {
+      "bet_amount": 704308,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Rodan",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3517585,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 12,
+      "name": "Raira",
+      "normal_bettors": 32,
+      "win_streak": 2
+    },
+    "sum": 137887221,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 25269
+    },
+    "date": 1796280128782,
+    "duration": 100003,
+    "left": {
+      "bet_amount": 777944,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Akagi shigeru",
+      "normal_bettors": 14,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2315472,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 11,
+      "name": "Shin gouki sfz2",
+      "normal_bettors": 32,
+      "win_streak": 2
+    },
+    "sum": 137865703,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 11064
+    },
+    "date": 1796280302979,
+    "duration": 114198,
+    "left": {
+      "bet_amount": 2873505,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 12,
+      "name": "Galmnk",
+      "normal_bettors": 32,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 920504,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "E-terry 71113",
+      "normal_bettors": 15,
+      "win_streak": 1
+    },
+    "sum": 137874102,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
