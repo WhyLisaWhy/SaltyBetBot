@@ -938425,5 +938425,86 @@
     "sum": 137649276,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 6060
+    },
+    "date": 1796293866180,
+    "duration": 126598,
+    "left": {
+      "bet_amount": 785825,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 4,
+      "name": "Smoker",
+      "normal_bettors": 19,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3158698,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 8,
+      "name": "Unber",
+      "normal_bettors": 22,
+      "win_streak": -7
+    },
+    "sum": 137659344,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1796294355982,
+    "duration": 220200,
+    "left": {
+      "bet_amount": 46201,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Onsokumaru",
+      "normal_bettors": 19,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 128442,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 15,
+      "name": "Mint",
+      "normal_bettors": 28,
+      "win_streak": -1
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1796294510182,
+    "duration": 94203,
+    "left": {
+      "bet_amount": 225642,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 16,
+      "name": "Flan-b",
+      "normal_bettors": 34,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 49655,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 2,
+      "name": "Star",
+      "normal_bettors": 14,
+      "win_streak": -4
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
