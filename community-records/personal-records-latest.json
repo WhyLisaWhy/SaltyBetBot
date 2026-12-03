@@ -938641,5 +938641,113 @@
     "sum": 1550,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1796295983381,
+    "duration": 206202,
+    "left": {
+      "bet_amount": 212400,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Mimi(mimic)",
+      "normal_bettors": 18,
+      "win_streak": -3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 423905,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 16,
+      "name": "Acirno_3.5",
+      "normal_bettors": 28,
+      "win_streak": 2
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 2324
+    },
+    "date": 1796296143381,
+    "duration": 100002,
+    "left": {
+      "bet_amount": 157155,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 1,
+      "name": "Onsokumaru",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 429466,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 15,
+      "name": "Flan-b",
+      "normal_bettors": 29,
+      "win_streak": 3
+    },
+    "sum": 2324,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 3170
+    },
+    "date": 1796296369578,
+    "duration": 166201,
+    "left": {
+      "bet_amount": 524814,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 12,
+      "name": "Izayoi",
+      "normal_bettors": 28,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 80990,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Chen juanmin",
+      "normal_bettors": 18,
+      "win_streak": 2
+    },
+    "sum": 3170,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1796296509778,
+    "duration": 86197,
+    "left": {
+      "bet_amount": 213564,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Azazel",
+      "normal_bettors": 18,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 424135,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 13,
+      "name": "Awakened kaede",
+      "normal_bettors": 29,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
