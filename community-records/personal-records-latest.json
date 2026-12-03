@@ -940180,5 +940180,113 @@
     "sum": 137546650,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 36107
+    },
+    "date": 1796307496378,
+    "duration": 126198,
+    "left": {
+      "bet_amount": 653478,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 1,
+      "name": "Slightly less unlucky glauber",
+      "normal_bettors": 14,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1550344,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 12,
+      "name": "Frank west",
+      "normal_bettors": 23,
+      "win_streak": -1
+    },
+    "sum": 137555219,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 26403
+    },
+    "date": 1796307640382,
+    "duration": 74002,
+    "left": {
+      "bet_amount": 2121146,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 9,
+      "name": "Viper",
+      "normal_bettors": 28,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 649904,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 7,
+      "name": "Kid buu mvc",
+      "normal_bettors": 12,
+      "win_streak": -2
+    },
+    "sum": 137570092,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 30181
+    },
+    "date": 1796307836583,
+    "duration": 136205,
+    "left": {
+      "bet_amount": 712096,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Liu kang",
+      "normal_bettors": 12,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1915650,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 10,
+      "name": "Merged zamasu",
+      "normal_bettors": 29,
+      "win_streak": -1
+    },
+    "sum": 137543689,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 29250
+    },
+    "date": 1796307992779,
+    "duration": 96200,
+    "left": {
+      "bet_amount": 2817341,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 12,
+      "name": "Keiji",
+      "normal_bettors": 27,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 807409,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Shocker",
+      "normal_bettors": 18,
+      "win_streak": 2
+    },
+    "sum": 137513508,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
