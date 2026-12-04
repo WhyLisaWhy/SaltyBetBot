@@ -951194,5 +951194,86 @@
     "sum": 4248,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 27922
+    },
+    "date": 1796390872182,
+    "duration": 100000,
+    "left": {
+      "bet_amount": 1868343,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 8,
+      "name": "G-phoenix",
+      "normal_bettors": 27,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 672436,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Yawara",
+      "normal_bettors": 15,
+      "win_streak": -5
+    },
+    "sum": 138103089,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 3032
+    },
+    "date": 1796391012378,
+    "duration": 86196,
+    "left": {
+      "bet_amount": 1918038,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 8,
+      "name": "Gagi_fe",
+      "normal_bettors": 28,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1104230,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Epyon",
+      "normal_bettors": 13,
+      "win_streak": -2
+    },
+    "sum": 138112991,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1869
+    },
+    "date": 1796391236581,
+    "duration": 164200,
+    "left": {
+      "bet_amount": 1475854,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 6,
+      "name": "Jonathan crane",
+      "normal_bettors": 24,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 892385,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Riesbyfe motw",
+      "normal_bettors": 18,
+      "win_streak": -1
+    },
+    "sum": 138118244,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
