@@ -955028,5 +955028,59 @@
     "sum": 138635721,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 30380
+    },
+    "date": 1796419310778,
+    "duration": 130000,
+    "left": {
+      "bet_amount": 2089125,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 10,
+      "name": "Shun - andromeda",
+      "normal_bettors": 26,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 934572,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 4,
+      "name": "Raidou EX",
+      "normal_bettors": 18,
+      "win_streak": -2
+    },
+    "sum": 138643904,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 12996
+    },
+    "date": 1796419546978,
+    "duration": 166199,
+    "left": {
+      "bet_amount": 744302,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Scaled wurm",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1880190,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 8,
+      "name": "Hururu",
+      "normal_bettors": 31,
+      "win_streak": 1
+    },
+    "sum": 138709677,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
