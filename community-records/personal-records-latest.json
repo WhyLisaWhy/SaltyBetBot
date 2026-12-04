@@ -954029,5 +954029,113 @@
     "sum": 2082,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1796410061378,
+    "duration": 143994,
+    "left": {
+      "bet_amount": 273654,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 13,
+      "name": "Robert 98",
+      "normal_bettors": 33,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 160137,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Ashura jmf",
+      "normal_bettors": 28,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1796410261604,
+    "duration": 140025,
+    "left": {
+      "bet_amount": 147574,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Joker EX3",
+      "normal_bettors": 23,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 384283,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 12,
+      "name": "Darun mister",
+      "normal_bettors": 36,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1796410441782,
+    "duration": 120200,
+    "left": {
+      "bet_amount": 68562,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 2,
+      "name": "Fangore",
+      "normal_bettors": 15,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 505375,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 15,
+      "name": "Copy dizzy",
+      "normal_bettors": 45,
+      "win_streak": -1
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1760
+    },
+    "date": 1796410697980,
+    "duration": 200199,
+    "left": {
+      "bet_amount": 195773,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 5,
+      "name": "Armor Guts",
+      "normal_bettors": 20,
+      "win_streak": 5
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 209342,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Urmnaf bort hyuga",
+      "normal_bettors": 12,
+      "win_streak": 1
+    },
+    "sum": 1760,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
