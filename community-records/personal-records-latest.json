@@ -947954,5 +947954,86 @@
     "sum": 4712,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 6504
+    },
+    "date": 1796366128381,
+    "duration": 186202,
+    "left": {
+      "bet_amount": 838086,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 10,
+      "name": "Kongara",
+      "normal_bettors": 33,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 350186,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Old gouken",
+      "normal_bettors": 22,
+      "win_streak": 1
+    },
+    "sum": 6504,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1796366358579,
+    "duration": 170197,
+    "left": {
+      "bet_amount": 190915,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 1,
+      "name": "Claus",
+      "normal_bettors": 20,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 670413,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 16,
+      "name": "Chikyuu dai sinka",
+      "normal_bettors": 37,
+      "win_streak": 3
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1991
+    },
+    "date": 1796366534782,
+    "duration": 120201,
+    "left": {
+      "bet_amount": 281848,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 11,
+      "name": "Megalon",
+      "normal_bettors": 18,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 752318,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 15,
+      "name": "Omega goenitz",
+      "normal_bettors": 40,
+      "win_streak": 5
+    },
+    "sum": 1991,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
