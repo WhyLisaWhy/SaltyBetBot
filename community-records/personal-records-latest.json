@@ -946768,5 +946768,140 @@
     "sum": 137958270,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 33852
+    },
+    "date": 1796358045986,
+    "duration": 160208,
+    "left": {
+      "bet_amount": 1344743,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Animus EX3",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1486466,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 10,
+      "name": "Annoying orange",
+      "normal_bettors": 29,
+      "win_streak": -1
+    },
+    "sum": 137978169,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 32364
+    },
+    "date": 1796358155980,
+    "duration": 56000,
+    "left": {
+      "bet_amount": 808750,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Saint kyo",
+      "normal_bettors": 14,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3426647,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 12,
+      "name": "Basilisk-s[0.98] EX3",
+      "normal_bettors": 32,
+      "win_streak": -1
+    },
+    "sum": 138008112,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 3564
+    },
+    "date": 1796358422182,
+    "duration": 206203,
+    "left": {
+      "bet_amount": 994887,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Ceridwen",
+      "normal_bettors": 23,
+      "win_streak": 4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3222319,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 9,
+      "name": "Lavaila",
+      "normal_bettors": 22,
+      "win_streak": -1
+    },
+    "sum": 138015680,
+    "tier": "X",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 15445
+    },
+    "date": 1796358562380,
+    "duration": 80203,
+    "left": {
+      "bet_amount": 734393,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Samus aran ax",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3926569,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 14,
+      "name": "Super better luigi",
+      "normal_bettors": 28,
+      "win_streak": -1
+    },
+    "sum": 138016780,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 28447
+    },
+    "date": 1796358742379,
+    "duration": 120002,
+    "left": {
+      "bet_amount": 1795938,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 7,
+      "name": "Fiorenza 2",
+      "normal_bettors": 26,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1122210,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 9,
+      "name": "Dash-hell",
+      "normal_bettors": 17,
+      "win_streak": -2
+    },
+    "sum": 138019658,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
