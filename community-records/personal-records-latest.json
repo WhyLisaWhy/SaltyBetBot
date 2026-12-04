@@ -948116,5 +948116,32 @@
     "sum": 4229,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 24183
+    },
+    "date": 1796368462181,
+    "duration": 86000,
+    "left": {
+      "bet_amount": 1460596,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 5,
+      "name": "Dig dug",
+      "normal_bettors": 21,
+      "win_streak": 4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 750956,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 6,
+      "name": "Arachnus",
+      "normal_bettors": 15,
+      "win_streak": 3
+    },
+    "sum": 137942041,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
