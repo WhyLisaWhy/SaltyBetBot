@@ -951383,5 +951383,140 @@
     "sum": 138068150,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 9168
+    },
+    "date": 1796392043181,
+    "duration": 114199,
+    "left": {
+      "bet_amount": 1863506,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 6,
+      "name": "Izanagi",
+      "normal_bettors": 24,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1146967,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Manly clark",
+      "normal_bettors": 21,
+      "win_streak": 1
+    },
+    "sum": 138086545,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 24450
+    },
+    "date": 1796392239379,
+    "duration": 136196,
+    "left": {
+      "bet_amount": 552348,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Youma soldier",
+      "normal_bettors": 10,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 5001639,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 13,
+      "name": "Makoto sawatari",
+      "normal_bettors": 37,
+      "win_streak": 1
+    },
+    "sum": 138092161,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 29832
+    },
+    "date": 1796392403382,
+    "duration": 104001,
+    "left": {
+      "bet_amount": 862785,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Dr.doom",
+      "normal_bettors": 17,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1974764,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 10,
+      "name": "Full power bojack",
+      "normal_bettors": 28,
+      "win_streak": 2
+    },
+    "sum": 138094848,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 30631
+    },
+    "date": 1796392539579,
+    "duration": 80196,
+    "left": {
+      "bet_amount": 960492,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Killer majinga",
+      "normal_bettors": 14,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2067316,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 12,
+      "name": "Gyaos",
+      "normal_bettors": 31,
+      "win_streak": 1
+    },
+    "sum": 138065016,
+    "tier": "X",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 11952
+    },
+    "date": 1796392675580,
+    "duration": 112001,
+    "left": {
+      "bet_amount": 6916212,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 8,
+      "name": "Super soldier",
+      "normal_bettors": 28,
+      "win_streak": 4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 461026,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 2,
+      "name": "Amagon",
+      "normal_bettors": 8,
+      "win_streak": -14
+    },
+    "sum": 138079040,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
