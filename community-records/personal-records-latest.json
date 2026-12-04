@@ -951950,5 +951950,113 @@
     "sum": 138129936,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 33133
+    },
+    "date": 1796395890178,
+    "duration": 99923,
+    "left": {
+      "bet_amount": 1610094,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 7,
+      "name": "Tain-ren",
+      "normal_bettors": 27,
+      "win_streak": 4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 981946,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Task force darkseid",
+      "normal_bettors": 16,
+      "win_streak": -8
+    },
+    "sum": 138165882,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 11273
+    },
+    "date": 1796396060381,
+    "duration": 116201,
+    "left": {
+      "bet_amount": 638234,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Ark EX8",
+      "normal_bettors": 12,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 6118983,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 13,
+      "name": "Shrek",
+      "normal_bettors": 40,
+      "win_streak": 1
+    },
+    "sum": 138185682,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 386
+    },
+    "date": 1796396210382,
+    "duration": 90000,
+    "left": {
+      "bet_amount": 822827,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 5,
+      "name": "Bootleg",
+      "normal_bettors": 25,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3317681,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 7,
+      "name": "God-gundam",
+      "normal_bettors": 20,
+      "win_streak": 0
+    },
+    "sum": 138186856,
+    "tier": "P",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1796396380579,
+    "duration": 109996,
+    "left": {
+      "bet_amount": 884622,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Boss black battler",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1982671,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 8,
+      "name": "Krauser-san",
+      "normal_bettors": 25,
+      "win_streak": 2
+    },
+    "sum": 138186470,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
