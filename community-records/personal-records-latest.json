@@ -948035,5 +948035,86 @@
     "sum": 1991,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 2735
+    },
+    "date": 1796366774780,
+    "duration": 176001,
+    "left": {
+      "bet_amount": 670044,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 20,
+      "name": "Miyabi",
+      "normal_bettors": 38,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 267225,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Old gouken",
+      "normal_bettors": 21,
+      "win_streak": 2
+    },
+    "sum": 2735,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 3822
+    },
+    "date": 1796367008983,
+    "duration": 174006,
+    "left": {
+      "bet_amount": 112545,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Chikyuu dai sinka",
+      "normal_bettors": 16,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 1055353,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 18,
+      "name": "Omega goenitz",
+      "normal_bettors": 42,
+      "win_streak": 6
+    },
+    "sum": 3822,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 4229
+    },
+    "date": 1796367436979,
+    "duration": 367792,
+    "left": {
+      "bet_amount": 147443,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Miyabi",
+      "normal_bettors": 24,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 1065282,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 26,
+      "name": "Omega goenitz",
+      "normal_bettors": 35,
+      "win_streak": 6
+    },
+    "sum": 4229,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
