@@ -953948,5 +953948,86 @@
     "sum": 1932,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 2406
+    },
+    "date": 1796409294780,
+    "duration": 220200,
+    "left": {
+      "bet_amount": 144565,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 10,
+      "name": "Master barnes",
+      "normal_bettors": 31,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 130722,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 9,
+      "name": "Kamehameha",
+      "normal_bettors": 33,
+      "win_streak": -1
+    },
+    "sum": 2406,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1796409637013,
+    "duration": 282233,
+    "left": {
+      "bet_amount": 97054,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Nyaruko",
+      "normal_bettors": 21,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 281618,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 16,
+      "name": "Baki-hanma ex",
+      "normal_bettors": 45,
+      "win_streak": 3
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 2082
+    },
+    "date": 1796409861180,
+    "duration": 164001,
+    "left": {
+      "bet_amount": 308592,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 13,
+      "name": "Joe higashi arrange",
+      "normal_bettors": 34,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 99430,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Shampoo",
+      "normal_bettors": 24,
+      "win_streak": 2
+    },
+    "sum": 2082,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
