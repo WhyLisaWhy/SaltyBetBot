@@ -955838,5 +955838,86 @@
     "sum": 138915577,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 31303
+    },
+    "date": 1796424861182,
+    "duration": 246201,
+    "left": {
+      "bet_amount": 2205284,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 10,
+      "name": "Black goku",
+      "normal_bettors": 30,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 966707,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 5,
+      "name": "New kiwami",
+      "normal_bettors": 17,
+      "win_streak": -1
+    },
+    "sum": 138976626,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 20543
+    },
+    "date": 1796425011193,
+    "duration": 90014,
+    "left": {
+      "bet_amount": 816363,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Mauru by inverse",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1937951,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 8,
+      "name": "Elsa guitly gear",
+      "normal_bettors": 26,
+      "win_streak": -3
+    },
+    "sum": 138990156,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 25980
+    },
+    "date": 1796425275576,
+    "duration": 204193,
+    "left": {
+      "bet_amount": 1033896,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Yasha-hime",
+      "normal_bettors": 19,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1251540,
+      "ignored_bettors": 14,
+      "illuminati_bettors": 5,
+      "name": "Cure blossom",
+      "normal_bettors": 26,
+      "win_streak": -1
+    },
+    "sum": 138969613,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
