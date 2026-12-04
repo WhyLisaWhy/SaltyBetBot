@@ -946282,5 +946282,140 @@
     "sum": 137860169,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1796355115580,
+    "duration": 93998,
+    "left": {
+      "bet_amount": 7802412,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 13,
+      "name": "Katakura kojuro",
+      "normal_bettors": 34,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 747618,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 4,
+      "name": "Poulet",
+      "normal_bettors": 11,
+      "win_streak": 1
+    },
+    "sum": 137891621,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 37444
+    },
+    "date": 1796355311782,
+    "duration": 136203,
+    "left": {
+      "bet_amount": 941349,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Ren-kun",
+      "normal_bettors": 19,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1823150,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 10,
+      "name": "Rion",
+      "normal_bettors": 25,
+      "win_streak": -2
+    },
+    "sum": 137891620,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 2185
+    },
+    "date": 1796355505979,
+    "duration": 134200,
+    "left": {
+      "bet_amount": 4634243,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 12,
+      "name": "The grandmapocalypse",
+      "normal_bettors": 31,
+      "win_streak": 5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 668966,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 3,
+      "name": "Yue hizoku",
+      "normal_bettors": 13,
+      "win_streak": -4
+    },
+    "sum": 137854176,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 2916
+    },
+    "date": 1796355681980,
+    "duration": 120001,
+    "left": {
+      "bet_amount": 2963180,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 12,
+      "name": "Azusa hinomori",
+      "normal_bettors": 30,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 916835,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Rude spawn",
+      "normal_bettors": 15,
+      "win_streak": -6
+    },
+    "sum": 137854492,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1174
+    },
+    "date": 1796355878182,
+    "duration": 136202,
+    "left": {
+      "bet_amount": 1532683,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 8,
+      "name": "Joe",
+      "normal_bettors": 24,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2597782,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Mr.karate ssf'2 plus",
+      "normal_bettors": 18,
+      "win_streak": 0
+    },
+    "sum": 137851576,
+    "tier": "P",
+    "winner": "Right"
   }
 ]
