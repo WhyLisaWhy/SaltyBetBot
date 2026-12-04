@@ -951518,5 +951518,140 @@
     "sum": 138079040,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 22992
+    },
+    "date": 1796392865788,
+    "duration": 132206,
+    "left": {
+      "bet_amount": 1649912,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 11,
+      "name": "Infiltration's decapre",
+      "normal_bettors": 27,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 860313,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Hamusu ix",
+      "normal_bettors": 13,
+      "win_streak": -8
+    },
+    "sum": 138079836,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 12871
+    },
+    "date": 1796393015980,
+    "duration": 96190,
+    "left": {
+      "bet_amount": 1468332,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 4,
+      "name": "Renna",
+      "normal_bettors": 21,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 838594,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 10,
+      "name": "Balrog EX4",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "sum": 138091660,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 24952
+    },
+    "date": 1796393306179,
+    "duration": 230200,
+    "left": {
+      "bet_amount": 1960358,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 11,
+      "name": "Tyrant EX",
+      "normal_bettors": 24,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 754443,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 4,
+      "name": "Devilbat-schilt",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "sum": 138098948,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 44083
+    },
+    "date": 1796393560379,
+    "duration": 194198,
+    "left": {
+      "bet_amount": 898786,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Aboras",
+      "normal_bettors": 13,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2130493,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 10,
+      "name": "Sahaquiel",
+      "normal_bettors": 31,
+      "win_streak": 1
+    },
+    "sum": 138073996,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 20258
+    },
+    "date": 1796393716380,
+    "duration": 90002,
+    "left": {
+      "bet_amount": 1058153,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Bern and lambda",
+      "normal_bettors": 15,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1358120,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 7,
+      "name": "Achi cirno",
+      "normal_bettors": 24,
+      "win_streak": -1
+    },
+    "sum": 138029913,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
