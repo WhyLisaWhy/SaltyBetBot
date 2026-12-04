@@ -951032,5 +951032,86 @@
     "sum": 10290,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1796388658381,
+    "duration": 115999,
+    "left": {
+      "bet_amount": 173984,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Slash",
+      "normal_bettors": 14,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 322339,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 11,
+      "name": "Moriya_yae",
+      "normal_bettors": 38,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 2383
+    },
+    "date": 1796388878582,
+    "duration": 160000,
+    "left": {
+      "bet_amount": 182726,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 12,
+      "name": "Achamo",
+      "normal_bettors": 13,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 461438,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 12,
+      "name": "Dudley K",
+      "normal_bettors": 41,
+      "win_streak": 1
+    },
+    "sum": 2383,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 3322
+    },
+    "date": 1796389144781,
+    "duration": 206203,
+    "left": {
+      "bet_amount": 376573,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 17,
+      "name": "Yamazaki cvs2",
+      "normal_bettors": 32,
+      "win_streak": 7
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 302778,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Chun-li_a",
+      "normal_bettors": 19,
+      "win_streak": 1
+    },
+    "sum": 3322,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
