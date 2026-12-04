@@ -946147,5 +946147,140 @@
     "sum": 137871878,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1796354248983,
+    "duration": 124204,
+    "left": {
+      "bet_amount": 3267861,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 7,
+      "name": "Marvin the martian",
+      "normal_bettors": 27,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1132803,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "The noid",
+      "normal_bettors": 21,
+      "win_streak": -1
+    },
+    "sum": 137842031,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 10358
+    },
+    "date": 1796354444982,
+    "duration": 140003,
+    "left": {
+      "bet_amount": 3184589,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 9,
+      "name": "Myzr delta",
+      "normal_bettors": 31,
+      "win_streak": 4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 701191,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Akashima",
+      "normal_bettors": 14,
+      "win_streak": -2
+    },
+    "sum": 137842032,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 41136
+    },
+    "date": 1796354581219,
+    "duration": 76237,
+    "left": {
+      "bet_amount": 1859495,
+      "ignored_bettors": 14,
+      "illuminati_bettors": 7,
+      "name": "Gogan",
+      "normal_bettors": 20,
+      "win_streak": 6
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1316514,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Dd fei fei",
+      "normal_bettors": 18,
+      "win_streak": -1
+    },
+    "sum": 137831674,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1796354805398,
+    "duration": 164219,
+    "left": {
+      "bet_amount": 4342311,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 10,
+      "name": "Kthanid",
+      "normal_bettors": 32,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 704102,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Renge miyauchi",
+      "normal_bettors": 13,
+      "win_streak": -1
+    },
+    "sum": 137860168,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 27095
+    },
+    "date": 1796354961581,
+    "duration": 96198,
+    "left": {
+      "bet_amount": 1011383,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 6,
+      "name": "Maxim kischine",
+      "normal_bettors": 17,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1205438,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Lian-d",
+      "normal_bettors": 23,
+      "win_streak": -1
+    },
+    "sum": 137860169,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
