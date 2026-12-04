@@ -949952,5 +949952,140 @@
     "sum": 138230648,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 18779
+    },
+    "date": 1796380391582,
+    "duration": 136192,
+    "left": {
+      "bet_amount": 1769644,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 7,
+      "name": "Ettoman",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 787411,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Shadow agent",
+      "normal_bettors": 7,
+      "win_streak": -3
+    },
+    "sum": 138239525,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 26569
+    },
+    "date": 1796380571780,
+    "duration": 116198,
+    "left": {
+      "bet_amount": 2526435,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 9,
+      "name": "Milan flare mass",
+      "normal_bettors": 22,
+      "win_streak": 7
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 426559,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Chrome dome",
+      "normal_bettors": 5,
+      "win_streak": 1
+    },
+    "sum": 138247794,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1796380771781,
+    "duration": 140002,
+    "left": {
+      "bet_amount": 3532673,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Nina EX",
+      "normal_bettors": 14,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 861959,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 4,
+      "name": "Oozura bebi",
+      "normal_bettors": 11,
+      "win_streak": 1
+    },
+    "sum": 138221225,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1796380991979,
+    "duration": 155999,
+    "left": {
+      "bet_amount": 873490,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Dsp's dan",
+      "normal_bettors": 9,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1208536,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 7,
+      "name": "Elena SF3",
+      "normal_bettors": 15,
+      "win_streak": -2
+    },
+    "sum": 138221226,
+    "tier": "P",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 28339
+    },
+    "date": 1796381126185,
+    "duration": 80003,
+    "left": {
+      "bet_amount": 1114777,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Mvc2 cyclops",
+      "normal_bettors": 10,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1394466,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 6,
+      "name": "Undyne",
+      "normal_bettors": 16,
+      "win_streak": 3
+    },
+    "sum": 138221225,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
