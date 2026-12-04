@@ -949817,5 +949817,140 @@
     "sum": 138196303,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1796379506978,
+    "duration": 108198,
+    "left": {
+      "bet_amount": 59127569,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 11,
+      "name": "Red hulk",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 427386,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Ky GG",
+      "normal_bettors": 6,
+      "win_streak": -14
+    },
+    "sum": 138212662,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 17020
+    },
+    "date": 1796379728984,
+    "duration": 164005,
+    "left": {
+      "bet_amount": 1358151,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 7,
+      "name": "Corin",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1665559,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Cheddah gief",
+      "normal_bettors": 10,
+      "win_streak": -1
+    },
+    "sum": 138212661,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 27948
+    },
+    "date": 1796379855182,
+    "duration": 70000,
+    "left": {
+      "bet_amount": 709650,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Puppet yukino",
+      "normal_bettors": 7,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1786386,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 8,
+      "name": "Skolldir",
+      "normal_bettors": 17,
+      "win_streak": 3
+    },
+    "sum": 138233276,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 38225
+    },
+    "date": 1796380009181,
+    "duration": 100003,
+    "left": {
+      "bet_amount": 866083,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Arabian moon",
+      "normal_bettors": 6,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1269328,
+      "ignored_bettors": 14,
+      "illuminati_bettors": 6,
+      "name": "Mask the griffon",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "sum": 138205328,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 3754
+    },
+    "date": 1796380195386,
+    "duration": 126004,
+    "left": {
+      "bet_amount": 1880407,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 8,
+      "name": "Happy.valentine",
+      "normal_bettors": 16,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 791538,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Arima_miyako",
+      "normal_bettors": 11,
+      "win_streak": -9
+    },
+    "sum": 138230648,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
