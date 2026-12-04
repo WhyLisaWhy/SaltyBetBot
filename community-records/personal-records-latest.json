@@ -944743,5 +944743,140 @@
     "sum": 1550,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1796343602580,
+    "duration": 150204,
+    "left": {
+      "bet_amount": 235127,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 15,
+      "name": "Vegeta gt",
+      "normal_bettors": 30,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 290921,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Kirigamine kiriko",
+      "normal_bettors": 24,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 3456
+    },
+    "date": 1796343772780,
+    "duration": 110189,
+    "left": {
+      "bet_amount": 298656,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 9,
+      "name": "Jyubei yagyu EX3",
+      "normal_bettors": 31,
+      "win_streak": -3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 245194,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Ume",
+      "normal_bettors": 26,
+      "win_streak": 1
+    },
+    "sum": 3456,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 6261
+    },
+    "date": 1796344018982,
+    "duration": 186202,
+    "left": {
+      "bet_amount": 496964,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 12,
+      "name": "Adam EX3",
+      "normal_bettors": 37,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 121744,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Bekkamu2",
+      "normal_bettors": 20,
+      "win_streak": -6
+    },
+    "sum": 6261,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1796344232980,
+    "duration": 153999,
+    "left": {
+      "bet_amount": 260348,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Hiro-ex",
+      "normal_bettors": 14,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 459942,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 13,
+      "name": "Waifu misuzu EX7",
+      "normal_bettors": 43,
+      "win_streak": 2
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 2425
+    },
+    "date": 1796344415180,
+    "duration": 126002,
+    "left": {
+      "bet_amount": 602476,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 12,
+      "name": "Vergil2",
+      "normal_bettors": 34,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 168458,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Biped EX7",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "sum": 2425,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
