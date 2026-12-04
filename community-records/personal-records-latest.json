@@ -951275,5 +951275,113 @@
     "sum": 138118244,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 26905
+    },
+    "date": 1796391412581,
+    "duration": 119992,
+    "left": {
+      "bet_amount": 1862710,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 10,
+      "name": "Task force green arrow",
+      "normal_bettors": 24,
+      "win_streak": 4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 720824,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 3,
+      "name": "Dooby dummy",
+      "normal_bettors": 17,
+      "win_streak": -3
+    },
+    "sum": 138116375,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 23082
+    },
+    "date": 1796391572780,
+    "duration": 100201,
+    "left": {
+      "bet_amount": 3714274,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 12,
+      "name": "Gonzales s-r",
+      "normal_bettors": 33,
+      "win_streak": 12
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 610640,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Dizzy",
+      "normal_bettors": 12,
+      "win_streak": -1
+    },
+    "sum": 138089470,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 16343
+    },
+    "date": 1796391722980,
+    "duration": 90198,
+    "left": {
+      "bet_amount": 6648360,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 12,
+      "name": "Prishe",
+      "normal_bettors": 31,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 718231,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Genma saotome iqs",
+      "normal_bettors": 14,
+      "win_streak": -1
+    },
+    "sum": 138066388,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 35682
+    },
+    "date": 1796391872981,
+    "duration": 89998,
+    "left": {
+      "bet_amount": 1793570,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 10,
+      "name": "Godzilla(gb)",
+      "normal_bettors": 28,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 942986,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Sheeva",
+      "normal_bettors": 16,
+      "win_streak": -2
+    },
+    "sum": 138068150,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
