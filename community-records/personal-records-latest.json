@@ -953354,5 +953354,86 @@
     "sum": 138549216,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1796404919382,
+    "duration": 200200,
+    "left": {
+      "bet_amount": 2378948,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 6,
+      "name": "Ukitake",
+      "normal_bettors": 24,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1012469,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Asagi kun",
+      "normal_bettors": 22,
+      "win_streak": -2
+    },
+    "sum": 138549723,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 19670
+    },
+    "date": 1796405103580,
+    "duration": 124199,
+    "left": {
+      "bet_amount": 1250471,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 5,
+      "name": "Margaretha_solin",
+      "normal_bettors": 24,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1229640,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Jubei yamada special",
+      "normal_bettors": 20,
+      "win_streak": 3
+    },
+    "sum": 138549722,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 3727
+    },
+    "date": 1796405309781,
+    "duration": 140179,
+    "left": {
+      "bet_amount": 8518588,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 8,
+      "name": "Shenlong_gundam",
+      "normal_bettors": 31,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 715351,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Maxime",
+      "normal_bettors": 17,
+      "win_streak": 1
+    },
+    "sum": 138569411,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
