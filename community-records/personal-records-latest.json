@@ -947632,5 +947632,111 @@
     "sum": 137942647,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 40779
+    },
+    "date": 1796363314180,
+    "duration": 100199,
+    "left": {
+      "bet_amount": 3241695,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 13,
+      "name": "Baki-hanma EX3",
+      "normal_bettors": 28,
+      "win_streak": 9
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 997058,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Gargoyle2",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "sum": 137978008,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 25472
+    },
+    "date": 1796363454181,
+    "duration": 80000,
+    "left": {
+      "bet_amount": 2605073,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 7,
+      "name": "Kash",
+      "normal_bettors": 26,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1266367,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Alex_a",
+      "normal_bettors": 18,
+      "win_streak": -2
+    },
+    "sum": 137937229,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": "None",
+    "date": 1796363581664,
+    "duration": 67483,
+    "left": {
+      "bet_amount": 336907,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 13,
+      "name": "Yoko littner",
+      "normal_bettors": 30,
+      "win_streak": 7
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 366807,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 3,
+      "name": "Ruputna",
+      "normal_bettors": 16,
+      "win_streak": -3
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1796363994579,
+    "duration": 140006,
+    "left": {
+      "bet_amount": 493194,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Ryu mvc1",
+      "normal_bettors": 21,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 865570,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 17,
+      "name": "Miyabi",
+      "normal_bettors": 33,
+      "win_streak": -1
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
