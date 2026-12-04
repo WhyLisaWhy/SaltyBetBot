@@ -950762,5 +950762,86 @@
     "sum": 138090372,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 6781
+    },
+    "date": 1796385803781,
+    "duration": 89999,
+    "left": {
+      "bet_amount": 7507480,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 13,
+      "name": "Regular ass iori",
+      "normal_bettors": 31,
+      "win_streak": 5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 667821,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 3,
+      "name": "Yuda",
+      "normal_bettors": 12,
+      "win_streak": -6
+    },
+    "sum": 138090955,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 17992
+    },
+    "date": 1796385982181,
+    "duration": 118200,
+    "left": {
+      "bet_amount": 5541419,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 11,
+      "name": "Lenja",
+      "normal_bettors": 33,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 736316,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Androide 17",
+      "normal_bettors": 13,
+      "win_streak": 2
+    },
+    "sum": 138091558,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1796386440381,
+    "duration": 186201,
+    "left": {
+      "bet_amount": 129971,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 13,
+      "name": "Ernie the giant chicken",
+      "normal_bettors": 36,
+      "win_streak": 6
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 37602,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 3,
+      "name": "Rinrin",
+      "normal_bettors": 15,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
