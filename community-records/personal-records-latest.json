@@ -950519,5 +950519,86 @@
     "sum": 138114350,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1796384086394,
+    "duration": 60013,
+    "left": {
+      "bet_amount": 1437507,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 6,
+      "name": "Foz",
+      "normal_bettors": 22,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1430234,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Alan",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "sum": 138130993,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 31705
+    },
+    "date": 1796384296584,
+    "duration": 150002,
+    "left": {
+      "bet_amount": 1830874,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 11,
+      "name": "Kawakaze",
+      "normal_bettors": 25,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1145900,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Kencyan",
+      "normal_bettors": 18,
+      "win_streak": 2
+    },
+    "sum": 138130992,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 19282
+    },
+    "date": 1796384552780,
+    "duration": 189997,
+    "left": {
+      "bet_amount": 699484,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Crazy mukuro",
+      "normal_bettors": 10,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1897705,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 7,
+      "name": "Awakened okina",
+      "normal_bettors": 27,
+      "win_streak": -1
+    },
+    "sum": 138150498,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
