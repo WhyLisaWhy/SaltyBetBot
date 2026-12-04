@@ -954137,5 +954137,113 @@
     "sum": 1760,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1796410984184,
+    "duration": 226201,
+    "left": {
+      "bet_amount": 19169,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 0,
+      "name": "Master barnes",
+      "normal_bettors": 7,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 421256,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 12,
+      "name": "Baki-hanma ex",
+      "normal_bettors": 21,
+      "win_streak": 4
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1621
+    },
+    "date": 1796411184379,
+    "duration": 146198,
+    "left": {
+      "bet_amount": 536752,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 14,
+      "name": "Shampoo",
+      "normal_bettors": 46,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 161735,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Ashura jmf",
+      "normal_bettors": 15,
+      "win_streak": 2
+    },
+    "sum": 1621,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 2108
+    },
+    "date": 1796411378581,
+    "duration": 134200,
+    "left": {
+      "bet_amount": 100841,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 10,
+      "name": "Darun mister",
+      "normal_bettors": 17,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 635482,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 16,
+      "name": "Copy dizzy",
+      "normal_bettors": 46,
+      "win_streak": 1
+    },
+    "sum": 2108,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 2442
+    },
+    "date": 1796411718779,
+    "duration": 280198,
+    "left": {
+      "bet_amount": 106709,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 9,
+      "name": "Armor Guts",
+      "normal_bettors": 21,
+      "win_streak": 6
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 694339,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 16,
+      "name": "Baki-hanma ex",
+      "normal_bettors": 40,
+      "win_streak": 5
+    },
+    "sum": 2442,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
