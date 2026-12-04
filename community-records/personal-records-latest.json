@@ -945067,5 +945067,113 @@
     "sum": 137654169,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1796347239380,
+    "duration": 79998,
+    "left": {
+      "bet_amount": 774210,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Syaraaaa!",
+      "normal_bettors": 16,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2307753,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 11,
+      "name": "Juggernaut msh",
+      "normal_bettors": 31,
+      "win_streak": -1
+    },
+    "sum": 137655408,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 25424
+    },
+    "date": 1796347399580,
+    "duration": 106196,
+    "left": {
+      "bet_amount": 4534387,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 12,
+      "name": "Hunter alpha",
+      "normal_bettors": 29,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 810575,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 3,
+      "name": "Franko",
+      "normal_bettors": 13,
+      "win_streak": -8
+    },
+    "sum": 137655409,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 401
+    },
+    "date": 1796347599781,
+    "duration": 140201,
+    "left": {
+      "bet_amount": 706486,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Lanky kong",
+      "normal_bettors": 13,
+      "win_streak": -12
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 59772656,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 14,
+      "name": "Cell is gonna blow!",
+      "normal_bettors": 32,
+      "win_streak": 1
+    },
+    "sum": 137659929,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 25657
+    },
+    "date": 1796347813980,
+    "duration": 154200,
+    "left": {
+      "bet_amount": 1162731,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 5,
+      "name": "Reimu-q",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1039047,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 8,
+      "name": "W arcueid",
+      "normal_bettors": 22,
+      "win_streak": 1
+    },
+    "sum": 137659934,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
