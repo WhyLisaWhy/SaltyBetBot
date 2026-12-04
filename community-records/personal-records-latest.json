@@ -954353,5 +954353,86 @@
     "sum": 138635867,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 27948
+    },
+    "date": 1796414685179,
+    "duration": 76200,
+    "left": {
+      "bet_amount": 6507353,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 12,
+      "name": "Magneto_cota",
+      "normal_bettors": 38,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 679139,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Gaira caffeine",
+      "normal_bettors": 11,
+      "win_streak": -1
+    },
+    "sum": 138652155,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 21025
+    },
+    "date": 1796414859181,
+    "duration": 110001,
+    "left": {
+      "bet_amount": 1264217,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Nyal",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1278895,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 9,
+      "name": "A-sachiel",
+      "normal_bettors": 30,
+      "win_streak": -3
+    },
+    "sum": 138655060,
+    "tier": "X",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 21273
+    },
+    "date": 1796415059380,
+    "duration": 143999,
+    "left": {
+      "bet_amount": 2178181,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 10,
+      "name": "Destoroyah ex",
+      "normal_bettors": 29,
+      "win_streak": -5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 718002,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 4,
+      "name": "Heracross",
+      "normal_bettors": 12,
+      "win_streak": -5
+    },
+    "sum": 138675982,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
