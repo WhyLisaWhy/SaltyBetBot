@@ -954299,5 +954299,59 @@
     "sum": 3103,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 18119
+    },
+    "date": 1796414362780,
+    "duration": 119997,
+    "left": {
+      "bet_amount": 1164258,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Kingbehinnmoth",
+      "normal_bettors": 13,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1511240,
+      "ignored_bettors": 20,
+      "illuminati_bettors": 9,
+      "name": "Lilith aileron",
+      "normal_bettors": 27,
+      "win_streak": 1
+    },
+    "sum": 138622073,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 24025
+    },
+    "date": 1796414548980,
+    "duration": 130000,
+    "left": {
+      "bet_amount": 1487541,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Menat",
+      "normal_bettors": 21,
+      "win_streak": -11
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2170118,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 9,
+      "name": "Aselia",
+      "normal_bettors": 26,
+      "win_streak": 2
+    },
+    "sum": 138635867,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
