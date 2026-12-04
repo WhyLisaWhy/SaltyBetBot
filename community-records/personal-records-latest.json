@@ -951653,5 +951653,113 @@
     "sum": 138029913,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 29088
+    },
+    "date": 1796393946585,
+    "duration": 169996,
+    "left": {
+      "bet_amount": 711006,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Ken IV",
+      "normal_bettors": 23,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2990599,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 11,
+      "name": "Bang EX2",
+      "normal_bettors": 21,
+      "win_streak": -2
+    },
+    "sum": 138045465,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 19771
+    },
+    "date": 1796394096782,
+    "duration": 94003,
+    "left": {
+      "bet_amount": 1396851,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Knyacki",
+      "normal_bettors": 15,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1271683,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 7,
+      "name": "Yang adam",
+      "normal_bettors": 28,
+      "win_streak": -1
+    },
+    "sum": 138016377,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 2317
+    },
+    "date": 1796394362980,
+    "duration": 206199,
+    "left": {
+      "bet_amount": 988367,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 5,
+      "name": "Bad box art megaman",
+      "normal_bettors": 17,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1820636,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 10,
+      "name": "The vampire savior",
+      "normal_bettors": 29,
+      "win_streak": 2
+    },
+    "sum": 138037762,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 23896
+    },
+    "date": 1796394497179,
+    "duration": 74197,
+    "left": {
+      "bet_amount": 861647,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Ushio",
+      "normal_bettors": 17,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1773272,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 10,
+      "name": "Debonea",
+      "normal_bettors": 28,
+      "win_streak": -1
+    },
+    "sum": 138035445,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
