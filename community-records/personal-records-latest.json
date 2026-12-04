@@ -954245,5 +954245,32 @@
     "sum": 2442,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 2816
+    },
+    "date": 1796411920979,
+    "duration": 142198,
+    "left": {
+      "bet_amount": 78840,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Shampoo",
+      "normal_bettors": 22,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 771715,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 19,
+      "name": "Copy dizzy",
+      "normal_bettors": 33,
+      "win_streak": 2
+    },
+    "sum": 2816,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
