@@ -947738,5 +947738,86 @@
     "sum": 1550,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 2432
+    },
+    "date": 1796364250781,
+    "duration": 196002,
+    "left": {
+      "bet_amount": 230823,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Kat",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 1296197,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 14,
+      "name": "Konoha mvc",
+      "normal_bettors": 38,
+      "win_streak": 2
+    },
+    "sum": 2432,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 2865
+    },
+    "date": 1796364500980,
+    "duration": 195999,
+    "left": {
+      "bet_amount": 139566,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Selley",
+      "normal_bettors": 22,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 1364870,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 12,
+      "name": "Kongara",
+      "normal_bettors": 33,
+      "win_streak": -2
+    },
+    "sum": 2865,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 3158
+    },
+    "date": 1796364801380,
+    "duration": 246200,
+    "left": {
+      "bet_amount": 1142932,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Shanghai doll",
+      "normal_bettors": 30,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 312961,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 9,
+      "name": "Old gouken",
+      "normal_bettors": 24,
+      "win_streak": -1
+    },
+    "sum": 3158,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
