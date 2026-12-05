@@ -964505,5 +964505,140 @@
     "sum": 138759712,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 14400
+    },
+    "date": 1796493813381,
+    "duration": 160199,
+    "left": {
+      "bet_amount": 1304612,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 4,
+      "name": "Condor heads",
+      "normal_bettors": 18,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1218233,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 8,
+      "name": "Azusa",
+      "normal_bettors": 24,
+      "win_streak": 4
+    },
+    "sum": 138791897,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 33814
+    },
+    "date": 1796493983377,
+    "duration": 109998,
+    "left": {
+      "bet_amount": 2185417,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 11,
+      "name": "Evil karin",
+      "normal_bettors": 24,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 714744,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Shaolon",
+      "normal_bettors": 16,
+      "win_streak": -8
+    },
+    "sum": 138777497,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1796494149581,
+    "duration": 106001,
+    "left": {
+      "bet_amount": 1514907,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 8,
+      "name": "Rubber soul",
+      "normal_bettors": 26,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1450239,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Jilche",
+      "normal_bettors": 17,
+      "win_streak": -1
+    },
+    "sum": 138743683,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1796
+    },
+    "date": 1796494349779,
+    "duration": 140198,
+    "left": {
+      "bet_amount": 1226939,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Zangief-f.o",
+      "normal_bettors": 22,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1504460,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 8,
+      "name": "Hakolen-sbs EX3",
+      "normal_bettors": 20,
+      "win_streak": 2
+    },
+    "sum": 138743684,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 21876
+    },
+    "date": 1796494503786,
+    "duration": 90006,
+    "left": {
+      "bet_amount": 906222,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Gomora ug",
+      "normal_bettors": 8,
+      "win_streak": -6
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2276475,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 12,
+      "name": "Superior dragon",
+      "normal_bettors": 34,
+      "win_streak": -4
+    },
+    "sum": 138745884,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
