@@ -957134,5 +957134,113 @@
     "sum": 1550,
     "tier": "X",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 2292
+    },
+    "date": 1796434374579,
+    "duration": 74003,
+    "left": {
+      "bet_amount": 377353,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 22,
+      "name": "Black swordsman",
+      "normal_bettors": 34,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 298817,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 11,
+      "name": "Salamand-e",
+      "normal_bettors": 28,
+      "win_streak": 1
+    },
+    "sum": 2292,
+    "tier": "X",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1796434600781,
+    "duration": 155999,
+    "left": {
+      "bet_amount": 346029,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 21,
+      "name": "Tomuni x jinmen",
+      "normal_bettors": 35,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 328128,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Sho ryu",
+      "normal_bettors": 28,
+      "win_streak": -3
+    },
+    "sum": 1550,
+    "tier": "X",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 3014
+    },
+    "date": 1796434730981,
+    "duration": 70202,
+    "left": {
+      "bet_amount": 73688,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Superkouji",
+      "normal_bettors": 19,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 587571,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 25,
+      "name": "Death dhl & kenshin",
+      "normal_bettors": 41,
+      "win_streak": 1
+    },
+    "sum": 3014,
+    "tier": "X",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 3391
+    },
+    "date": 1796434951180,
+    "duration": 156201,
+    "left": {
+      "bet_amount": 437902,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 14,
+      "name": "Xtreme 2 zero",
+      "normal_bettors": 32,
+      "win_streak": 5
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 189152,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 11,
+      "name": "Boss igniz",
+      "normal_bettors": 23,
+      "win_streak": 1
+    },
+    "sum": 3391,
+    "tier": "X",
+    "winner": "Right"
   }
 ]
