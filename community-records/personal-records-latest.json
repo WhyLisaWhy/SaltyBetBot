@@ -956918,5 +956918,86 @@
     "sum": 139043100,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 22441
+    },
+    "date": 1796432543182,
+    "duration": 106004,
+    "left": {
+      "bet_amount": 932341,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Galford nrf",
+      "normal_bettors": 14,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4044168,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 16,
+      "name": "Pierre",
+      "normal_bettors": 32,
+      "win_streak": 1
+    },
+    "sum": 139044181,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 24189
+    },
+    "date": 1796432717379,
+    "duration": 113995,
+    "left": {
+      "bet_amount": 3939279,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 14,
+      "name": "Miki sayaka",
+      "normal_bettors": 33,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1914528,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Werleck EX3",
+      "normal_bettors": 15,
+      "win_streak": 1
+    },
+    "sum": 139021740,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1796432858779,
+    "duration": 81333,
+    "left": {
+      "bet_amount": 3763887,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 10,
+      "name": "Pupazz",
+      "normal_bettors": 21,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1313908,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 9,
+      "name": "Magneto mvc2",
+      "normal_bettors": 28,
+      "win_streak": -2
+    },
+    "sum": 139033425,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
