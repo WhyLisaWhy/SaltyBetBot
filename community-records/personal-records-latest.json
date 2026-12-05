@@ -966881,5 +966881,140 @@
     "sum": 138650650,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 24305
+    },
+    "date": 1796511857580,
+    "duration": 170202,
+    "left": {
+      "bet_amount": 1996569,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 13,
+      "name": "D4 reimu",
+      "normal_bettors": 28,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 930619,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 3,
+      "name": "Spin akuma",
+      "normal_bettors": 18,
+      "win_streak": -4
+    },
+    "sum": 138653763,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 31906
+    },
+    "date": 1796512041779,
+    "duration": 124191,
+    "left": {
+      "bet_amount": 1652736,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 11,
+      "name": "Victor chase",
+      "normal_bettors": 30,
+      "win_streak": 6
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1073762,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "M.a.d",
+      "normal_bettors": 18,
+      "win_streak": 2
+    },
+    "sum": 138704581,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 26348
+    },
+    "date": 1796512247981,
+    "duration": 146201,
+    "left": {
+      "bet_amount": 1087502,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Grebam EX",
+      "normal_bettors": 13,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1518718,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 9,
+      "name": "Sagume kishin",
+      "normal_bettors": 32,
+      "win_streak": -2
+    },
+    "sum": 138672675,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 26989
+    },
+    "date": 1796512413979,
+    "duration": 111997,
+    "left": {
+      "bet_amount": 821122,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Tourney pikachu",
+      "normal_bettors": 14,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2270755,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 12,
+      "name": "Ryumaou",
+      "normal_bettors": 28,
+      "win_streak": -1
+    },
+    "sum": 138708601,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 23439
+    },
+    "date": 1796512654182,
+    "duration": 180204,
+    "left": {
+      "bet_amount": 1566860,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 10,
+      "name": "Riot",
+      "normal_bettors": 22,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1522818,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 6,
+      "name": "Princess",
+      "normal_bettors": 19,
+      "win_streak": 1
+    },
+    "sum": 138718246,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
