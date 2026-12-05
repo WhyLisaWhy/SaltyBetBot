@@ -962156,5 +962156,86 @@
     "sum": 138985230,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 43480
+    },
+    "date": 1796476841980,
+    "duration": 146198,
+    "left": {
+      "bet_amount": 750874,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 4,
+      "name": "Ganondorf mythos",
+      "normal_bettors": 19,
+      "win_streak": 7
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1789541,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 9,
+      "name": "Dou zou man",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "sum": 138941906,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1977
+    },
+    "date": 1796477017981,
+    "duration": 115999,
+    "left": {
+      "bet_amount": 2875691,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 9,
+      "name": "Lee rekka",
+      "normal_bettors": 23,
+      "win_streak": 7
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 661126,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Pairon",
+      "normal_bettors": 15,
+      "win_streak": -2
+    },
+    "sum": 138898426,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 21295
+    },
+    "date": 1796477232182,
+    "duration": 160000,
+    "left": {
+      "bet_amount": 1811013,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 10,
+      "name": "Armor Guts",
+      "normal_bettors": 23,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1021203,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Cagney carnation",
+      "normal_bettors": 16,
+      "win_streak": -3
+    },
+    "sum": 138898881,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
