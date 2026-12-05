@@ -959213,5 +959213,86 @@
     "sum": 138830726,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 31169
+    },
+    "date": 1796452628983,
+    "duration": 160202,
+    "left": {
+      "bet_amount": 1298047,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 9,
+      "name": "M-lancer",
+      "normal_bettors": 19,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1069482,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Sendai miko",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "sum": 138851827,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 17597
+    },
+    "date": 1796452758994,
+    "duration": 74012,
+    "left": {
+      "bet_amount": 1022216,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Miku_tt",
+      "normal_bettors": 14,
+      "win_streak": -5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1384548,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 7,
+      "name": "Timothy hawk",
+      "normal_bettors": 25,
+      "win_streak": 2
+    },
+    "sum": 138820658,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 31682
+    },
+    "date": 1796452915179,
+    "duration": 95998,
+    "left": {
+      "bet_amount": 1003956,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Cyborg_t-8p",
+      "normal_bettors": 10,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1988941,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 10,
+      "name": "Arina",
+      "normal_bettors": 31,
+      "win_streak": 2
+    },
+    "sum": 138803061,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
