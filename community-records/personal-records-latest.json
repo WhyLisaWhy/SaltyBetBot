@@ -963614,5 +963614,32 @@
     "sum": 1550,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1796488118801,
+    "duration": 120014,
+    "left": {
+      "bet_amount": 805362,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Mirage",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2175929,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 9,
+      "name": "Bokosuka wars",
+      "normal_bettors": 21,
+      "win_streak": -2
+    },
+    "sum": 138911894,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
