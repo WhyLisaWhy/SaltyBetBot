@@ -962831,5 +962831,113 @@
     "sum": 138989218,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 2342
+    },
+    "date": 1796481363578,
+    "duration": 164196,
+    "left": {
+      "bet_amount": 2457076,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 11,
+      "name": "Fubuki",
+      "normal_bettors": 27,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 687083,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 4,
+      "name": "Chaka EX3",
+      "normal_bettors": 13,
+      "win_streak": -2
+    },
+    "sum": 138991631,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 24944
+    },
+    "date": 1796481549782,
+    "duration": 130205,
+    "left": {
+      "bet_amount": 1480010,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 7,
+      "name": "Baikinman",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1046794,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "A cheerful traveler",
+      "normal_bettors": 24,
+      "win_streak": 2
+    },
+    "sum": 138989289,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 7470
+    },
+    "date": 1796481703782,
+    "duration": 90004,
+    "left": {
+      "bet_amount": 2014785,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 11,
+      "name": "Franco bash rb2",
+      "normal_bettors": 23,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1137008,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 3,
+      "name": "Elpizo",
+      "normal_bettors": 19,
+      "win_streak": 1
+    },
+    "sum": 138964345,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 298
+    },
+    "date": 1796481859979,
+    "duration": 90204,
+    "left": {
+      "bet_amount": 3793068,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 13,
+      "name": "Mahvel ken",
+      "normal_bettors": 35,
+      "win_streak": 7
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 777610,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Azure",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "sum": 138956875,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
