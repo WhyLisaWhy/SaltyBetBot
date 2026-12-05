@@ -959294,5 +959294,140 @@
     "sum": 138803061,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 21559
+    },
+    "date": 1796453125384,
+    "duration": 156201,
+    "left": {
+      "bet_amount": 1174356,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 6,
+      "name": "Dachon",
+      "normal_bettors": 15,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 906532,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 7,
+      "name": "Hamburglar",
+      "normal_bettors": 23,
+      "win_streak": -1
+    },
+    "sum": 138818803,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 13013
+    },
+    "date": 1796453379580,
+    "duration": 200196,
+    "left": {
+      "bet_amount": 851322,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 5,
+      "name": "Jo'on & shion yorigami",
+      "normal_bettors": 21,
+      "win_streak": 4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 913770,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 8,
+      "name": "Kotiya sanae",
+      "normal_bettors": 22,
+      "win_streak": 1
+    },
+    "sum": 138846083,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 2312
+    },
+    "date": 1796453529785,
+    "duration": 94204,
+    "left": {
+      "bet_amount": 3955977,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 8,
+      "name": "Yamazaki cvs2",
+      "normal_bettors": 27,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 580421,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Ryu CVS",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "sum": 138859841,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 26986
+    },
+    "date": 1796453709782,
+    "duration": 119998,
+    "left": {
+      "bet_amount": 1478719,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 6,
+      "name": "Fitzgerald",
+      "normal_bettors": 25,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 756785,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Hitosyura ex",
+      "normal_bettors": 14,
+      "win_streak": -2
+    },
+    "sum": 138860181,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 21435
+    },
+    "date": 1796453892021,
+    "duration": 122242,
+    "left": {
+      "bet_amount": 1653817,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 8,
+      "name": "Ae86",
+      "normal_bettors": 24,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 785382,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Gander",
+      "normal_bettors": 14,
+      "win_streak": -5
+    },
+    "sum": 138911095,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
