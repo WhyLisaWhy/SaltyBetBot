@@ -966368,5 +966368,86 @@
     "sum": 2668,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1796506609382,
+    "duration": 109998,
+    "left": {
+      "bet_amount": 113570,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "King dedede ssbb",
+      "normal_bettors": 15,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 242284,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 14,
+      "name": "Q-bee ex",
+      "normal_bettors": 35,
+      "win_streak": -3
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1796506843581,
+    "duration": 170201,
+    "left": {
+      "bet_amount": 294896,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 11,
+      "name": "Homura EX",
+      "normal_bettors": 33,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 110991,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Saiyaman",
+      "normal_bettors": 20,
+      "win_streak": -1
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 2131
+    },
+    "date": 1796507043781,
+    "duration": 144203,
+    "left": {
+      "bet_amount": 460647,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 15,
+      "name": "Aoba",
+      "normal_bettors": 37,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 54173,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Iori xiii",
+      "normal_bettors": 13,
+      "win_streak": -2
+    },
+    "sum": 2131,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
