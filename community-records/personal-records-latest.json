@@ -960509,5 +960509,86 @@
     "sum": 2353,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 30813
+    },
+    "date": 1796465498979,
+    "duration": 89998,
+    "left": {
+      "bet_amount": 1832180,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 8,
+      "name": "Hitsugaya",
+      "normal_bettors": 20,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 930837,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 5,
+      "name": "Victor von simonstein",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "sum": 139096006,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 3191
+    },
+    "date": 1796465695179,
+    "duration": 136196,
+    "left": {
+      "bet_amount": 616098,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Kusanagi xiii",
+      "normal_bettors": 12,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4279754,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 13,
+      "name": "Tanuki",
+      "normal_bettors": 31,
+      "win_streak": 2
+    },
+    "sum": 139111402,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 24494
+    },
+    "date": 1796465879380,
+    "duration": 130199,
+    "left": {
+      "bet_amount": 1720637,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 8,
+      "name": "Calnarsa ix",
+      "normal_bettors": 29,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 825630,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Mr_shihan",
+      "normal_bettors": 14,
+      "win_streak": 1
+    },
+    "sum": 139108211,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
