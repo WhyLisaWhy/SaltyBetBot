@@ -966071,5 +966071,113 @@
     "sum": 138683095,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 30816
+    },
+    "date": 1796503879381,
+    "duration": 144197,
+    "left": {
+      "bet_amount": 766077,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 6,
+      "name": "Kamui",
+      "normal_bettors": 23,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1553825,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 8,
+      "name": "Zenon",
+      "normal_bettors": 21,
+      "win_streak": 1
+    },
+    "sum": 138693429,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 16926
+    },
+    "date": 1796504069393,
+    "duration": 134013,
+    "left": {
+      "bet_amount": 1319507,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 9,
+      "name": "Regalo",
+      "normal_bettors": 27,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1266957,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 6,
+      "name": "Birdie EX3",
+      "normal_bettors": 17,
+      "win_streak": -5
+    },
+    "sum": 138662613,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 17857
+    },
+    "date": 1796504249581,
+    "duration": 113998,
+    "left": {
+      "bet_amount": 904587,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Mictlan",
+      "normal_bettors": 12,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2001186,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 10,
+      "name": "Zen kasen ibaraki",
+      "normal_bettors": 33,
+      "win_streak": 6
+    },
+    "sum": 138645687,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 5257
+    },
+    "date": 1796504451781,
+    "duration": 142203,
+    "left": {
+      "bet_amount": 5350697,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 11,
+      "name": "Wreck-it ralph",
+      "normal_bettors": 33,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 561617,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 4,
+      "name": "Joker_sf",
+      "normal_bettors": 11,
+      "win_streak": 0
+    },
+    "sum": 138653688,
+    "tier": "P",
+    "winner": "Left"
   }
 ]
