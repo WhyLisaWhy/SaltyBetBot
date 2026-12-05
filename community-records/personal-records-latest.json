@@ -962939,5 +962939,140 @@
     "sum": 138956875,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1329
+    },
+    "date": 1796482035981,
+    "duration": 120003,
+    "left": {
+      "bet_amount": 696740,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Drunken master",
+      "normal_bettors": 14,
+      "win_streak": -5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3517903,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 10,
+      "name": "Oni",
+      "normal_bettors": 29,
+      "win_streak": -1
+    },
+    "sum": 138956937,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 207
+    },
+    "date": 1796482176181,
+    "duration": 79998,
+    "left": {
+      "bet_amount": 3780406,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 9,
+      "name": "Kotonoha-sama",
+      "normal_bettors": 27,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 715173,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Yukionna",
+      "normal_bettors": 18,
+      "win_streak": -4
+    },
+    "sum": 138955608,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 17517
+    },
+    "date": 1796482356377,
+    "duration": 120196,
+    "left": {
+      "bet_amount": 1149730,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Vanessa",
+      "normal_bettors": 23,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1705602,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 11,
+      "name": "Gn-000 0-gundam",
+      "normal_bettors": 22,
+      "win_streak": 1
+    },
+    "sum": 138955401,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 38072
+    },
+    "date": 1796482530382,
+    "duration": 114004,
+    "left": {
+      "bet_amount": 1013911,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "B.jenet motw",
+      "normal_bettors": 11,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3881944,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 12,
+      "name": "Destroyous",
+      "normal_bettors": 38,
+      "win_streak": 3
+    },
+    "sum": 138937884,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 19403
+    },
+    "date": 1796482700584,
+    "duration": 110001,
+    "left": {
+      "bet_amount": 966499,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "General-malin",
+      "normal_bettors": 18,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2143257,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 11,
+      "name": "Taskmaster",
+      "normal_bettors": 28,
+      "win_streak": -2
+    },
+    "sum": 138899812,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
