@@ -958646,5 +958646,140 @@
     "sum": 138884656,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 555
+    },
+    "date": 1796448883981,
+    "duration": 202201,
+    "left": {
+      "bet_amount": 1342643,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 7,
+      "name": "Mo-mo-dainamaitu",
+      "normal_bettors": 29,
+      "win_streak": 0
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1482364,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Kakashi",
+      "normal_bettors": 16,
+      "win_streak": -2
+    },
+    "sum": 138884661,
+    "tier": "P",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 2093
+    },
+    "date": 1796449098182,
+    "duration": 154202,
+    "left": {
+      "bet_amount": 884839,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Zukkoke-iori",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 57756750,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 10,
+      "name": "Fighter fly",
+      "normal_bettors": 30,
+      "win_streak": 2
+    },
+    "sum": 138884106,
+    "tier": "P",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1796449218180,
+    "duration": 63998,
+    "left": {
+      "bet_amount": 2306186,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 10,
+      "name": "Ryoko(fhd)",
+      "normal_bettors": 28,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1298899,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Super hornet",
+      "normal_bettors": 18,
+      "win_streak": -1
+    },
+    "sum": 138884139,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 30522
+    },
+    "date": 1796449408379,
+    "duration": 133992,
+    "left": {
+      "bet_amount": 2264775,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 10,
+      "name": "Masaccio(morphed)",
+      "normal_bettors": 30,
+      "win_streak": 4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 784339,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Kiriko ns",
+      "normal_bettors": 17,
+      "win_streak": -2
+    },
+    "sum": 138884140,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 31599
+    },
+    "date": 1796449574588,
+    "duration": 106206,
+    "left": {
+      "bet_amount": 3295746,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 13,
+      "name": "VanillaIce",
+      "normal_bettors": 33,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 998701,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Schlussel",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "sum": 138894570,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
