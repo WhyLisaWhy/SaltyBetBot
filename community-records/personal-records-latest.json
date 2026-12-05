@@ -961454,5 +961454,113 @@
     "sum": 139001325,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1910
+    },
+    "date": 1796472150184,
+    "duration": 76000,
+    "left": {
+      "bet_amount": 680615,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Ratix",
+      "normal_bettors": 14,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3104647,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 10,
+      "name": "Slightly more fair justice",
+      "normal_bettors": 34,
+      "win_streak": 2
+    },
+    "sum": 139009887,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 8970
+    },
+    "date": 1796472316387,
+    "duration": 102005,
+    "left": {
+      "bet_amount": 487116,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Lord brevon",
+      "normal_bettors": 15,
+      "win_streak": -14
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 53334922,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 13,
+      "name": "Kyo_99xi",
+      "normal_bettors": 30,
+      "win_streak": 2
+    },
+    "sum": 139010306,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 23617
+    },
+    "date": 1796472470381,
+    "duration": 96002,
+    "left": {
+      "bet_amount": 823434,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 8,
+      "name": "Uncle saizo",
+      "normal_bettors": 21,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1304701,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 5,
+      "name": "Relly",
+      "normal_bettors": 17,
+      "win_streak": -2
+    },
+    "sum": 139010388,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 12199
+    },
+    "date": 1796472680580,
+    "duration": 149998,
+    "left": {
+      "bet_amount": 2108873,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 10,
+      "name": "Blizzard",
+      "normal_bettors": 28,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 731852,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Saya IX",
+      "normal_bettors": 18,
+      "win_streak": -6
+    },
+    "sum": 139046765,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
