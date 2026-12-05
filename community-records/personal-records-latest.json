@@ -961211,5 +961211,113 @@
     "sum": 138979433,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1796470332813,
+    "duration": 122029,
+    "left": {
+      "bet_amount": 601329,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 2,
+      "name": "Saber",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3699540,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 12,
+      "name": "Ttro",
+      "normal_bettors": 27,
+      "win_streak": 3
+    },
+    "sum": 138951464,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 6986
+    },
+    "date": 1796470566980,
+    "duration": 174192,
+    "left": {
+      "bet_amount": 1233679,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 7,
+      "name": "Heart heat harn",
+      "normal_bettors": 26,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1536543,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Frey",
+      "normal_bettors": 17,
+      "win_streak": -2
+    },
+    "sum": 138951465,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 32350
+    },
+    "date": 1796470863187,
+    "duration": 236206,
+    "left": {
+      "bet_amount": 1271297,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 5,
+      "name": "Evil guy",
+      "normal_bettors": 26,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1927494,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 8,
+      "name": "Hotaru futaba",
+      "normal_bettors": 17,
+      "win_streak": -4
+    },
+    "sum": 138960118,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 4278
+    },
+    "date": 1796471063382,
+    "duration": 136002,
+    "left": {
+      "bet_amount": 1207578,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Yamazaki sk",
+      "normal_bettors": 14,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4230849,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 10,
+      "name": "Yuzuriha",
+      "normal_bettors": 29,
+      "win_streak": 1
+    },
+    "sum": 139007949,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
