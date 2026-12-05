@@ -963938,5 +963938,113 @@
     "sum": 138907454,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 14104
+    },
+    "date": 1796490298584,
+    "duration": 180203,
+    "left": {
+      "bet_amount": 1915534,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 9,
+      "name": "Duralminn",
+      "normal_bettors": 28,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1414061,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 8,
+      "name": "Julian solo poseidon",
+      "normal_bettors": 18,
+      "win_streak": -5
+    },
+    "sum": 138907453,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 31838
+    },
+    "date": 1796490438580,
+    "duration": 85999,
+    "left": {
+      "bet_amount": 752887,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Xemnas",
+      "normal_bettors": 16,
+      "win_streak": -5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2468664,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 12,
+      "name": "Makoto mizoguchi",
+      "normal_bettors": 27,
+      "win_streak": -2
+    },
+    "sum": 138893349,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 29958
+    },
+    "date": 1796490658781,
+    "duration": 156198,
+    "left": {
+      "bet_amount": 707602,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Shuu",
+      "normal_bettors": 14,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1972280,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 11,
+      "name": "Deluxe adon",
+      "normal_bettors": 28,
+      "win_streak": -2
+    },
+    "sum": 138861511,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1796490800978,
+    "duration": 86197,
+    "left": {
+      "bet_amount": 590610,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Nukesaku",
+      "normal_bettors": 13,
+      "win_streak": -14
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 9186191,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 14,
+      "name": "Capt Commando",
+      "normal_bettors": 33,
+      "win_streak": -1
+    },
+    "sum": 138941621,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
