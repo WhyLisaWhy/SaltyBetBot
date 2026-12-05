@@ -963263,5 +963263,140 @@
     "sum": 2273,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 3318
+    },
+    "date": 1796484624180,
+    "duration": 160199,
+    "left": {
+      "bet_amount": 184245,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 12,
+      "name": "Kyosuke",
+      "normal_bettors": 29,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 89003,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Nero",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "sum": 3318,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1796484796180,
+    "duration": 116001,
+    "left": {
+      "bet_amount": 101092,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Nyakko",
+      "normal_bettors": 26,
+      "win_streak": -14
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 286654,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 14,
+      "name": "Rolf",
+      "normal_bettors": 25,
+      "win_streak": -1
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 2094
+    },
+    "date": 1796485034381,
+    "duration": 184000,
+    "left": {
+      "bet_amount": 125998,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 2,
+      "name": "Cvs yun",
+      "normal_bettors": 18,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 298872,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 15,
+      "name": "Helion",
+      "normal_bettors": 31,
+      "win_streak": 1
+    },
+    "sum": 2094,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 2971
+    },
+    "date": 1796485260578,
+    "duration": 170196,
+    "left": {
+      "bet_amount": 170327,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Midoriko",
+      "normal_bettors": 19,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 223172,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 9,
+      "name": "Kai",
+      "normal_bettors": 30,
+      "win_streak": -1
+    },
+    "sum": 2971,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 5209
+    },
+    "date": 1796485420780,
+    "duration": 100198,
+    "left": {
+      "bet_amount": 55711,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Lanky kong",
+      "normal_bettors": 19,
+      "win_streak": -13
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 423962,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 15,
+      "name": "Arthur EX",
+      "normal_bettors": 34,
+      "win_streak": -1
+    },
+    "sum": 5209,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
