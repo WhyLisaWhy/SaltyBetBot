@@ -963803,5 +963803,140 @@
     "sum": 138893603,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 8398
+    },
+    "date": 1796489421780,
+    "duration": 210202,
+    "left": {
+      "bet_amount": 1535759,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Sentro EX7",
+      "normal_bettors": 14,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1081667,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 7,
+      "name": "Kyoudou senna",
+      "normal_bettors": 28,
+      "win_streak": -1
+    },
+    "sum": 138870801,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 23211
+    },
+    "date": 1796489567981,
+    "duration": 86201,
+    "left": {
+      "bet_amount": 2388011,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 12,
+      "name": "Hanayama",
+      "normal_bettors": 31,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 762544,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Nashu EX7",
+      "normal_bettors": 15,
+      "win_streak": 1
+    },
+    "sum": 138882633,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 32627
+    },
+    "date": 1796489711982,
+    "duration": 84001,
+    "left": {
+      "bet_amount": 2392711,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 11,
+      "name": "Erisnomia",
+      "normal_bettors": 27,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 742901,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Aegis",
+      "normal_bettors": 13,
+      "win_streak": -5
+    },
+    "sum": 138859422,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 40226
+    },
+    "date": 1796489862186,
+    "duration": 94004,
+    "left": {
+      "bet_amount": 1913518,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 6,
+      "name": "Remy sf3",
+      "normal_bettors": 28,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1983413,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 9,
+      "name": "Tamara",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "sum": 138869416,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1796490058377,
+    "duration": 136197,
+    "left": {
+      "bet_amount": 1227181,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Varnage",
+      "normal_bettors": 13,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1575913,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 10,
+      "name": "Lf2 - archmage",
+      "normal_bettors": 29,
+      "win_streak": 3
+    },
+    "sum": 138907454,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
