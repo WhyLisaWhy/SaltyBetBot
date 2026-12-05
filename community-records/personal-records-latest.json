@@ -958916,5 +958916,113 @@
     "sum": 138896903,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 28367
+    },
+    "date": 1796450581383,
+    "duration": 80202,
+    "left": {
+      "bet_amount": 2696715,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 11,
+      "name": "Samurai johnny",
+      "normal_bettors": 30,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 762226,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Chun-li",
+      "normal_bettors": 15,
+      "win_streak": -2
+    },
+    "sum": 138916900,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 21529
+    },
+    "date": 1796450765379,
+    "duration": 123992,
+    "left": {
+      "bet_amount": 1025097,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Yuri_sv",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4472559,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 12,
+      "name": "Kudora",
+      "normal_bettors": 32,
+      "win_streak": 16
+    },
+    "sum": 138924835,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 30038
+    },
+    "date": 1796450925582,
+    "duration": 103997,
+    "left": {
+      "bet_amount": 758076,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Kung fu man nihil",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2349354,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 12,
+      "name": "Tenma-sama",
+      "normal_bettors": 27,
+      "win_streak": -1
+    },
+    "sum": 138929746,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 6475
+    },
+    "date": 1796451115782,
+    "duration": 124182,
+    "left": {
+      "bet_amount": 1264800,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 8,
+      "name": "Maori",
+      "normal_bettors": 22,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1442652,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 7,
+      "name": "Dom",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "sum": 138899708,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
