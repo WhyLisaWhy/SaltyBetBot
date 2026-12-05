@@ -966692,5 +966692,59 @@
     "sum": 5664,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 24322
+    },
+    "date": 1796510570583,
+    "duration": 96001,
+    "left": {
+      "bet_amount": 625191,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Baragon",
+      "normal_bettors": 10,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4820067,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 15,
+      "name": "Dark god rugal kofm",
+      "normal_bettors": 37,
+      "win_streak": -2
+    },
+    "sum": 138653171,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1796510694806,
+    "duration": 70226,
+    "left": {
+      "bet_amount": 5777496,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 15,
+      "name": "Kenshiro-hell",
+      "normal_bettors": 35,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 685514,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Cammy cxn",
+      "normal_bettors": 14,
+      "win_streak": -1
+    },
+    "sum": 138656310,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
