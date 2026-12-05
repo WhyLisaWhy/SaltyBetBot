@@ -964208,5 +964208,113 @@
     "sum": 138905327,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 42088
+    },
+    "date": 1796491865776,
+    "duration": 65997,
+    "left": {
+      "bet_amount": 1761353,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 8,
+      "name": "G-laurence",
+      "normal_bettors": 24,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1116458,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Fangore",
+      "normal_bettors": 18,
+      "win_streak": -3
+    },
+    "sum": 138852151,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 4182
+    },
+    "date": 1796492081978,
+    "duration": 156204,
+    "left": {
+      "bet_amount": 2215954,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 8,
+      "name": "Terryman",
+      "normal_bettors": 26,
+      "win_streak": 4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 821917,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Metool.exe",
+      "normal_bettors": 17,
+      "win_streak": 2
+    },
+    "sum": 138810063,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 29054
+    },
+    "date": 1796492281982,
+    "duration": 140003,
+    "left": {
+      "bet_amount": 1403242,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Shiki tohno",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 958749,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 7,
+      "name": "Guile machine",
+      "normal_bettors": 26,
+      "win_streak": -2
+    },
+    "sum": 138821281,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 31049
+    },
+    "date": 1796492536181,
+    "duration": 200002,
+    "left": {
+      "bet_amount": 2602447,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 9,
+      "name": "Catherine kyohbashi mvc",
+      "normal_bettors": 30,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1680881,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Gene",
+      "normal_bettors": 16,
+      "win_streak": -3
+    },
+    "sum": 138792227,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
