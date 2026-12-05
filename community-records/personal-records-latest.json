@@ -956540,5 +956540,113 @@
     "sum": 138975517,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 35054
+    },
+    "date": 1796429953178,
+    "duration": 134199,
+    "left": {
+      "bet_amount": 2915310,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 12,
+      "name": "Dai rai oh",
+      "normal_bettors": 31,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 952781,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "A-shura",
+      "normal_bettors": 19,
+      "win_streak": -4
+    },
+    "sum": 138964434,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 34244
+    },
+    "date": 1796430113381,
+    "duration": 134203,
+    "left": {
+      "bet_amount": 591225,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 2,
+      "name": "Baltan",
+      "normal_bettors": 20,
+      "win_streak": -5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1755565,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 10,
+      "name": "Ridley zm",
+      "normal_bettors": 19,
+      "win_streak": -2
+    },
+    "sum": 138975755,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 15068
+    },
+    "date": 1796430283380,
+    "duration": 104005,
+    "left": {
+      "bet_amount": 773323,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Kyoko_typey",
+      "normal_bettors": 12,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3773482,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 15,
+      "name": "Seravy",
+      "normal_bettors": 32,
+      "win_streak": -3
+    },
+    "sum": 139071871,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1796430483581,
+    "duration": 144004,
+    "left": {
+      "bet_amount": 4319140,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 12,
+      "name": "Crash 1105",
+      "normal_bettors": 33,
+      "win_streak": 5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 638562,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Rosa me",
+      "normal_bettors": 12,
+      "win_streak": 0
+    },
+    "sum": 139074947,
+    "tier": "P",
+    "winner": "Left"
   }
 ]
