@@ -966179,5 +966179,86 @@
     "sum": 138653688,
     "tier": "P",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 8704
+    },
+    "date": 1796505056182,
+    "duration": 90003,
+    "left": {
+      "bet_amount": 735052,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Team ash",
+      "normal_bettors": 11,
+      "win_streak": -7
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4250891,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 10,
+      "name": "Stan",
+      "normal_bettors": 33,
+      "win_streak": 1
+    },
+    "sum": 138654240,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 8541
+    },
+    "date": 1796505206379,
+    "duration": 90198,
+    "left": {
+      "bet_amount": 3082858,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 9,
+      "name": "Reiji",
+      "normal_bettors": 31,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 768601,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Tantanmen",
+      "normal_bettors": 12,
+      "win_streak": -7
+    },
+    "sum": 138655742,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 23585
+    },
+    "date": 1796505342380,
+    "duration": 75999,
+    "left": {
+      "bet_amount": 812298,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Rugal CVS",
+      "normal_bettors": 14,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1533664,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 9,
+      "name": "Nightwolf mk3",
+      "normal_bettors": 27,
+      "win_streak": 1
+    },
+    "sum": 138657866,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
