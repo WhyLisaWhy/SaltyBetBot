@@ -962426,5 +962426,86 @@
     "sum": 138932759,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 23486
+    },
+    "date": 1796478609380,
+    "duration": 190199,
+    "left": {
+      "bet_amount": 1380721,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Lyzer spinel",
+      "normal_bettors": 21,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1752279,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 8,
+      "name": "K-series",
+      "normal_bettors": 19,
+      "win_streak": 2
+    },
+    "sum": 138911048,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 19356
+    },
+    "date": 1796478825587,
+    "duration": 160189,
+    "left": {
+      "bet_amount": 620254,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Blue destiny 2",
+      "normal_bettors": 14,
+      "win_streak": -11
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2535986,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 12,
+      "name": "Smoke umk3",
+      "normal_bettors": 26,
+      "win_streak": -1
+    },
+    "sum": 138940356,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 31390
+    },
+    "date": 1796479095781,
+    "duration": 206201,
+    "left": {
+      "bet_amount": 1097220,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Alien borg",
+      "normal_bettors": 15,
+      "win_streak": 4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1226936,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 8,
+      "name": "Rumine",
+      "normal_bettors": 25,
+      "win_streak": 3
+    },
+    "sum": 139017101,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
