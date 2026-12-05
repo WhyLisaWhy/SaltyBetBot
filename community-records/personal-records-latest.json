@@ -960428,5 +960428,86 @@
     "sum": 1550,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 2020
+    },
+    "date": 1796461471779,
+    "duration": 274199,
+    "left": {
+      "bet_amount": 741419,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 17,
+      "name": "Shiki tohno iqs",
+      "normal_bettors": 38,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 61594,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Kunagi-f.o",
+      "normal_bettors": 15,
+      "win_streak": 3
+    },
+    "sum": 2020,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1796461633979,
+    "duration": 99997,
+    "left": {
+      "bet_amount": 333817,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Kamen rider shadow rx",
+      "normal_bettors": 12,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 643250,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 16,
+      "name": "Justice",
+      "normal_bettors": 42,
+      "win_streak": 4
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 2353
+    },
+    "date": 1796461991580,
+    "duration": 303597,
+    "left": {
+      "bet_amount": 366521,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 12,
+      "name": "Kunagi-f.o",
+      "normal_bettors": 13,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 497327,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 11,
+      "name": "Justice",
+      "normal_bettors": 42,
+      "win_streak": 4
+    },
+    "sum": 2353,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
