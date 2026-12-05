@@ -960968,5 +960968,113 @@
     "sum": 139056354,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 19956
+    },
+    "date": 1796468669579,
+    "duration": 100197,
+    "left": {
+      "bet_amount": 984766,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Evil ryu ssf'2 plus",
+      "normal_bettors": 19,
+      "win_streak": 8
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1749637,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 7,
+      "name": "Hikaru shidou kof",
+      "normal_bettors": 24,
+      "win_streak": 1
+    },
+    "sum": 139010547,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 31980
+    },
+    "date": 1796468839581,
+    "duration": 110000,
+    "left": {
+      "bet_amount": 3987196,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 13,
+      "name": "Taiga aisaka EX7",
+      "normal_bettors": 31,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 587395,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "The blob",
+      "normal_bettors": 14,
+      "win_streak": -7
+    },
+    "sum": 138990591,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1063
+    },
+    "date": 1796468983777,
+    "duration": 90195,
+    "left": {
+      "bet_amount": 483484,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Miku_tt",
+      "normal_bettors": 10,
+      "win_streak": -6
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3245926,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 14,
+      "name": "Harima",
+      "normal_bettors": 34,
+      "win_streak": 1
+    },
+    "sum": 138995265,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 20434
+    },
+    "date": 1796469239980,
+    "duration": 190200,
+    "left": {
+      "bet_amount": 656041,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Muffet",
+      "normal_bettors": 18,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2970758,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 15,
+      "name": "Shovel knight",
+      "normal_bettors": 27,
+      "win_streak": 8
+    },
+    "sum": 138994202,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
