@@ -963074,5 +963074,113 @@
     "sum": 138899812,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 15493
+    },
+    "date": 1796482856781,
+    "duration": 100202,
+    "left": {
+      "bet_amount": 781903,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Terry bongaro",
+      "normal_bettors": 13,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2891890,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 14,
+      "name": "Beelzebub",
+      "normal_bettors": 33,
+      "win_streak": 1
+    },
+    "sum": 138880409,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 24643
+    },
+    "date": 1796483116980,
+    "duration": 200200,
+    "left": {
+      "bet_amount": 2770404,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 11,
+      "name": "Kisume EX",
+      "normal_bettors": 34,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1235656,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Kraft",
+      "normal_bettors": 14,
+      "win_streak": 1
+    },
+    "sum": 138864916,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 41831
+    },
+    "date": 1796483302981,
+    "duration": 126004,
+    "left": {
+      "bet_amount": 1514868,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 7,
+      "name": "Jedah dohma",
+      "normal_bettors": 27,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1580602,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Masked rider blade",
+      "normal_bettors": 18,
+      "win_streak": -2
+    },
+    "sum": 138840273,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 21187
+    },
+    "date": 1796483507188,
+    "duration": 150009,
+    "left": {
+      "bet_amount": 2155312,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 10,
+      "name": "The Colonel",
+      "normal_bettors": 23,
+      "win_streak": -5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1228935,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Sheen",
+      "normal_bettors": 19,
+      "win_streak": 2
+    },
+    "sum": 138882747,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
