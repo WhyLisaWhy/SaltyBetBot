@@ -965153,5 +965153,113 @@
     "sum": 138763239,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 20409
+    },
+    "date": 1796498370981,
+    "duration": 80007,
+    "left": {
+      "bet_amount": 1347234,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 8,
+      "name": "Edgelord ravenous",
+      "normal_bettors": 27,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1084552,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Tokinomiya kamui EX3",
+      "normal_bettors": 14,
+      "win_streak": -1
+    },
+    "sum": 138771600,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 29284
+    },
+    "date": 1796498516981,
+    "duration": 92000,
+    "left": {
+      "bet_amount": 753134,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Char's zaku",
+      "normal_bettors": 11,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2292378,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 12,
+      "name": "Alissa",
+      "normal_bettors": 31,
+      "win_streak": -1
+    },
+    "sum": 138787785,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 18011
+    },
+    "date": 1796498637181,
+    "duration": 65989,
+    "left": {
+      "bet_amount": 1019370,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 7,
+      "name": "Houjyou torami",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 820472,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 4,
+      "name": "Gertrud",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "sum": 138758501,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 12095
+    },
+    "date": 1796498771183,
+    "duration": 74002,
+    "left": {
+      "bet_amount": 1042309,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Seinosuke",
+      "normal_bettors": 13,
+      "win_streak": -10
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1736548,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 10,
+      "name": "Shiranui mai",
+      "normal_bettors": 28,
+      "win_streak": 1
+    },
+    "sum": 138740490,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
