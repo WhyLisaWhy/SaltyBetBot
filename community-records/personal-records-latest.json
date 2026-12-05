@@ -961724,5 +961724,113 @@
     "sum": 139052816,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1796474061784,
+    "duration": 140199,
+    "left": {
+      "bet_amount": 1104794,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Cvs bluestreak",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2568741,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 13,
+      "name": "Yamazaki 71113",
+      "normal_bettors": 28,
+      "win_streak": 1
+    },
+    "sum": 139033886,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1796474237781,
+    "duration": 119998,
+    "left": {
+      "bet_amount": 1204265,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 10,
+      "name": "Kazami yuuka",
+      "normal_bettors": 16,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1282958,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 5,
+      "name": "K_saber",
+      "normal_bettors": 24,
+      "win_streak": -1
+    },
+    "sum": 139033889,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 4060
+    },
+    "date": 1796474443981,
+    "duration": 149996,
+    "left": {
+      "bet_amount": 3438777,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 12,
+      "name": "Akiba",
+      "normal_bettors": 29,
+      "win_streak": 5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 606530,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Battle dome",
+      "normal_bettors": 14,
+      "win_streak": -3
+    },
+    "sum": 139033888,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1531
+    },
+    "date": 1796474638179,
+    "duration": 129990,
+    "left": {
+      "bet_amount": 499190,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Marisa EX",
+      "normal_bettors": 8,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3065337,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 12,
+      "name": "Lilica_felchenerow",
+      "normal_bettors": 34,
+      "win_streak": 1
+    },
+    "sum": 139029828,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
