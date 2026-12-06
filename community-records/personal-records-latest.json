@@ -968393,5 +968393,113 @@
     "sum": 138786347,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 36267
+    },
+    "date": 1796521713380,
+    "duration": 146202,
+    "left": {
+      "bet_amount": 980454,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Yui_kutuna EX",
+      "normal_bettors": 22,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1342034,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 8,
+      "name": "Kakyoin noriaki EX3",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "sum": 138755455,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 28630
+    },
+    "date": 1796521847383,
+    "duration": 80004,
+    "left": {
+      "bet_amount": 797344,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Happosai",
+      "normal_bettors": 18,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1846044,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 11,
+      "name": "Ushio to tora",
+      "normal_bettors": 25,
+      "win_streak": 1
+    },
+    "sum": 138803327,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 18087
+    },
+    "date": 1796522067581,
+    "duration": 154182,
+    "left": {
+      "bet_amount": 756856,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Giant Ultraman",
+      "normal_bettors": 17,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3056657,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 15,
+      "name": "Opirus element",
+      "normal_bettors": 32,
+      "win_streak": -2
+    },
+    "sum": 138774697,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 11998
+    },
+    "date": 1796522323780,
+    "duration": 200200,
+    "left": {
+      "bet_amount": 875878,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Lf2 - woody",
+      "normal_bettors": 18,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2346408,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 11,
+      "name": "Gen shougo",
+      "normal_bettors": 32,
+      "win_streak": -1
+    },
+    "sum": 138779150,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
