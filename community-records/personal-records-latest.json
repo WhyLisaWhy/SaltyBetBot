@@ -969743,5 +969743,32 @@
     "sum": 176921,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 48633
+    },
+    "date": 1796531328612,
+    "duration": 145832,
+    "left": {
+      "bet_amount": 622901,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 20,
+      "name": "Misaka dbfc",
+      "normal_bettors": 38,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 133226,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Zantetsu udou",
+      "normal_bettors": 26,
+      "win_streak": 2
+    },
+    "sum": 194530,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
