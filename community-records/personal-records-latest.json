@@ -969446,5 +969446,113 @@
     "sum": 1932,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 2583
+    },
+    "date": 1796528928982,
+    "duration": 130002,
+    "left": {
+      "bet_amount": 226555,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 13,
+      "name": "Hyper neo-kamek",
+      "normal_bettors": 28,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 99989,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "X-aestivalis",
+      "normal_bettors": 29,
+      "win_streak": -6
+    },
+    "sum": 2583,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 3711
+    },
+    "date": 1796529089180,
+    "duration": 94201,
+    "left": {
+      "bet_amount": 209545,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 10,
+      "name": "H-m-geese",
+      "normal_bettors": 43,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 154108,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "I-no(ac)",
+      "normal_bettors": 17,
+      "win_streak": 1
+    },
+    "sum": 3711,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 8639
+    },
+    "date": 1796529289406,
+    "duration": 144226,
+    "left": {
+      "bet_amount": 117222,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Fitzgerald",
+      "normal_bettors": 31,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 291603,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 9,
+      "name": "Koishi",
+      "normal_bettors": 30,
+      "win_streak": 6
+    },
+    "sum": 8639,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 12012
+    },
+    "date": 1796529489382,
+    "duration": 140001,
+    "left": {
+      "bet_amount": 72793,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Judgment EX3",
+      "normal_bettors": 25,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 405162,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 13,
+      "name": "Arrange mukuro",
+      "normal_bettors": 33,
+      "win_streak": -1
+    },
+    "sum": 12012,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
