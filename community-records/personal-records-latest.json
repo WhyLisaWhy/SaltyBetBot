@@ -969230,5 +969230,113 @@
     "sum": 138610496,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 31114
+    },
+    "date": 1796527085579,
+    "duration": 99995,
+    "left": {
+      "bet_amount": 648109,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Crow",
+      "normal_bettors": 14,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2454859,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 13,
+      "name": "Servbot",
+      "normal_bettors": 33,
+      "win_streak": 1
+    },
+    "sum": 138626901,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 2240
+    },
+    "date": 1796527235779,
+    "duration": 90200,
+    "left": {
+      "bet_amount": 2835970,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Butt-head",
+      "normal_bettors": 27,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1590826,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 8,
+      "name": "Superbot",
+      "normal_bettors": 22,
+      "win_streak": -1
+    },
+    "sum": 138635013,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1796527451779,
+    "duration": 159997,
+    "left": {
+      "bet_amount": 1289620,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 7,
+      "name": "Yurika kirishima",
+      "normal_bettors": 22,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2667367,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Soujiro EX3",
+      "normal_bettors": 27,
+      "win_streak": 3
+    },
+    "sum": 138632773,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 13865
+    },
+    "date": 1796527595980,
+    "duration": 87997,
+    "left": {
+      "bet_amount": 805008,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Iron knuckle willy",
+      "normal_bettors": 22,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2936576,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 14,
+      "name": "Yuri EX2",
+      "normal_bettors": 30,
+      "win_streak": 1
+    },
+    "sum": 138632774,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
