@@ -969770,5 +969770,32 @@
     "sum": 194530,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 26289
+    },
+    "date": 1796533196378,
+    "duration": 96001,
+    "left": {
+      "bet_amount": 1107655,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Lutete",
+      "normal_bettors": 26,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1566478,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 6,
+      "name": "Android 18 EX3",
+      "normal_bettors": 26,
+      "win_streak": -1
+    },
+    "sum": 139766147,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
