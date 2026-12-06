@@ -969554,5 +969554,113 @@
     "sum": 12012,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 12012
+    },
+    "date": 1796529725578,
+    "duration": 175998,
+    "left": {
+      "bet_amount": 44104,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 2,
+      "name": "Zantetsu udou",
+      "normal_bettors": 16,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 434783,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 14,
+      "name": "Nightmare madotsuki",
+      "normal_bettors": 43,
+      "win_streak": -1
+    },
+    "sum": 12012,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 26270
+    },
+    "date": 1796529989780,
+    "duration": 203996,
+    "left": {
+      "bet_amount": 211703,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Potemkin",
+      "normal_bettors": 12,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 328677,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 13,
+      "name": "Wonder woman revolutions",
+      "normal_bettors": 46,
+      "win_streak": 2
+    },
+    "sum": 105081,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 30188
+    },
+    "date": 1796530155981,
+    "duration": 110002,
+    "left": {
+      "bet_amount": 312936,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 14,
+      "name": "Misaka dbfc",
+      "normal_bettors": 39,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 194169,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Hyper neo-kamek",
+      "normal_bettors": 27,
+      "win_streak": 2
+    },
+    "sum": 120750,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 34458
+    },
+    "date": 1796530412180,
+    "duration": 196201,
+    "left": {
+      "bet_amount": 160186,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "I-no(ac)",
+      "normal_bettors": 27,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 277232,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 12,
+      "name": "Koishi",
+      "normal_bettors": 37,
+      "win_streak": 7
+    },
+    "sum": 137833,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
