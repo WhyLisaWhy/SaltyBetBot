@@ -1008297,5 +1008297,113 @@
     "sum": 140332841,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 21309
+    },
+    "date": 1797029359052,
+    "duration": 142202,
+    "left": {
+      "bet_amount": 973402,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 7,
+      "name": "Mia touma",
+      "normal_bettors": 22,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 989177,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 5,
+      "name": "Orsted",
+      "normal_bettors": 18,
+      "win_streak": -2
+    },
+    "sum": 140342209,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 30865
+    },
+    "date": 1797029509049,
+    "duration": 95997,
+    "left": {
+      "bet_amount": 2378722,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 11,
+      "name": "Ryu",
+      "normal_bettors": 32,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1279982,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 3,
+      "name": "Great dragonian",
+      "normal_bettors": 12,
+      "win_streak": -3
+    },
+    "sum": 140320900,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 4694
+    },
+    "date": 1797029649252,
+    "duration": 80204,
+    "left": {
+      "bet_amount": 8239079,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 10,
+      "name": "Cci mature",
+      "normal_bettors": 32,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1013196,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Cyborg SFI",
+      "normal_bettors": 14,
+      "win_streak": -2
+    },
+    "sum": 140290035,
+    "tier": "P",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 21939
+    },
+    "date": 1797029799251,
+    "duration": 90002,
+    "left": {
+      "bet_amount": 739317,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 3,
+      "name": "Duck king EX2",
+      "normal_bettors": 26,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2050665,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 10,
+      "name": "Vegeta z2",
+      "normal_bettors": 17,
+      "win_streak": -3
+    },
+    "sum": 140290612,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
