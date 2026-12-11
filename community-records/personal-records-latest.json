@@ -1004841,5 +1004841,113 @@
     "sum": 140550035,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 30389
+    },
+    "date": 1797003296251,
+    "duration": 139997,
+    "left": {
+      "bet_amount": 3890867,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 16,
+      "name": "Vanguard zero",
+      "normal_bettors": 29,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 591049,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 3,
+      "name": "Rouga zanma",
+      "normal_bettors": 13,
+      "win_streak": -2
+    },
+    "sum": 140592333,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 20492
+    },
+    "date": 1797003432452,
+    "duration": 76200,
+    "left": {
+      "bet_amount": 3190573,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 15,
+      "name": "Real thanos",
+      "normal_bettors": 27,
+      "win_streak": 6
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 973657,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Tohka yatogami",
+      "normal_bettors": 15,
+      "win_streak": 1
+    },
+    "sum": 140596914,
+    "tier": "X",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 13062
+    },
+    "date": 1797003632454,
+    "duration": 140001,
+    "left": {
+      "bet_amount": 1824792,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 10,
+      "name": "Debonea",
+      "normal_bettors": 25,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 947711,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Dooby dummy",
+      "normal_bettors": 18,
+      "win_streak": -4
+    },
+    "sum": 140576422,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 33548
+    },
+    "date": 1797003796647,
+    "duration": 103973,
+    "left": {
+      "bet_amount": 1906082,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 12,
+      "name": "Vanessa",
+      "normal_bettors": 26,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1445930,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Ronove",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "sum": 140563360,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
