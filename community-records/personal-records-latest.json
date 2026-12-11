@@ -999981,5 +999981,59 @@
     "sum": 1550,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1796963638653,
+    "duration": 130203,
+    "left": {
+      "bet_amount": 633542,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 17,
+      "name": "Hashimoto",
+      "normal_bettors": 39,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 170932,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 10,
+      "name": "Gohan z2",
+      "normal_bettors": 17,
+      "win_streak": 2
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1968
+    },
+    "date": 1796964016250,
+    "duration": 317597,
+    "left": {
+      "bet_amount": 731767,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 22,
+      "name": "Lamia",
+      "normal_bettors": 39,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 167690,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Hashimoto",
+      "normal_bettors": 15,
+      "win_streak": 3
+    },
+    "sum": 1968,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
