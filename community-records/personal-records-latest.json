@@ -1003032,5 +1003032,59 @@
     "sum": 1550,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1796989769453,
+    "duration": 254207,
+    "left": {
+      "bet_amount": 487524,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 17,
+      "name": "Dark Slayer",
+      "normal_bettors": 30,
+      "win_streak": 5
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 130286,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 9,
+      "name": "Kamehameha",
+      "normal_bettors": 17,
+      "win_streak": 2
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1796990091653,
+    "duration": 266201,
+    "left": {
+      "bet_amount": 221543,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Krang",
+      "normal_bettors": 15,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 488780,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 18,
+      "name": "Tetrisman",
+      "normal_bettors": 34,
+      "win_streak": 2
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
