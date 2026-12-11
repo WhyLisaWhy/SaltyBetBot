@@ -1006164,5 +1006164,59 @@
     "sum": 3652,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797012181252,
+    "duration": 166000,
+    "left": {
+      "bet_amount": 639890,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 23,
+      "name": "S_youmu",
+      "normal_bettors": 43,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 289272,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Sumeragi kuon",
+      "normal_bettors": 17,
+      "win_streak": 5
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 2250
+    },
+    "date": 1797012500053,
+    "duration": 254599,
+    "left": {
+      "bet_amount": 359345,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Kyoji kasshu",
+      "normal_bettors": 16,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 685832,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 27,
+      "name": "S_youmu",
+      "normal_bettors": 44,
+      "win_streak": 4
+    },
+    "sum": 2250,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
