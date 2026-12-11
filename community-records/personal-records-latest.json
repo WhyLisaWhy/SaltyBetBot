@@ -999792,5 +999792,86 @@
     "sum": 2021,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 3175
+    },
+    "date": 1796961997259,
+    "duration": 240208,
+    "left": {
+      "bet_amount": 90973,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Gohan z2",
+      "normal_bettors": 21,
+      "win_streak": -5
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 337917,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 17,
+      "name": "Rajaamaki",
+      "normal_bettors": 30,
+      "win_streak": 1
+    },
+    "sum": 3175,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1796962227450,
+    "duration": 169992,
+    "left": {
+      "bet_amount": 385208,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 13,
+      "name": "Dogma",
+      "normal_bettors": 26,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 148256,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Sheamus",
+      "normal_bettors": 29,
+      "win_streak": -3
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 2145
+    },
+    "date": 1796962387652,
+    "duration": 100002,
+    "left": {
+      "bet_amount": 255523,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 13,
+      "name": "Lf2 - rudolf",
+      "normal_bettors": 30,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 251076,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Lamia",
+      "normal_bettors": 22,
+      "win_streak": 1
+    },
+    "sum": 2145,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
