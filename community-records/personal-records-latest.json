@@ -1002978,5 +1002978,59 @@
     "sum": 3360,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 5234
+    },
+    "date": 1796989129053,
+    "duration": 340400,
+    "left": {
+      "bet_amount": 251894,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 11,
+      "name": "Shadow lady",
+      "normal_bettors": 29,
+      "win_streak": 5
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 386830,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Krang",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "sum": 5234,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1796989449251,
+    "duration": 264195,
+    "left": {
+      "bet_amount": 86738,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Tetrisman",
+      "normal_bettors": 17,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 366570,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 20,
+      "name": "Jo'on & shion yorigami",
+      "normal_bettors": 29,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
