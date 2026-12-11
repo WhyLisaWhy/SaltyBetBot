@@ -1002681,5 +1002681,113 @@
     "sum": 139910352,
     "tier": "P",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 39117
+    },
+    "date": 1796985802650,
+    "duration": 84386,
+    "left": {
+      "bet_amount": 725762,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 3,
+      "name": "Cycloid omega q",
+      "normal_bettors": 13,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1901121,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 12,
+      "name": "Violet",
+      "normal_bettors": 24,
+      "win_streak": 4
+    },
+    "sum": 139910353,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1796986210650,
+    "duration": 130193,
+    "left": {
+      "bet_amount": 127978,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 14,
+      "name": "Dark Slayer",
+      "normal_bettors": 31,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 52980,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Frey",
+      "normal_bettors": 17,
+      "win_streak": -3
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 2184
+    },
+    "date": 1796986464847,
+    "duration": 194193,
+    "left": {
+      "bet_amount": 67385,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Raoh",
+      "normal_bettors": 18,
+      "win_streak": -3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 157009,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 14,
+      "name": "Arrange_godzilla",
+      "normal_bettors": 30,
+      "win_streak": 1
+    },
+    "sum": 2184,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 3109
+    },
+    "date": 1796986805064,
+    "duration": 274208,
+    "left": {
+      "bet_amount": 217489,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 14,
+      "name": "Balert",
+      "normal_bettors": 34,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 63357,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Kamehameha",
+      "normal_bettors": 15,
+      "win_streak": -3
+    },
+    "sum": 3109,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
