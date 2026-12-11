@@ -1008162,5 +1008162,140 @@
     "sum": 140328052,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1797028362251,
+    "duration": 136195,
+    "left": {
+      "bet_amount": 1816539,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 8,
+      "name": "Valkyrie",
+      "normal_bettors": 33,
+      "win_streak": 0
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2920617,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 7,
+      "name": "Anti-venom",
+      "normal_bettors": 22,
+      "win_streak": 3
+    },
+    "sum": 140325115,
+    "tier": "P",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1797028518249,
+    "duration": 95999,
+    "left": {
+      "bet_amount": 4699016,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 10,
+      "name": "Marco EX",
+      "normal_bettors": 26,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1357872,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 9,
+      "name": "Punisher",
+      "normal_bettors": 27,
+      "win_streak": -14
+    },
+    "sum": 140325116,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 18421
+    },
+    "date": 1797028702451,
+    "duration": 125999,
+    "left": {
+      "bet_amount": 966581,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "H-duolon",
+      "normal_bettors": 17,
+      "win_streak": -6
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2287171,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 10,
+      "name": "Mc hisui",
+      "normal_bettors": 31,
+      "win_streak": 5
+    },
+    "sum": 140325117,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1797028842648,
+    "duration": 86197,
+    "left": {
+      "bet_amount": 662516,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 1,
+      "name": "Pietro",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4695272,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 15,
+      "name": "Kazuya f",
+      "normal_bettors": 37,
+      "win_streak": -1
+    },
+    "sum": 140332840,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 29957
+    },
+    "date": 1797028962652,
+    "duration": 70002,
+    "left": {
+      "bet_amount": 3382177,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 11,
+      "name": "Kawakaze",
+      "normal_bettors": 28,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1066980,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Hakurei omega",
+      "normal_bettors": 22,
+      "win_streak": -1
+    },
+    "sum": 140332841,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
