@@ -1004301,5 +1004301,113 @@
     "sum": 140423656,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 26923
+    },
+    "date": 1796999831450,
+    "duration": 185999,
+    "left": {
+      "bet_amount": 2049548,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 10,
+      "name": "Michelangelo 0d",
+      "normal_bettors": 21,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 936707,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "King of zero",
+      "normal_bettors": 22,
+      "win_streak": 2
+    },
+    "sum": 140397568,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 20214
+    },
+    "date": 1796999985660,
+    "duration": 100010,
+    "left": {
+      "bet_amount": 876271,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 6,
+      "name": "Cafelier",
+      "normal_bettors": 21,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1478471,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Prometheus",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "sum": 140409714,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 23364
+    },
+    "date": 1797000127651,
+    "duration": 82003,
+    "left": {
+      "bet_amount": 673842,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 2,
+      "name": "Jonathan joestar",
+      "normal_bettors": 12,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 5889837,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 15,
+      "name": "Momo-len_ver1.39",
+      "normal_bettors": 37,
+      "win_streak": 2
+    },
+    "sum": 140389500,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 23561
+    },
+    "date": 1797000301850,
+    "duration": 113997,
+    "left": {
+      "bet_amount": 1321595,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 3,
+      "name": "Artoria pendragon",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2103000,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 14,
+      "name": "2nd mr. karate",
+      "normal_bettors": 27,
+      "win_streak": -1
+    },
+    "sum": 140392163,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
