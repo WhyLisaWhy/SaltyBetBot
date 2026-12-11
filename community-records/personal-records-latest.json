@@ -1003896,5 +1003896,113 @@
     "sum": 140356883,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 21787
+    },
+    "date": 1796996927248,
+    "duration": 146197,
+    "left": {
+      "bet_amount": 2410699,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 13,
+      "name": "Emeralda kasim",
+      "normal_bettors": 22,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 970874,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Tam tam",
+      "normal_bettors": 21,
+      "win_streak": 1
+    },
+    "sum": 140340014,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1796997063251,
+    "duration": 75998,
+    "left": {
+      "bet_amount": 547887,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 3,
+      "name": "Layzner",
+      "normal_bettors": 12,
+      "win_streak": -14
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 9059805,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 13,
+      "name": "Orochi iori EX",
+      "normal_bettors": 35,
+      "win_streak": 1
+    },
+    "sum": 140348710,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 4875
+    },
+    "date": 1796997341454,
+    "duration": 214001,
+    "left": {
+      "bet_amount": 1060850,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Mouri alice",
+      "normal_bettors": 13,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1593446,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 11,
+      "name": "Gardevoir dx",
+      "normal_bettors": 28,
+      "win_streak": -2
+    },
+    "sum": 140348709,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 22037
+    },
+    "date": 1796997523716,
+    "duration": 122062,
+    "left": {
+      "bet_amount": 590703,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 3,
+      "name": "Ouyang feng",
+      "normal_bettors": 15,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2217410,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 12,
+      "name": "Maplestory nagi",
+      "normal_bettors": 27,
+      "win_streak": 2
+    },
+    "sum": 140343834,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
