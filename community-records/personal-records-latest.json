@@ -999522,5 +999522,113 @@
     "sum": 140391907,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 18671
+    },
+    "date": 1796959887646,
+    "duration": 200201,
+    "left": {
+      "bet_amount": 1624153,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 8,
+      "name": "The nightmare",
+      "normal_bettors": 24,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1582964,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 11,
+      "name": "Kemono friends",
+      "normal_bettors": 25,
+      "win_streak": -14
+    },
+    "sum": 140364914,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 37025
+    },
+    "date": 1796960017647,
+    "duration": 69999,
+    "left": {
+      "bet_amount": 2194237,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 11,
+      "name": "Washizu iwao",
+      "normal_bettors": 29,
+      "win_streak": 6
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 979543,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Thundermiss.shermie",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "sum": 140383848,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 5032
+    },
+    "date": 1796960157848,
+    "duration": 79999,
+    "left": {
+      "bet_amount": 380677,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Takuma xiii",
+      "normal_bettors": 13,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4024447,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 15,
+      "name": "Kei nanasawa",
+      "normal_bettors": 35,
+      "win_streak": 1
+    },
+    "sum": 140400103,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 11804
+    },
+    "date": 1796960331448,
+    "duration": 117600,
+    "left": {
+      "bet_amount": 1878518,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 9,
+      "name": "Shishio",
+      "normal_bettors": 24,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1026247,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 9,
+      "name": "Sailor mars EX2",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "sum": 140395071,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
