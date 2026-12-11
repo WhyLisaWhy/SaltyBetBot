@@ -1003086,5 +1003086,32 @@
     "sum": 1550,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 2251
+    },
+    "date": 1796990547261,
+    "duration": 395408,
+    "left": {
+      "bet_amount": 196133,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Kamehameha",
+      "normal_bettors": 16,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 544015,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 17,
+      "name": "Tetrisman",
+      "normal_bettors": 32,
+      "win_streak": 2
+    },
+    "sum": 2251,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
