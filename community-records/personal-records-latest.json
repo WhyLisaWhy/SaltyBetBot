@@ -1000224,5 +1000224,140 @@
     "sum": 140379465,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 27022
+    },
+    "date": 1796967095452,
+    "duration": 196200,
+    "left": {
+      "bet_amount": 3612176,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 14,
+      "name": "Rain",
+      "normal_bettors": 31,
+      "win_streak": 4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 740825,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Wily",
+      "normal_bettors": 14,
+      "win_streak": 1
+    },
+    "sum": 140391309,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 21221
+    },
+    "date": 1796967239449,
+    "duration": 89997,
+    "left": {
+      "bet_amount": 2299109,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 13,
+      "name": "No.9",
+      "normal_bettors": 28,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 999216,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Molech",
+      "normal_bettors": 17,
+      "win_streak": 6
+    },
+    "sum": 140396810,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 23898
+    },
+    "date": 1796967375651,
+    "duration": 80199,
+    "left": {
+      "bet_amount": 3109585,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 14,
+      "name": "Blanka svc chaos",
+      "normal_bettors": 37,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 760318,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Bullseye",
+      "normal_bettors": 12,
+      "win_streak": 2
+    },
+    "sum": 140405949,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 32968
+    },
+    "date": 1796967575851,
+    "duration": 140200,
+    "left": {
+      "bet_amount": 5316767,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 16,
+      "name": "New rubber soul",
+      "normal_bettors": 35,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 762069,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "C3po & r2d2",
+      "normal_bettors": 14,
+      "win_streak": 2
+    },
+    "sum": 140411748,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 29403
+    },
+    "date": 1796967759852,
+    "duration": 124002,
+    "left": {
+      "bet_amount": 2287593,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 12,
+      "name": "Raiden EX2",
+      "normal_bettors": 23,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 876965,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 7,
+      "name": "Murakumo-abk EX2",
+      "normal_bettors": 15,
+      "win_streak": -5
+    },
+    "sum": 140378780,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
