@@ -1002465,5 +1002465,113 @@
     "sum": 139919829,
     "tier": "X",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 20262
+    },
+    "date": 1796984351053,
+    "duration": 80003,
+    "left": {
+      "bet_amount": 1788068,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 11,
+      "name": "Another igniz scarlet",
+      "normal_bettors": 27,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 651925,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Lumine",
+      "normal_bettors": 10,
+      "win_streak": -1
+    },
+    "sum": 139922003,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 13097
+    },
+    "date": 1796984487251,
+    "duration": 75999,
+    "left": {
+      "bet_amount": 2346772,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 11,
+      "name": "Talon",
+      "normal_bettors": 24,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 910208,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Miku_tt",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "sum": 139929308,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 19195
+    },
+    "date": 1796984651452,
+    "duration": 94202,
+    "left": {
+      "bet_amount": 4117847,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 15,
+      "name": "Naoto shirogane p4a",
+      "normal_bettors": 29,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 641818,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Fukumen senshi",
+      "normal_bettors": 12,
+      "win_streak": -1
+    },
+    "sum": 139934360,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 19579
+    },
+    "date": 1796984827450,
+    "duration": 119998,
+    "left": {
+      "bet_amount": 4116987,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 15,
+      "name": "Cammy EX3",
+      "normal_bettors": 23,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 663896,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 3,
+      "name": "Oboren",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "sum": 139937338,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
