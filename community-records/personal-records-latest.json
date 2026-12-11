@@ -1000035,5 +1000035,86 @@
     "sum": 1968,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 16778
+    },
+    "date": 1796965868452,
+    "duration": 66000,
+    "left": {
+      "bet_amount": 813372,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Maccho",
+      "normal_bettors": 9,
+      "win_streak": -8
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3829860,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 13,
+      "name": "Aya hasebe",
+      "normal_bettors": 24,
+      "win_streak": 5
+    },
+    "sum": 140384815,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1796966008449,
+    "duration": 79997,
+    "left": {
+      "bet_amount": 2058902,
+      "ignored_bettors": 15,
+      "illuminati_bettors": 10,
+      "name": "Temjin 747j",
+      "normal_bettors": 23,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 957205,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Stardust utsuho",
+      "normal_bettors": 14,
+      "win_streak": -1
+    },
+    "sum": 140388363,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 25218
+    },
+    "date": 1796966192649,
+    "duration": 129996,
+    "left": {
+      "bet_amount": 1722351,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 7,
+      "name": "Wif",
+      "normal_bettors": 24,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1482384,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 9,
+      "name": "Card hero",
+      "normal_bettors": 18,
+      "win_streak": 5
+    },
+    "sum": 140388362,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
