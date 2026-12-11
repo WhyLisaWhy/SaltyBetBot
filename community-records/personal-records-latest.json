@@ -1000683,5 +1000683,32 @@
     "sum": 140199526,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 14135
+    },
+    "date": 1796972573844,
+    "duration": 96192,
+    "left": {
+      "bet_amount": 465342,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 2,
+      "name": "Dante 4",
+      "normal_bettors": 10,
+      "win_streak": -5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3179962,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 14,
+      "name": "Gow kratos",
+      "normal_bettors": 33,
+      "win_streak": 2
+    },
+    "sum": 140226389,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
