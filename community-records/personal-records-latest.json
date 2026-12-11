@@ -1002141,5 +1002141,167 @@
     "sum": 139862919,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 7897
+    },
+    "date": 1796982339450,
+    "duration": 60000,
+    "left": {
+      "bet_amount": 1072230,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Sentinel",
+      "normal_bettors": 18,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1741820,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 8,
+      "name": "Aura",
+      "normal_bettors": 21,
+      "win_streak": -1
+    },
+    "sum": 139836347,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 21075
+    },
+    "date": 1796982469650,
+    "duration": 85999,
+    "left": {
+      "bet_amount": 1623840,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 8,
+      "name": "Sans EX7",
+      "normal_bettors": 22,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1249043,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Oboren",
+      "normal_bettors": 17,
+      "win_streak": -5
+    },
+    "sum": 139828450,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 2017
+    },
+    "date": 1796982603651,
+    "duration": 73999,
+    "left": {
+      "bet_amount": 3169052,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 17,
+      "name": "Dr. mashirito",
+      "normal_bettors": 26,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 901218,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Ogre",
+      "normal_bettors": 15,
+      "win_streak": -6
+    },
+    "sum": 139807375,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 5495
+    },
+    "date": 1796982789879,
+    "duration": 116029,
+    "left": {
+      "bet_amount": 969532,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Abare bishamon",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1922431,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 11,
+      "name": "Mecha-gorilla",
+      "normal_bettors": 22,
+      "win_streak": -1
+    },
+    "sum": 139807949,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 3142
+    },
+    "date": 1796982990050,
+    "duration": 140178,
+    "left": {
+      "bet_amount": 514311,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Ultimate astro",
+      "normal_bettors": 11,
+      "win_streak": -10
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 7584079,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 17,
+      "name": "Johann EX3",
+      "normal_bettors": 29,
+      "win_streak": -1
+    },
+    "sum": 139810713,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 38965
+    },
+    "date": 1796983180250,
+    "duration": 136198,
+    "left": {
+      "bet_amount": 918097,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Farmer strikes back",
+      "normal_bettors": 17,
+      "win_streak": 6
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2513296,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 11,
+      "name": "Gale",
+      "normal_bettors": 21,
+      "win_streak": 2
+    },
+    "sum": 139810926,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
