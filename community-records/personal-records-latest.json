@@ -1005813,5 +1005813,140 @@
     "sum": 140480983,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797009379054,
+    "duration": 112003,
+    "left": {
+      "bet_amount": 152413,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 17,
+      "name": "Lou mvc",
+      "normal_bettors": 37,
+      "win_streak": -14
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 61427,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "R-mai",
+      "normal_bettors": 21,
+      "win_streak": -14
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 2169
+    },
+    "date": 1797009627251,
+    "duration": 196198,
+    "left": {
+      "bet_amount": 154831,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 12,
+      "name": "Hyper neo-kamek",
+      "normal_bettors": 33,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 88598,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 8,
+      "name": "Kyoji kasshu",
+      "normal_bettors": 20,
+      "win_streak": -1
+    },
+    "sum": 2169,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 5869
+    },
+    "date": 1797009797453,
+    "duration": 110200,
+    "left": {
+      "bet_amount": 94384,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Sp-shingo",
+      "normal_bettors": 13,
+      "win_streak": -6
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 282172,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 16,
+      "name": "Zhenhua lou",
+      "normal_bettors": 47,
+      "win_streak": 5
+    },
+    "sum": 5869,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 7793
+    },
+    "date": 1797010007670,
+    "duration": 150218,
+    "left": {
+      "bet_amount": 216156,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 11,
+      "name": "Unlimited k'",
+      "normal_bettors": 35,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 166773,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Dragon edition-zangief",
+      "normal_bettors": 27,
+      "win_streak": 2
+    },
+    "sum": 7793,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1797010167653,
+    "duration": 100003,
+    "left": {
+      "bet_amount": 82591,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Coolseven",
+      "normal_bettors": 21,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 450486,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 19,
+      "name": "S_youmu",
+      "normal_bettors": 43,
+      "win_streak": 2
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
