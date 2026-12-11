@@ -1000791,5 +1000791,140 @@
     "sum": 140232104,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 34300
+    },
+    "date": 1796973404446,
+    "duration": 286395,
+    "left": {
+      "bet_amount": 1340779,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 7,
+      "name": "Yuudachi kai ni",
+      "normal_bettors": 22,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1365746,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 6,
+      "name": "Sogiita gunha",
+      "normal_bettors": 18,
+      "win_streak": -1
+    },
+    "sum": 140233409,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 3046
+    },
+    "date": 1796973624651,
+    "duration": 160201,
+    "left": {
+      "bet_amount": 1385481,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 8,
+      "name": "Khriz 02um",
+      "normal_bettors": 24,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1538455,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Judas",
+      "normal_bettors": 21,
+      "win_streak": -1
+    },
+    "sum": 140199109,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1049
+    },
+    "date": 1796973790658,
+    "duration": 106011,
+    "left": {
+      "bet_amount": 932837,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Sheriff",
+      "normal_bettors": 17,
+      "win_streak": 0
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3272956,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 12,
+      "name": "Android 17",
+      "normal_bettors": 24,
+      "win_streak": 3
+    },
+    "sum": 140196063,
+    "tier": "P",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 41308
+    },
+    "date": 1796973984852,
+    "duration": 134000,
+    "left": {
+      "bet_amount": 1260025,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 5,
+      "name": "Reisen-e",
+      "normal_bettors": 15,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2784569,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 12,
+      "name": "Akainu sakazuki",
+      "normal_bettors": 25,
+      "win_streak": 4
+    },
+    "sum": 140196362,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 18190
+    },
+    "date": 1796974111051,
+    "duration": 66199,
+    "left": {
+      "bet_amount": 807682,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Mario smrpg",
+      "normal_bettors": 12,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2682524,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 12,
+      "name": "Armor jack",
+      "normal_bettors": 26,
+      "win_streak": -2
+    },
+    "sum": 140155054,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
