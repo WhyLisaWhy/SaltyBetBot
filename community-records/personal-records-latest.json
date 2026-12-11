@@ -1006677,5 +1006677,59 @@
     "sum": 140606180,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 26618
+    },
+    "date": 1797018680448,
+    "duration": 133997,
+    "left": {
+      "bet_amount": 2468308,
+      "ignored_bettors": 14,
+      "illuminati_bettors": 11,
+      "name": "Ky kisuke hnk",
+      "normal_bettors": 25,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 916222,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "School girl lilith",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "sum": 140578802,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 20263
+    },
+    "date": 1797018870652,
+    "duration": 134201,
+    "left": {
+      "bet_amount": 3205815,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 16,
+      "name": "Drizzt do'urden",
+      "normal_bettors": 32,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 942667,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Nagaoka shiho",
+      "normal_bettors": 16,
+      "win_streak": -2
+    },
+    "sum": 140588578,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
