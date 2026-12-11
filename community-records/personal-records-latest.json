@@ -1007865,5 +1007865,140 @@
     "sum": 140408941,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1797026482652,
+    "duration": 109998,
+    "left": {
+      "bet_amount": 3272840,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 12,
+      "name": "Chintao",
+      "normal_bettors": 37,
+      "win_streak": 0
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 421328,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Galford nrf",
+      "normal_bettors": 11,
+      "win_streak": 1
+    },
+    "sum": 140408942,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 26115
+    },
+    "date": 1797026648850,
+    "duration": 106199,
+    "left": {
+      "bet_amount": 1432126,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 6,
+      "name": "Saya EX",
+      "normal_bettors": 19,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1545905,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 8,
+      "name": "Meta knight ssbb",
+      "normal_bettors": 26,
+      "win_streak": -5
+    },
+    "sum": 140408943,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 5219
+    },
+    "date": 1797026865051,
+    "duration": 156200,
+    "left": {
+      "bet_amount": 1677107,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 6,
+      "name": "Pelecanus",
+      "normal_bettors": 29,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1527993,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Pierre",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "sum": 140382828,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 26509
+    },
+    "date": 1797027059251,
+    "duration": 134199,
+    "left": {
+      "bet_amount": 1083295,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 5,
+      "name": "Jibber",
+      "normal_bettors": 21,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2220151,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 11,
+      "name": "Priecia",
+      "normal_bettors": 29,
+      "win_streak": 7
+    },
+    "sum": 140388537,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 21332
+    },
+    "date": 1797027219253,
+    "duration": 104000,
+    "left": {
+      "bet_amount": 2636825,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 13,
+      "name": "Robo-ky XX",
+      "normal_bettors": 37,
+      "win_streak": 6
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1144448,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Chaos 0",
+      "normal_bettors": 17,
+      "win_streak": 1
+    },
+    "sum": 140401320,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
