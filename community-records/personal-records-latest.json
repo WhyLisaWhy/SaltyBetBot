@@ -1001736,5 +1001736,113 @@
     "sum": 139940226,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 25923
+    },
+    "date": 1796979909651,
+    "duration": 70202,
+    "left": {
+      "bet_amount": 2422964,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Kabuki danjurou",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2854580,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 15,
+      "name": "Hotaride",
+      "normal_bettors": 25,
+      "win_streak": 2
+    },
+    "sum": 139963434,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 20905
+    },
+    "date": 1796980135851,
+    "duration": 160200,
+    "left": {
+      "bet_amount": 1458911,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 9,
+      "name": "Lemeza",
+      "normal_bettors": 20,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2997679,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 10,
+      "name": "Robo weiss",
+      "normal_bettors": 22,
+      "win_streak": -1
+    },
+    "sum": 139937511,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 24940
+    },
+    "date": 1796980279846,
+    "duration": 89995,
+    "left": {
+      "bet_amount": 953059,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 3,
+      "name": "A.b.a",
+      "normal_bettors": 12,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3166901,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 17,
+      "name": "Lafiras",
+      "normal_bettors": 29,
+      "win_streak": -1
+    },
+    "sum": 139947615,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 29590
+    },
+    "date": 1796980406049,
+    "duration": 70199,
+    "left": {
+      "bet_amount": 3387654,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 16,
+      "name": "Blood",
+      "normal_bettors": 28,
+      "win_streak": 5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 617957,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 3,
+      "name": "Ryo EX3",
+      "normal_bettors": 12,
+      "win_streak": -1
+    },
+    "sum": 139922675,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
