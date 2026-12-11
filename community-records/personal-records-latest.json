@@ -1001196,5 +1001196,140 @@
     "sum": 140080398,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1796976208651,
+    "duration": 130001,
+    "left": {
+      "bet_amount": 2717430,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 8,
+      "name": "Big chicken",
+      "normal_bettors": 22,
+      "win_streak": 0
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3262516,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 8,
+      "name": "Frog",
+      "normal_bettors": 19,
+      "win_streak": 1
+    },
+    "sum": 140086303,
+    "tier": "P",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 27656
+    },
+    "date": 1796976474848,
+    "duration": 200198,
+    "left": {
+      "bet_amount": 2765395,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Suneo",
+      "normal_bettors": 16,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1943434,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 11,
+      "name": "Twitch waifu chan-sd",
+      "normal_bettors": 22,
+      "win_streak": -1
+    },
+    "sum": 140086305,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 7697
+    },
+    "date": 1796976605048,
+    "duration": 70197,
+    "left": {
+      "bet_amount": 2516352,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Megu asuhara",
+      "normal_bettors": 14,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3609205,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 15,
+      "name": "Kirito csx",
+      "normal_bettors": 27,
+      "win_streak": 1
+    },
+    "sum": 140058649,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1796976769052,
+    "duration": 104001,
+    "left": {
+      "bet_amount": 49606626,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 13,
+      "name": "Tloz link",
+      "normal_bettors": 28,
+      "win_streak": 0
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 716477,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Burai_yamamoto",
+      "normal_bettors": 11,
+      "win_streak": 0
+    },
+    "sum": 140064004,
+    "tier": "P",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 25458
+    },
+    "date": 1796976929248,
+    "duration": 100198,
+    "left": {
+      "bet_amount": 436104,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 2,
+      "name": "Ogigaya tetsuko",
+      "normal_bettors": 13,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 6954416,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 20,
+      "name": "Dusk komachi",
+      "normal_bettors": 29,
+      "win_streak": 1
+    },
+    "sum": 140064005,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
