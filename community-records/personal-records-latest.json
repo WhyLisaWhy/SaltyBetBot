@@ -1007433,5 +1007433,140 @@
     "sum": 140539104,
     "tier": "P",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 9018
+    },
+    "date": 1797023818649,
+    "duration": 60190,
+    "left": {
+      "bet_amount": 586232,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 2,
+      "name": "Azure",
+      "normal_bettors": 12,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3929297,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 15,
+      "name": "Lyner_barsett",
+      "normal_bettors": 37,
+      "win_streak": 4
+    },
+    "sum": 140539105,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 20762
+    },
+    "date": 1797023974650,
+    "duration": 95997,
+    "left": {
+      "bet_amount": 737079,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Kon-el EX9",
+      "normal_bettors": 11,
+      "win_streak": -6
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3864482,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 16,
+      "name": "Kungfumithra",
+      "normal_bettors": 37,
+      "win_streak": 4
+    },
+    "sum": 140540448,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1797024134846,
+    "duration": 106185,
+    "left": {
+      "bet_amount": 745799,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Pac-man",
+      "normal_bettors": 23,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4254196,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 9,
+      "name": "Usada hikaru",
+      "normal_bettors": 24,
+      "win_streak": 2
+    },
+    "sum": 140544387,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 8800
+    },
+    "date": 1797024310851,
+    "duration": 115998,
+    "left": {
+      "bet_amount": 6940926,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 17,
+      "name": "Scharlachrot-a",
+      "normal_bettors": 30,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1052246,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Hu-mizuchi",
+      "normal_bettors": 17,
+      "win_streak": 1
+    },
+    "sum": 140544388,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 22682
+    },
+    "date": 1797024501052,
+    "duration": 136003,
+    "left": {
+      "bet_amount": 3948836,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 12,
+      "name": "Kaeru(chrono)",
+      "normal_bettors": 29,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2004251,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Renge miyauchi",
+      "normal_bettors": 15,
+      "win_streak": -2
+    },
+    "sum": 140545721,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
