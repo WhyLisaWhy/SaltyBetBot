@@ -1007055,5 +1007055,59 @@
     "sum": 140611648,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 22090
+    },
+    "date": 1797021460651,
+    "duration": 190199,
+    "left": {
+      "bet_amount": 717689,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Tensi",
+      "normal_bettors": 12,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1566908,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 10,
+      "name": "Oira",
+      "normal_bettors": 31,
+      "win_streak": 2
+    },
+    "sum": 140607445,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 23557
+    },
+    "date": 1797021666848,
+    "duration": 146197,
+    "left": {
+      "bet_amount": 1130489,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Octor",
+      "normal_bettors": 14,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2873065,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 14,
+      "name": "Goku-hell",
+      "normal_bettors": 35,
+      "win_streak": 8
+    },
+    "sum": 140585355,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
