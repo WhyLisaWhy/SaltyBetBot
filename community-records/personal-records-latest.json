@@ -1000656,5 +1000656,32 @@
     "sum": 140178899,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 40636
+    },
+    "date": 1796970043651,
+    "duration": 80000,
+    "left": {
+      "bet_amount": 5622993,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Takano_miyo",
+      "normal_bettors": 14,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 8465526,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 18,
+      "name": "Dead kung fu man EX3",
+      "normal_bettors": 33,
+      "win_streak": 1
+    },
+    "sum": 140199526,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
