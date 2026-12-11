@@ -999252,5 +999252,140 @@
     "sum": 140433360,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 4328
+    },
+    "date": 1796958040249,
+    "duration": 64206,
+    "left": {
+      "bet_amount": 611691,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Nay",
+      "normal_bettors": 14,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 6743171,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 12,
+      "name": "Yujiro-hanma",
+      "normal_bettors": 34,
+      "win_streak": 1
+    },
+    "sum": 140438595,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 13120
+    },
+    "date": 1796958196243,
+    "duration": 96000,
+    "left": {
+      "bet_amount": 639520,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Ryu SF4",
+      "normal_bettors": 10,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4437598,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 15,
+      "name": "Slimeknight",
+      "normal_bettors": 34,
+      "win_streak": -1
+    },
+    "sum": 140438988,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 19628
+    },
+    "date": 1796958326444,
+    "duration": 70201,
+    "left": {
+      "bet_amount": 2053898,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 12,
+      "name": "Sakazaki ryo",
+      "normal_bettors": 34,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 859031,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Rerakusa",
+      "normal_bettors": 11,
+      "win_streak": -1
+    },
+    "sum": 140440874,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 19815
+    },
+    "date": 1796958546644,
+    "duration": 160200,
+    "left": {
+      "bet_amount": 2615794,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 14,
+      "name": "Biollente",
+      "normal_bettors": 31,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 920574,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Nadja applefield",
+      "normal_bettors": 17,
+      "win_streak": -2
+    },
+    "sum": 140449006,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 16711
+    },
+    "date": 1796958720645,
+    "duration": 114001,
+    "left": {
+      "bet_amount": 904757,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Victor von gerdenheim",
+      "normal_bettors": 17,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2544323,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 14,
+      "name": "Beatrice",
+      "normal_bettors": 26,
+      "win_streak": 1
+    },
+    "sum": 140455928,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
