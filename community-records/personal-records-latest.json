@@ -1001331,5 +1001331,140 @@
     "sum": 140064005,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 23462
+    },
+    "date": 1796977145449,
+    "duration": 156200,
+    "left": {
+      "bet_amount": 2000447,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Accelerator 2",
+      "normal_bettors": 10,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2043191,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 10,
+      "name": "Amiba EX",
+      "normal_bettors": 30,
+      "win_streak": -1
+    },
+    "sum": 140065596,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 18268
+    },
+    "date": 1796977301452,
+    "duration": 96001,
+    "left": {
+      "bet_amount": 1452591,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 9,
+      "name": "Dorothy-albright",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 945043,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 6,
+      "name": "Vixen widowmaker",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "sum": 140088307,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 17924
+    },
+    "date": 1796977505650,
+    "duration": 149996,
+    "left": {
+      "bet_amount": 2836856,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 12,
+      "name": "Deluxe cassandra",
+      "normal_bettors": 19,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2264726,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Kongara",
+      "normal_bettors": 19,
+      "win_streak": 1
+    },
+    "sum": 140070039,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 20092
+    },
+    "date": 1796977671852,
+    "duration": 110199,
+    "left": {
+      "bet_amount": 2803427,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 15,
+      "name": "Orin",
+      "normal_bettors": 29,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 731497,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Terumi",
+      "normal_bettors": 13,
+      "win_streak": -1
+    },
+    "sum": 140092315,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 3348
+    },
+    "date": 1796977862051,
+    "duration": 136200,
+    "left": {
+      "bet_amount": 6166441,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 12,
+      "name": "Bomber man",
+      "normal_bettors": 24,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1124682,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 7,
+      "name": "Xiaomu",
+      "normal_bettors": 18,
+      "win_streak": -2
+    },
+    "sum": 140072223,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
