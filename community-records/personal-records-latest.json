@@ -1001466,5 +1001466,86 @@
     "sum": 140072223,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1400
+    },
+    "date": 1796978132251,
+    "duration": 206197,
+    "left": {
+      "bet_amount": 1906627,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 6,
+      "name": "Wheelchair guy",
+      "normal_bettors": 17,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2406998,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 10,
+      "name": "Full power bojack",
+      "normal_bettors": 22,
+      "win_streak": -1
+    },
+    "sum": 140068875,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 19771
+    },
+    "date": 1796978312256,
+    "duration": 126008,
+    "left": {
+      "bet_amount": 765653,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 4,
+      "name": "Menat",
+      "normal_bettors": 13,
+      "win_streak": -12
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1845789,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 12,
+      "name": "Gyarados",
+      "normal_bettors": 23,
+      "win_streak": 1
+    },
+    "sum": 140067475,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 41129
+    },
+    "date": 1796978532451,
+    "duration": 164192,
+    "left": {
+      "bet_amount": 1146533,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Xiayu",
+      "normal_bettors": 12,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1831346,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 12,
+      "name": "Yusha",
+      "normal_bettors": 25,
+      "win_streak": -3
+    },
+    "sum": 140047704,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
