@@ -1000116,5 +1000116,113 @@
     "sum": 140388362,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1796966362853,
+    "duration": 110202,
+    "left": {
+      "bet_amount": 2385855,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 12,
+      "name": "Luffy's rose",
+      "normal_bettors": 28,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 501678,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 3,
+      "name": "Ultimate sula",
+      "normal_bettors": 12,
+      "win_streak": -2
+    },
+    "sum": 140417173,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 65
+    },
+    "date": 1796966488850,
+    "duration": 69998,
+    "left": {
+      "bet_amount": 986305,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Earth-suika",
+      "normal_bettors": 14,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3879299,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 14,
+      "name": "Foreigner",
+      "normal_bettors": 32,
+      "win_streak": 8
+    },
+    "sum": 140417174,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 37726
+    },
+    "date": 1796966639052,
+    "duration": 90199,
+    "left": {
+      "bet_amount": 826151,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Kamen rider diend",
+      "normal_bettors": 19,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1677272,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 10,
+      "name": "Kaede",
+      "normal_bettors": 24,
+      "win_streak": 1
+    },
+    "sum": 140417191,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 36715
+    },
+    "date": 1796966839050,
+    "duration": 140003,
+    "left": {
+      "bet_amount": 2578581,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 12,
+      "name": "Angelia",
+      "normal_bettors": 32,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 843642,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 6,
+      "name": "Doraemon scwu",
+      "normal_bettors": 13,
+      "win_streak": 1
+    },
+    "sum": 140379465,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
