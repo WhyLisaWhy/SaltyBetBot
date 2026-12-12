@@ -1018607,5 +1018607,32 @@
     "sum": 1550,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 2338
+    },
+    "date": 1797110079259,
+    "duration": 645208,
+    "left": {
+      "bet_amount": 777329,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Arajin god mk2",
+      "normal_bettors": 28,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 415024,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 15,
+      "name": "Tyrant EX",
+      "normal_bettors": 35,
+      "win_streak": 3
+    },
+    "sum": 2338,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
