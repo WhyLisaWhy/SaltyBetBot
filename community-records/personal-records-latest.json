@@ -1017608,5 +1017608,113 @@
     "sum": 141057627,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 24507
+    },
+    "date": 1797102248250,
+    "duration": 109998,
+    "left": {
+      "bet_amount": 955564,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Magic dunker EX",
+      "normal_bettors": 13,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3512717,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 15,
+      "name": "Fio germi",
+      "normal_bettors": 33,
+      "win_streak": 1
+    },
+    "sum": 141061126,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 86
+    },
+    "date": 1797102422453,
+    "duration": 113997,
+    "left": {
+      "bet_amount": 579615,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 4,
+      "name": "Bean",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 11406771,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 13,
+      "name": "Cody GH",
+      "normal_bettors": 30,
+      "win_streak": 1
+    },
+    "sum": 141036619,
+    "tier": "P",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 16979
+    },
+    "date": 1797102598651,
+    "duration": 120201,
+    "left": {
+      "bet_amount": 2227638,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 13,
+      "name": "Krillin",
+      "normal_bettors": 23,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 983423,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Arashi EX",
+      "normal_bettors": 18,
+      "win_streak": 5
+    },
+    "sum": 141036624,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 18426
+    },
+    "date": 1797102788650,
+    "duration": 124001,
+    "left": {
+      "bet_amount": 2617904,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 10,
+      "name": "Akiha tohno EX",
+      "normal_bettors": 19,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2346332,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 10,
+      "name": "Anita msh",
+      "normal_bettors": 23,
+      "win_streak": 1
+    },
+    "sum": 141019645,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
