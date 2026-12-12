@@ -1012372,5 +1012372,32 @@
     "sum": 1550,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 2568
+    },
+    "date": 1797062798848,
+    "duration": 368201,
+    "left": {
+      "bet_amount": 444108,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 15,
+      "name": "Usada hikaru",
+      "normal_bettors": 33,
+      "win_streak": 6
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 295450,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 13,
+      "name": "Filz-rout",
+      "normal_bettors": 21,
+      "win_streak": 3
+    },
+    "sum": 2568,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
