@@ -1008970,5 +1008970,86 @@
     "sum": 1550,
     "tier": "X",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1747
+    },
+    "date": 1797033930652,
+    "duration": 96200,
+    "left": {
+      "bet_amount": 657455,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 14,
+      "name": "Lunatic",
+      "normal_bettors": 38,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 499007,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Beastmaster",
+      "normal_bettors": 19,
+      "win_streak": 1
+    },
+    "sum": 1747,
+    "tier": "X",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797034264849,
+    "duration": 274197,
+    "left": {
+      "bet_amount": 223309,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 11,
+      "name": "Murochi",
+      "normal_bettors": 35,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 1074731,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 11,
+      "name": "Devourer element",
+      "normal_bettors": 22,
+      "win_streak": -2
+    },
+    "sum": 1550,
+    "tier": "X",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797034406849,
+    "duration": 82000,
+    "left": {
+      "bet_amount": 168484,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 14,
+      "name": "Ryougi arrange",
+      "normal_bettors": 35,
+      "win_streak": -6
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 128487,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Ryu & ken",
+      "normal_bettors": 23,
+      "win_streak": -1
+    },
+    "sum": 1550,
+    "tier": "X",
+    "winner": "Left"
   }
 ]
