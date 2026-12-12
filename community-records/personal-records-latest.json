@@ -1009996,5 +1009996,86 @@
     "sum": 140297992,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1797045587653,
+    "duration": 94002,
+    "left": {
+      "bet_amount": 8417012,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 17,
+      "name": "Heidern_ex",
+      "normal_bettors": 33,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 647802,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Anubis polnareff",
+      "normal_bettors": 17,
+      "win_streak": 1
+    },
+    "sum": 140312387,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 2135
+    },
+    "date": 1797045783848,
+    "duration": 136202,
+    "left": {
+      "bet_amount": 4084184,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 14,
+      "name": "Black rabite",
+      "normal_bettors": 36,
+      "win_streak": 6
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1860817,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Gouki-kofm",
+      "normal_bettors": 17,
+      "win_streak": -4
+    },
+    "sum": 140312388,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 30145
+    },
+    "date": 1797045930052,
+    "duration": 86205,
+    "left": {
+      "bet_amount": 760683,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 2,
+      "name": "Luffy mvc",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3338772,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 14,
+      "name": "Orochi yamazaki",
+      "normal_bettors": 28,
+      "win_streak": 2
+    },
+    "sum": 140313361,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
