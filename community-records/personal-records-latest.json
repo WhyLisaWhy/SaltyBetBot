@@ -1011103,5 +1011103,113 @@
     "sum": 140481359,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1076
+    },
+    "date": 1797052889450,
+    "duration": 189987,
+    "left": {
+      "bet_amount": 2301047,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 12,
+      "name": "Fuuma Kotaro",
+      "normal_bettors": 28,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 824617,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 3,
+      "name": "Majin buu",
+      "normal_bettors": 19,
+      "win_streak": 0
+    },
+    "sum": 140505111,
+    "tier": "P",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1797053075651,
+    "duration": 126000,
+    "left": {
+      "bet_amount": 701758,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Cv wakamoto",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2359282,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 12,
+      "name": "Paul phoenix",
+      "normal_bettors": 31,
+      "win_streak": 1
+    },
+    "sum": 140504035,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 23134
+    },
+    "date": 1797053235851,
+    "duration": 100201,
+    "left": {
+      "bet_amount": 3161546,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 17,
+      "name": "Sabrewulf ki2",
+      "normal_bettors": 34,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1044137,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Ragna bloodedge",
+      "normal_bettors": 17,
+      "win_streak": 1
+    },
+    "sum": 140504036,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 17083
+    },
+    "date": 1797053385856,
+    "duration": 90004,
+    "left": {
+      "bet_amount": 967247,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Ultraseven",
+      "normal_bettors": 15,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1932156,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 9,
+      "name": "Ken mvc",
+      "normal_bettors": 31,
+      "win_streak": -2
+    },
+    "sum": 140480902,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
