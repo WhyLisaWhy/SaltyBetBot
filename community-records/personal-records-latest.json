@@ -1016771,5 +1016771,113 @@
     "sum": 141018913,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 18969
+    },
+    "date": 1797096850050,
+    "duration": 196199,
+    "left": {
+      "bet_amount": 1838754,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 10,
+      "name": "Kanako yasaka EX3",
+      "normal_bettors": 27,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1036282,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Jobman EX7",
+      "normal_bettors": 20,
+      "win_streak": -2
+    },
+    "sum": 141029061,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 27380
+    },
+    "date": 1797097120250,
+    "duration": 210179,
+    "left": {
+      "bet_amount": 638437,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Euphoria the everlasting",
+      "normal_bettors": 12,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4069208,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 14,
+      "name": "Ozma the jawbreaker",
+      "normal_bettors": 34,
+      "win_streak": 8
+    },
+    "sum": 141039643,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1776
+    },
+    "date": 1797097264253,
+    "duration": 84001,
+    "left": {
+      "bet_amount": 6570716,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 10,
+      "name": "Marge",
+      "normal_bettors": 20,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 843511,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Common akuma",
+      "normal_bettors": 21,
+      "win_streak": -1
+    },
+    "sum": 141043911,
+    "tier": "P",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 31895
+    },
+    "date": 1797097416452,
+    "duration": 91991,
+    "left": {
+      "bet_amount": 731842,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Azusa & tiger",
+      "normal_bettors": 12,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1747932,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 12,
+      "name": "Ettoman",
+      "normal_bettors": 31,
+      "win_streak": 1
+    },
+    "sum": 141044139,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
