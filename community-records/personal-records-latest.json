@@ -1011886,5 +1011886,113 @@
     "sum": 140461363,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 19222
+    },
+    "date": 1797058055475,
+    "duration": 112225,
+    "left": {
+      "bet_amount": 1401472,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 11,
+      "name": "Yamcha by tomur",
+      "normal_bettors": 21,
+      "win_streak": -14
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2886808,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 12,
+      "name": "Nico yazawa",
+      "normal_bettors": 30,
+      "win_streak": -1
+    },
+    "sum": 140447509,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 26012
+    },
+    "date": 1797058219451,
+    "duration": 106003,
+    "left": {
+      "bet_amount": 1110488,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Vergil EX3",
+      "normal_bettors": 21,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2248040,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 13,
+      "name": "Miyako rockstyle",
+      "normal_bettors": 26,
+      "win_streak": 1
+    },
+    "sum": 140456780,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 27105
+    },
+    "date": 1797058429648,
+    "duration": 156000,
+    "left": {
+      "bet_amount": 1030001,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "No.9",
+      "normal_bettors": 22,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3536760,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 16,
+      "name": "Tatsuya shiba",
+      "normal_bettors": 28,
+      "win_streak": 4
+    },
+    "sum": 140469483,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 24521
+    },
+    "date": 1797058613250,
+    "duration": 123401,
+    "left": {
+      "bet_amount": 793623,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Doraemon scwu",
+      "normal_bettors": 14,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3190610,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 16,
+      "name": "Lucifer of pride",
+      "normal_bettors": 34,
+      "win_streak": -1
+    },
+    "sum": 140442378,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
