@@ -1014208,5 +1014208,113 @@
     "sum": 140825351,
     "tier": "P",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 30509
+    },
+    "date": 1797077094252,
+    "duration": 96002,
+    "left": {
+      "bet_amount": 2658530,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 13,
+      "name": "World-chang",
+      "normal_bettors": 30,
+      "win_streak": 5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 712434,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Black joker",
+      "normal_bettors": 12,
+      "win_streak": -5
+    },
+    "sum": 140825503,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 3272
+    },
+    "date": 1797077274453,
+    "duration": 120191,
+    "left": {
+      "bet_amount": 1878781,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 8,
+      "name": "Yagumo_ex",
+      "normal_bettors": 15,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 931085,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 6,
+      "name": "Kasumi todo",
+      "normal_bettors": 23,
+      "win_streak": -1
+    },
+    "sum": 140833587,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 35902
+    },
+    "date": 1797077518653,
+    "duration": 184203,
+    "left": {
+      "bet_amount": 1104335,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Zero Cloud",
+      "normal_bettors": 12,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1844982,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 11,
+      "name": "Rinne churchyard",
+      "normal_bettors": 30,
+      "win_streak": 2
+    },
+    "sum": 140830315,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 24295
+    },
+    "date": 1797077674653,
+    "duration": 96001,
+    "left": {
+      "bet_amount": 976888,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 6,
+      "name": "Lili",
+      "normal_bettors": 19,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1454055,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 9,
+      "name": "Marguerite",
+      "normal_bettors": 21,
+      "win_streak": -1
+    },
+    "sum": 140851395,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
