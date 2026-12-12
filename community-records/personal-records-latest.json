@@ -1011994,5 +1011994,86 @@
     "sum": 140442378,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797059100248,
+    "duration": 200203,
+    "left": {
+      "bet_amount": 130668,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 14,
+      "name": "Super soldier",
+      "normal_bettors": 35,
+      "win_streak": 5
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 76300,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 8,
+      "name": "Wally West",
+      "normal_bettors": 21,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 2445
+    },
+    "date": 1797059320448,
+    "duration": 160196,
+    "left": {
+      "bet_amount": 114887,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 10,
+      "name": "Arx-7",
+      "normal_bettors": 23,
+      "win_streak": 5
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 166871,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 14,
+      "name": "Hugo simpson 2",
+      "normal_bettors": 30,
+      "win_streak": 8
+    },
+    "sum": 2445,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1797059536451,
+    "duration": 156000,
+    "left": {
+      "bet_amount": 184581,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Ken_a",
+      "normal_bettors": 25,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 150296,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 12,
+      "name": "Usada hikaru",
+      "normal_bettors": 34,
+      "win_streak": 3
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
