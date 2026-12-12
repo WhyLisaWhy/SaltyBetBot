@@ -1012399,5 +1012399,32 @@
     "sum": 2568,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 19064
+    },
+    "date": 1797065248850,
+    "duration": 134203,
+    "left": {
+      "bet_amount": 1090489,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Soga no tojiko",
+      "normal_bettors": 14,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1945767,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 12,
+      "name": "Gameralen",
+      "normal_bettors": 30,
+      "win_streak": -2
+    },
+    "sum": 140449986,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
