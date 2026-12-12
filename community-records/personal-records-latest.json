@@ -1015124,5 +1015124,86 @@
     "sum": 4224,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 4224
+    },
+    "date": 1797083469249,
+    "duration": 109992,
+    "left": {
+      "bet_amount": 733713,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 12,
+      "name": "Tewi?",
+      "normal_bettors": 28,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 212705,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Sa-tan",
+      "normal_bettors": 21,
+      "win_streak": 1
+    },
+    "sum": 4224,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 5442
+    },
+    "date": 1797083699449,
+    "duration": 176005,
+    "left": {
+      "bet_amount": 671560,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 11,
+      "name": "Grimace",
+      "normal_bettors": 24,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 325813,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Bob sagat",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "sum": 5442,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1797083919650,
+    "duration": 160000,
+    "left": {
+      "bet_amount": 239720,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Heavyarms custom",
+      "normal_bettors": 14,
+      "win_streak": -4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 634941,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 9,
+      "name": "Orochi joe",
+      "normal_bettors": 32,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
