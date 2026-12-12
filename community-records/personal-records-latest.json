@@ -1014640,5 +1014640,113 @@
     "sum": 140827373,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 29998
+    },
+    "date": 1797079832447,
+    "duration": 120198,
+    "left": {
+      "bet_amount": 2319230,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 8,
+      "name": "Yayoi",
+      "normal_bettors": 29,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2312286,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 6,
+      "name": "Gyaoslen",
+      "normal_bettors": 15,
+      "win_streak": 4
+    },
+    "sum": 140804485,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 7898
+    },
+    "date": 1797080072652,
+    "duration": 170200,
+    "left": {
+      "bet_amount": 589092,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 2,
+      "name": "Nazrin deluxe",
+      "normal_bettors": 10,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3485701,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 15,
+      "name": "Order-sol",
+      "normal_bettors": 38,
+      "win_streak": 3
+    },
+    "sum": 140834188,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 34612
+    },
+    "date": 1797080272849,
+    "duration": 140197,
+    "left": {
+      "bet_amount": 1605144,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 10,
+      "name": "Degola",
+      "normal_bettors": 25,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1237835,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Gekka suika",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "sum": 140835520,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 8927
+    },
+    "date": 1797080432853,
+    "duration": 100001,
+    "left": {
+      "bet_amount": 3103640,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 14,
+      "name": "Riru",
+      "normal_bettors": 26,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 813457,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Fl mugen",
+      "normal_bettors": 18,
+      "win_streak": -1
+    },
+    "sum": 140800908,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
