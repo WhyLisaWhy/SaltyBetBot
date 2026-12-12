@@ -1018121,5 +1018121,140 @@
     "sum": 140981768,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 18387
+    },
+    "date": 1797105558851,
+    "duration": 160001,
+    "left": {
+      "bet_amount": 1690007,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 9,
+      "name": "Z gundam",
+      "normal_bettors": 30,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1818869,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Aztec falcon",
+      "normal_bettors": 16,
+      "win_streak": 3
+    },
+    "sum": 140975133,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 19894
+    },
+    "date": 1797105679057,
+    "duration": 66210,
+    "left": {
+      "bet_amount": 2393352,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 12,
+      "name": "Aiwhen",
+      "normal_bettors": 30,
+      "win_streak": 5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1059872,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Rock robot",
+      "normal_bettors": 17,
+      "win_streak": -3
+    },
+    "sum": 140956746,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 15998
+    },
+    "date": 1797105789050,
+    "duration": 55999,
+    "left": {
+      "bet_amount": 643955,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Kusa i nagi",
+      "normal_bettors": 13,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4006492,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 15,
+      "name": "Gorilla warfare",
+      "normal_bettors": 39,
+      "win_streak": 3
+    },
+    "sum": 140936852,
+    "tier": "X",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 5925
+    },
+    "date": 1797105936249,
+    "duration": 87200,
+    "left": {
+      "bet_amount": 3985990,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 15,
+      "name": "Misuzu",
+      "normal_bettors": 32,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 835320,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Akuma shogun",
+      "normal_bettors": 16,
+      "win_streak": -2
+    },
+    "sum": 140939414,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797106445648,
+    "duration": 236191,
+    "left": {
+      "bet_amount": 144221,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 16,
+      "name": "Reisen-deadpool-inaba",
+      "normal_bettors": 36,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 69827,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "C-aob",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
