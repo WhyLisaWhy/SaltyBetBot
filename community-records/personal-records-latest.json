@@ -1009699,5 +1009699,140 @@
     "sum": 140211456,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 25929
+    },
+    "date": 1797043730252,
+    "duration": 84001,
+    "left": {
+      "bet_amount": 665268,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Alex sf3",
+      "normal_bettors": 13,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3242226,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 15,
+      "name": "Kenji mukuro",
+      "normal_bettors": 32,
+      "win_streak": 8
+    },
+    "sum": 140202946,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 6624
+    },
+    "date": 1797043920449,
+    "duration": 130200,
+    "left": {
+      "bet_amount": 1621356,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 9,
+      "name": "Rin natsume",
+      "normal_bettors": 22,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1420408,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Team ash",
+      "normal_bettors": 22,
+      "win_streak": -10
+    },
+    "sum": 140208225,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 27270
+    },
+    "date": 1797044040453,
+    "duration": 60002,
+    "left": {
+      "bet_amount": 5171161,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 18,
+      "name": "Harry",
+      "normal_bettors": 30,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 916274,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Ryuhaku todoh",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "sum": 140201601,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 27639
+    },
+    "date": 1797044310652,
+    "duration": 210002,
+    "left": {
+      "bet_amount": 1922530,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 11,
+      "name": "Toll de phecda gamma",
+      "normal_bettors": 26,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 599973,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 5,
+      "name": "Heidi",
+      "normal_bettors": 17,
+      "win_streak": -2
+    },
+    "sum": 140206408,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 587
+    },
+    "date": 1797044442850,
+    "duration": 76000,
+    "left": {
+      "bet_amount": 54958626,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 10,
+      "name": "Erim",
+      "normal_bettors": 26,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1369423,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 6,
+      "name": "Guile",
+      "normal_bettors": 28,
+      "win_streak": -1
+    },
+    "sum": 140214912,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
