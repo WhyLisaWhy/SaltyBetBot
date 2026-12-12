@@ -1019795,5 +1019795,86 @@
     "sum": 141174306,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1797118573068,
+    "duration": 70023,
+    "left": {
+      "bet_amount": 2313948,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Aegis gundam",
+      "normal_bettors": 26,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1459040,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 9,
+      "name": "Roger smith",
+      "normal_bettors": 30,
+      "win_streak": 1
+    },
+    "sum": 141177409,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 9683
+    },
+    "date": 1797118723251,
+    "duration": 88200,
+    "left": {
+      "bet_amount": 3255006,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 12,
+      "name": "Nobunaga",
+      "normal_bettors": 42,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 959794,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Renamon Dv2",
+      "normal_bettors": 19,
+      "win_streak": 1
+    },
+    "sum": 141177408,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 20642
+    },
+    "date": 1797118929448,
+    "duration": 146197,
+    "left": {
+      "bet_amount": 1789138,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 9,
+      "name": "Saiki",
+      "normal_bettors": 23,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 976824,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Daroach",
+      "normal_bettors": 31,
+      "win_streak": 5
+    },
+    "sum": 141180255,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
