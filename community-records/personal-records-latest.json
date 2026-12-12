@@ -1013074,5 +1013074,113 @@
     "sum": 140785666,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 20032
+    },
+    "date": 1797069766451,
+    "duration": 140200,
+    "left": {
+      "bet_amount": 1479927,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 8,
+      "name": "Ibuki-toranoo",
+      "normal_bettors": 26,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1423451,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Shadow geist ex",
+      "normal_bettors": 17,
+      "win_streak": -3
+    },
+    "sum": 140792906,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1591
+    },
+    "date": 1797069926451,
+    "duration": 99999,
+    "left": {
+      "bet_amount": 815582,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Trevor B",
+      "normal_bettors": 11,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3772053,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 14,
+      "name": "Oni",
+      "normal_bettors": 35,
+      "win_streak": 1
+    },
+    "sum": 140772874,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 14820
+    },
+    "date": 1797070142650,
+    "duration": 156001,
+    "left": {
+      "bet_amount": 682255,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Marilyn sue dae jie",
+      "normal_bettors": 11,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2562168,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 15,
+      "name": "Skylla chimere",
+      "normal_bettors": 32,
+      "win_streak": 2
+    },
+    "sum": 140773218,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 29662
+    },
+    "date": 1797070362852,
+    "duration": 160203,
+    "left": {
+      "bet_amount": 1303106,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Mvc2 captain america",
+      "normal_bettors": 20,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1875988,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 12,
+      "name": "Alty garnet",
+      "normal_bettors": 21,
+      "win_streak": 2
+    },
+    "sum": 140758398,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
