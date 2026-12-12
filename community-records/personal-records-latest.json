@@ -1017338,5 +1017338,140 @@
     "sum": 141015558,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 3364
+    },
+    "date": 1797100454851,
+    "duration": 139999,
+    "left": {
+      "bet_amount": 8472439,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 12,
+      "name": "Shin ryu",
+      "normal_bettors": 27,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 501120,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 3,
+      "name": "Xp(pro)",
+      "normal_bettors": 13,
+      "win_streak": 0
+    },
+    "sum": 141093064,
+    "tier": "P",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 7607
+    },
+    "date": 1797100627048,
+    "duration": 112195,
+    "left": {
+      "bet_amount": 1046432,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 5,
+      "name": "Sho nuff",
+      "normal_bettors": 17,
+      "win_streak": -14
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3328792,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 11,
+      "name": "Okita souji",
+      "normal_bettors": 27,
+      "win_streak": -1
+    },
+    "sum": 141093263,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 31319
+    },
+    "date": 1797100781251,
+    "duration": 96203,
+    "left": {
+      "bet_amount": 600774,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 2,
+      "name": "T. kawk",
+      "normal_bettors": 13,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3904818,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 16,
+      "name": "German santa",
+      "normal_bettors": 31,
+      "win_streak": -1
+    },
+    "sum": 141095649,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 12682
+    },
+    "date": 1797101051255,
+    "duration": 210007,
+    "left": {
+      "bet_amount": 10886912,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 14,
+      "name": "Nine the phantom",
+      "normal_bettors": 33,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 663444,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Oboren",
+      "normal_bettors": 14,
+      "win_streak": 2
+    },
+    "sum": 141100430,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 15821
+    },
+    "date": 1797101191447,
+    "duration": 75998,
+    "left": {
+      "bet_amount": 1936990,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 11,
+      "name": "Zankuro",
+      "normal_bettors": 29,
+      "win_streak": 4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 689513,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Robinmask",
+      "normal_bettors": 14,
+      "win_streak": 2
+    },
+    "sum": 141101202,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
