@@ -1018013,5 +1018013,113 @@
     "sum": 141040545,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 37016
+    },
+    "date": 1797104756250,
+    "duration": 133989,
+    "left": {
+      "bet_amount": 783410,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Kenoh",
+      "normal_bettors": 20,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1640433,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 12,
+      "name": "Koishi",
+      "normal_bettors": 24,
+      "win_streak": -3
+    },
+    "sum": 141043416,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 44935
+    },
+    "date": 1797104896448,
+    "duration": 79996,
+    "left": {
+      "bet_amount": 1214429,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 8,
+      "name": "Shin oni",
+      "normal_bettors": 24,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1898322,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Shingo EX2",
+      "normal_bettors": 22,
+      "win_streak": 1
+    },
+    "sum": 141006400,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 18001
+    },
+    "date": 1797105142666,
+    "duration": 190214,
+    "left": {
+      "bet_amount": 1341752,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 8,
+      "name": "Cyber ryu",
+      "normal_bettors": 24,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1171675,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 7,
+      "name": "Bonker the clown",
+      "normal_bettors": 21,
+      "win_streak": -3
+    },
+    "sum": 140961465,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 6635
+    },
+    "date": 1797105338653,
+    "duration": 135988,
+    "left": {
+      "bet_amount": 370926,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Ren mizusaka",
+      "normal_bettors": 9,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 13092369,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 17,
+      "name": "Axel-hell",
+      "normal_bettors": 34,
+      "win_streak": 12
+    },
+    "sum": 140981768,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
