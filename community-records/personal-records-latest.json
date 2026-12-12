@@ -1012426,5 +1012426,86 @@
     "sum": 140449986,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 46142
+    },
+    "date": 1797065525047,
+    "duration": 220196,
+    "left": {
+      "bet_amount": 1576081,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 10,
+      "name": "Team reimisen",
+      "normal_bettors": 23,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1222580,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Wiler",
+      "normal_bettors": 17,
+      "win_streak": -4
+    },
+    "sum": 140460567,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 38487
+    },
+    "date": 1797065695248,
+    "duration": 110200,
+    "left": {
+      "bet_amount": 2312415,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 10,
+      "name": "Ryoko(mugen)",
+      "normal_bettors": 21,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1278686,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Mvc2 jedah",
+      "normal_bettors": 20,
+      "win_streak": -1
+    },
+    "sum": 140495342,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 10423
+    },
+    "date": 1797065861251,
+    "duration": 106002,
+    "left": {
+      "bet_amount": 620620,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 4,
+      "name": "Jetgoshi",
+      "normal_bettors": 13,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 6765372,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 13,
+      "name": "Hayato MVC",
+      "normal_bettors": 29,
+      "win_streak": 1
+    },
+    "sum": 140456855,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
