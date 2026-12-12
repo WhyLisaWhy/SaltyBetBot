@@ -1010077,5 +1010077,140 @@
     "sum": 140313361,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 22086
+    },
+    "date": 1797046140051,
+    "duration": 149998,
+    "left": {
+      "bet_amount": 1308697,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Cloud (3d)",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2514110,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 12,
+      "name": "Kurokami medaka",
+      "normal_bettors": 30,
+      "win_streak": 2
+    },
+    "sum": 140440630,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 16815
+    },
+    "date": 1797046290253,
+    "duration": 96004,
+    "left": {
+      "bet_amount": 615566,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 2,
+      "name": "Andy bogard rb",
+      "normal_bettors": 12,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 9945152,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 19,
+      "name": "Bsb samus",
+      "normal_bettors": 40,
+      "win_streak": 2
+    },
+    "sum": 140482355,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 7650
+    },
+    "date": 1797046530450,
+    "duration": 176199,
+    "left": {
+      "bet_amount": 1474056,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Kaguya.luna",
+      "normal_bettors": 17,
+      "win_streak": 4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3570018,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 11,
+      "name": "Lord magneto",
+      "normal_bettors": 31,
+      "win_streak": -1
+    },
+    "sum": 140483395,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 24120
+    },
+    "date": 1797046770663,
+    "duration": 176214,
+    "left": {
+      "bet_amount": 1166593,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 8,
+      "name": "Nightmare battler",
+      "normal_bettors": 27,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 5547889,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 9,
+      "name": "Orochi(rance)",
+      "normal_bettors": 22,
+      "win_streak": -2
+    },
+    "sum": 140475745,
+    "tier": "X",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 28169
+    },
+    "date": 1797046970852,
+    "duration": 140200,
+    "left": {
+      "bet_amount": 1534015,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 7,
+      "name": "Dj.captain.cat.kit",
+      "normal_bettors": 31,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1156562,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Devil_daigo EX",
+      "normal_bettors": 19,
+      "win_streak": 1
+    },
+    "sum": 140588128,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
