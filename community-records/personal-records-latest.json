@@ -1018580,5 +1018580,32 @@
     "sum": 2291,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797109373850,
+    "duration": 220202,
+    "left": {
+      "bet_amount": 611802,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 13,
+      "name": "Tyrant EX",
+      "normal_bettors": 40,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 311614,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 12,
+      "name": "Aika toarcreat",
+      "normal_bettors": 24,
+      "win_streak": 2
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
