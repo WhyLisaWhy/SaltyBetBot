@@ -1018364,5 +1018364,113 @@
     "sum": 3879,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1797107572451,
+    "duration": 226202,
+    "left": {
+      "bet_amount": 149476,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Abare bishamon",
+      "normal_bettors": 16,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 316410,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 14,
+      "name": "Tyrant EX",
+      "normal_bettors": 40,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 2279
+    },
+    "date": 1797107806665,
+    "duration": 180212,
+    "left": {
+      "bet_amount": 215912,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 11,
+      "name": "Wong_fei_h",
+      "normal_bettors": 33,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 311831,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 10,
+      "name": "Knightman mvc",
+      "normal_bettors": 25,
+      "win_streak": -4
+    },
+    "sum": 2279,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 5537
+    },
+    "date": 1797108046850,
+    "duration": 184202,
+    "left": {
+      "bet_amount": 163593,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Aika toarcreat",
+      "normal_bettors": 21,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 475620,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 14,
+      "name": "Boa hancock",
+      "normal_bettors": 37,
+      "win_streak": -3
+    },
+    "sum": 5537,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 21108
+    },
+    "date": 1797108227049,
+    "duration": 120198,
+    "left": {
+      "bet_amount": 360983,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 14,
+      "name": "C-aob",
+      "normal_bettors": 22,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 386891,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 16,
+      "name": "Arajin god mk2",
+      "normal_bettors": 39,
+      "win_streak": 1
+    },
+    "sum": 21108,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
