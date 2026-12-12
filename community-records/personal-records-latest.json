@@ -1015018,5 +1015018,111 @@
     "sum": 140869431,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 34743
+    },
+    "date": 1797082512651,
+    "duration": 220202,
+    "left": {
+      "bet_amount": 1909849,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 9,
+      "name": "Vivi_ornitier",
+      "normal_bettors": 30,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 767067,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "D4 reimu",
+      "normal_bettors": 12,
+      "win_streak": 1
+    },
+    "sum": 140870823,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 24510
+    },
+    "date": 1797082646650,
+    "duration": 73973,
+    "left": {
+      "bet_amount": 866703,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Mech hisui iqs",
+      "normal_bettors": 17,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2132360,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 10,
+      "name": "Goro daimon",
+      "normal_bettors": 29,
+      "win_streak": 3
+    },
+    "sum": 140884528,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 3136
+    },
+    "date": 1797082912852,
+    "duration": 206203,
+    "left": {
+      "bet_amount": 1529232,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 7,
+      "name": "Momizi",
+      "normal_bettors": 25,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1484610,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 7,
+      "name": "Sakura haruno",
+      "normal_bettors": 16,
+      "win_streak": 0
+    },
+    "sum": 140860018,
+    "tier": "P",
+    "winner": "Right"
+  },
+  {
+    "bet": "None",
+    "date": 1797083089249,
+    "duration": 116397,
+    "left": {
+      "bet_amount": 339114,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 9,
+      "name": "Soul aino",
+      "normal_bettors": 21,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 297428,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Oserotto",
+      "normal_bettors": 21,
+      "win_streak": -1
+    },
+    "sum": 4224,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
