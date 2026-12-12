@@ -1008864,5 +1008864,111 @@
     "sum": 140103564,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": "None",
+    "date": 1797032947451,
+    "duration": 223799,
+    "left": {
+      "bet_amount": 43297,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Valvatorez",
+      "normal_bettors": 14,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 351424,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 12,
+      "name": "Trapsatoko",
+      "normal_bettors": 35,
+      "win_streak": 7
+    },
+    "sum": 2644,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 2644
+    },
+    "date": 1797033374248,
+    "duration": 154195,
+    "left": {
+      "bet_amount": 251817,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Dragon fairy",
+      "normal_bettors": 27,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 566476,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 12,
+      "name": "Kyo-boss",
+      "normal_bettors": 32,
+      "win_streak": -7
+    },
+    "sum": 2644,
+    "tier": "X",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 3814
+    },
+    "date": 1797033660453,
+    "duration": 210205,
+    "left": {
+      "bet_amount": 112347,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Sagat_hd-sf1",
+      "normal_bettors": 15,
+      "win_streak": -6
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 914116,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 16,
+      "name": "I wanna be the ryu",
+      "normal_bettors": 43,
+      "win_streak": 9
+    },
+    "sum": 3814,
+    "tier": "X",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797033774450,
+    "duration": 60001,
+    "left": {
+      "bet_amount": 986771,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 18,
+      "name": "Wave ryu",
+      "normal_bettors": 35,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 125159,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Inferno geese",
+      "normal_bettors": 22,
+      "win_streak": -3
+    },
+    "sum": 1550,
+    "tier": "X",
+    "winner": "Left"
   }
 ]
