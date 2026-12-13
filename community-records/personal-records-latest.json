@@ -1026894,5 +1026894,140 @@
     "sum": 141559840,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1797173426266,
+    "duration": 110016,
+    "left": {
+      "bet_amount": 5451338,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 12,
+      "name": "Imr-765-s_kisaragi",
+      "normal_bettors": 28,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 774272,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 5,
+      "name": "Seinosuke",
+      "normal_bettors": 10,
+      "win_streak": -13
+    },
+    "sum": 141529683,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 19716
+    },
+    "date": 1797173570447,
+    "duration": 83998,
+    "left": {
+      "bet_amount": 508267,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Raymond",
+      "normal_bettors": 13,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1287897,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 10,
+      "name": "Ikkaku",
+      "normal_bettors": 26,
+      "win_streak": -3
+    },
+    "sum": 141529684,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 21325
+    },
+    "date": 1797173716450,
+    "duration": 79995,
+    "left": {
+      "bet_amount": 1437048,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 10,
+      "name": "Johnny(ac)",
+      "normal_bettors": 28,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1245201,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Sa-x",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "sum": 141509968,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 17193
+    },
+    "date": 1797173890656,
+    "duration": 110003,
+    "left": {
+      "bet_amount": 1032477,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 5,
+      "name": "Dom",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1259043,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Hong krizalid",
+      "normal_bettors": 25,
+      "win_streak": 1
+    },
+    "sum": 141534165,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 22409
+    },
+    "date": 1797174088851,
+    "duration": 142203,
+    "left": {
+      "bet_amount": 1906189,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 11,
+      "name": "Raptor",
+      "normal_bettors": 28,
+      "win_streak": -14
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1194335,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Tizoc",
+      "normal_bettors": 18,
+      "win_streak": -4
+    },
+    "sum": 141516972,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
