@@ -1027839,5 +1027839,86 @@
     "sum": 2381,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 2981
+    },
+    "date": 1797180501452,
+    "duration": 144002,
+    "left": {
+      "bet_amount": 564165,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 13,
+      "name": "Oyashirorika EX",
+      "normal_bettors": 29,
+      "win_streak": 7
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 235324,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 13,
+      "name": "Skolldir",
+      "normal_bettors": 23,
+      "win_streak": 5
+    },
+    "sum": 2981,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 4218
+    },
+    "date": 1797180687648,
+    "duration": 125991,
+    "left": {
+      "bet_amount": 191623,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 11,
+      "name": "Mr buu EX3",
+      "normal_bettors": 21,
+      "win_streak": 5
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 610629,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 12,
+      "name": "Angelia",
+      "normal_bettors": 28,
+      "win_streak": 6
+    },
+    "sum": 4218,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 5533
+    },
+    "date": 1797180881851,
+    "duration": 130201,
+    "left": {
+      "bet_amount": 78526,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Shadow diavolo",
+      "normal_bettors": 15,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 926975,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 18,
+      "name": "Oyashirorika EX",
+      "normal_bettors": 42,
+      "win_streak": 8
+    },
+    "sum": 5533,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
