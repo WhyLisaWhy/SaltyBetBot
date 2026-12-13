@@ -1029297,5 +1029297,113 @@
     "sum": 141495474,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1322
+    },
+    "date": 1797194989054,
+    "duration": 109999,
+    "left": {
+      "bet_amount": 2685622,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 12,
+      "name": "Buttercup DG",
+      "normal_bettors": 39,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 862006,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Yuzuki yukari",
+      "normal_bettors": 14,
+      "win_streak": 1
+    },
+    "sum": 141494412,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 17384
+    },
+    "date": 1797195109059,
+    "duration": 60010,
+    "left": {
+      "bet_amount": 1132124,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Puppet yukino",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3806641,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 15,
+      "name": "Rbff master geese",
+      "normal_bettors": 38,
+      "win_streak": -1
+    },
+    "sum": 141494837,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 35215
+    },
+    "date": 1797195269253,
+    "duration": 100003,
+    "left": {
+      "bet_amount": 2296670,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 10,
+      "name": "Eddie(ex)",
+      "normal_bettors": 28,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2548860,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 11,
+      "name": "Kyaga-hell",
+      "normal_bettors": 25,
+      "win_streak": 2
+    },
+    "sum": 141499984,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 35677
+    },
+    "date": 1797195455451,
+    "duration": 130200,
+    "left": {
+      "bet_amount": 1317317,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Kongara",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1916466,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 11,
+      "name": "Mui ex",
+      "normal_bettors": 34,
+      "win_streak": 5
+    },
+    "sum": 141538476,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
