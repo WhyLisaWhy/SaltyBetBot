@@ -1025058,5 +1025058,86 @@
     "sum": 140992558,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 12626
+    },
+    "date": 1797160880451,
+    "duration": 89995,
+    "left": {
+      "bet_amount": 1256607,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 7,
+      "name": "Ai anesan",
+      "normal_bettors": 30,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 781506,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Yoshinaka hinata",
+      "normal_bettors": 18,
+      "win_streak": 3
+    },
+    "sum": 140969427,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 22961
+    },
+    "date": 1797161086652,
+    "duration": 146202,
+    "left": {
+      "bet_amount": 1134186,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 9,
+      "name": "Kim sueil",
+      "normal_bettors": 28,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 868839,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Amato",
+      "normal_bettors": 21,
+      "win_streak": 1
+    },
+    "sum": 140977202,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 20169
+    },
+    "date": 1797161276648,
+    "duration": 135998,
+    "left": {
+      "bet_amount": 1236788,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Juggernaut msh",
+      "normal_bettors": 23,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1641550,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 9,
+      "name": "Giant gunter",
+      "normal_bettors": 24,
+      "win_streak": -5
+    },
+    "sum": 140994443,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
