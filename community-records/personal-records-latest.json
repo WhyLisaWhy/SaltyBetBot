@@ -1030107,5 +1030107,113 @@
     "sum": 141533036,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 18802
+    },
+    "date": 1797200343249,
+    "duration": 149999,
+    "left": {
+      "bet_amount": 2079745,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 10,
+      "name": "Mr. bean",
+      "normal_bettors": 27,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1119724,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 6,
+      "name": "Wonder girl",
+      "normal_bettors": 26,
+      "win_streak": -2
+    },
+    "sum": 141503134,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 29886
+    },
+    "date": 1797200503453,
+    "duration": 106001,
+    "left": {
+      "bet_amount": 1236437,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 9,
+      "name": "Etomo shuko",
+      "normal_bettors": 21,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1316385,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 7,
+      "name": "Cyberdemon",
+      "normal_bettors": 28,
+      "win_streak": 1
+    },
+    "sum": 141513167,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 24467
+    },
+    "date": 1797200663648,
+    "duration": 100197,
+    "left": {
+      "bet_amount": 16810903,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 15,
+      "name": "Shiva-hell",
+      "normal_bettors": 45,
+      "win_streak": 24
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 490221,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Marisa kirisame",
+      "normal_bettors": 15,
+      "win_streak": -2
+    },
+    "sum": 141540615,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 36645
+    },
+    "date": 1797200823653,
+    "duration": 100004,
+    "left": {
+      "bet_amount": 804058,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Mongul",
+      "normal_bettors": 21,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2157295,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 13,
+      "name": "Hiryu",
+      "normal_bettors": 34,
+      "win_streak": 2
+    },
+    "sum": 141541328,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
