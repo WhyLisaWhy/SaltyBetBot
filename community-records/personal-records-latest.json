@@ -1024842,5 +1024842,32 @@
     "sum": 6135,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 9462
+    },
+    "date": 1797155065654,
+    "duration": 253801,
+    "left": {
+      "bet_amount": 355908,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 12,
+      "name": "Rugal bernstein (cvs)-kofm",
+      "normal_bettors": 24,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 784640,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 15,
+      "name": "Nono",
+      "normal_bettors": 30,
+      "win_streak": 14
+    },
+    "sum": 9462,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
