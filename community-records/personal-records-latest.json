@@ -1028730,5 +1028730,140 @@
     "sum": 141666519,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 19377
+    },
+    "date": 1797191374052,
+    "duration": 96002,
+    "left": {
+      "bet_amount": 1340208,
+      "ignored_bettors": 14,
+      "illuminati_bettors": 9,
+      "name": "Ox",
+      "normal_bettors": 28,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1490054,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 7,
+      "name": "Hyouken",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "sum": 141647271,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 19090
+    },
+    "date": 1797191518252,
+    "duration": 83998,
+    "left": {
+      "bet_amount": 940484,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Jam(ac)",
+      "normal_bettors": 14,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2533625,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 13,
+      "name": "Dusk komachi",
+      "normal_bettors": 37,
+      "win_streak": 3
+    },
+    "sum": 141627894,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 237
+    },
+    "date": 1797191698456,
+    "duration": 124206,
+    "left": {
+      "bet_amount": 3360210,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 13,
+      "name": "Kinopio",
+      "normal_bettors": 34,
+      "win_streak": 0
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 700876,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Agito of the dark",
+      "normal_bettors": 15,
+      "win_streak": -3
+    },
+    "sum": 141608804,
+    "tier": "P",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 3177
+    },
+    "date": 1797191854456,
+    "duration": 93864,
+    "left": {
+      "bet_amount": 5664894,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 13,
+      "name": "Gideon",
+      "normal_bettors": 41,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 655761,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Shikamaru nara",
+      "normal_bettors": 9,
+      "win_streak": -3
+    },
+    "sum": 141608854,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 32093
+    },
+    "date": 1797192054652,
+    "duration": 134001,
+    "left": {
+      "bet_amount": 2701222,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 16,
+      "name": "Kaede",
+      "normal_bettors": 39,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 630270,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Voltz",
+      "normal_bettors": 12,
+      "win_streak": -1
+    },
+    "sum": 141609222,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
