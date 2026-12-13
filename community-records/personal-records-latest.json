@@ -1024412,5 +1024412,111 @@
     "sum": 141072345,
     "tier": "X",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 20133
+    },
+    "date": 1797151677251,
+    "duration": 102002,
+    "left": {
+      "bet_amount": 1061283,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 8,
+      "name": "Master morrigan",
+      "normal_bettors": 13,
+      "win_streak": -6
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3068785,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 9,
+      "name": "Kenny",
+      "normal_bettors": 32,
+      "win_streak": -1
+    },
+    "sum": 141064052,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": "None",
+    "date": 1797151844685,
+    "duration": 103410,
+    "left": {
+      "bet_amount": 196733,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 12,
+      "name": "Nu-13 EX",
+      "normal_bettors": 26,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 112438,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 4,
+      "name": "Kanae EX3",
+      "normal_bettors": 14,
+      "win_streak": -5
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797152321849,
+    "duration": 210198,
+    "left": {
+      "bet_amount": 540243,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 12,
+      "name": "Jun",
+      "normal_bettors": 32,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 224696,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Sage kabuto",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 2193
+    },
+    "date": 1797152502046,
+    "duration": 124195,
+    "left": {
+      "bet_amount": 688567,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 12,
+      "name": "Marvel frozen",
+      "normal_bettors": 39,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 156807,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Mvsn nose-blood",
+      "normal_bettors": 16,
+      "win_streak": -3
+    },
+    "sum": 2193,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
