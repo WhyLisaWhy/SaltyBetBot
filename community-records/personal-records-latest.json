@@ -1021442,5 +1021442,86 @@
     "sum": 2887,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 4524
+    },
+    "date": 1797130164451,
+    "duration": 132198,
+    "left": {
+      "bet_amount": 365862,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 13,
+      "name": "Maxima EX3",
+      "normal_bettors": 42,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 128633,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 7,
+      "name": "Not so hyper commando team",
+      "normal_bettors": 30,
+      "win_streak": -14
+    },
+    "sum": 4524,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 6096
+    },
+    "date": 1797130468652,
+    "duration": 252200,
+    "left": {
+      "bet_amount": 224174,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 11,
+      "name": "Judgment",
+      "normal_bettors": 25,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 339691,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 11,
+      "name": "Wu-ling",
+      "normal_bettors": 44,
+      "win_streak": 2
+    },
+    "sum": 6096,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797130722851,
+    "duration": 194198,
+    "left": {
+      "bet_amount": 293268,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Joe A",
+      "normal_bettors": 32,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 360124,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 13,
+      "name": "Shikieiki yamaxanadu",
+      "normal_bettors": 41,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
