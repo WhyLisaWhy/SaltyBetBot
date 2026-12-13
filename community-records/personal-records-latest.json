@@ -1028136,5 +1028136,113 @@
     "sum": 141672310,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 34434
+    },
+    "date": 1797186832453,
+    "duration": 50001,
+    "left": {
+      "bet_amount": 2965284,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 13,
+      "name": "Captainamerica EX3",
+      "normal_bettors": 33,
+      "win_streak": 4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1666127,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Sergeant r-a",
+      "normal_bettors": 19,
+      "win_streak": 1
+    },
+    "sum": 141688517,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 14617
+    },
+    "date": 1797187086652,
+    "duration": 194200,
+    "left": {
+      "bet_amount": 922134,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Snow ball",
+      "normal_bettors": 15,
+      "win_streak": -8
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3746348,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 15,
+      "name": "Another bomberman",
+      "normal_bettors": 37,
+      "win_streak": -2
+    },
+    "sum": 141654083,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 168
+    },
+    "date": 1797187332850,
+    "duration": 185998,
+    "left": {
+      "bet_amount": 413754,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Chicken",
+      "normal_bettors": 12,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 5824501,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 11,
+      "name": "Sonic EX2",
+      "normal_bettors": 38,
+      "win_streak": -2
+    },
+    "sum": 141657667,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 7747
+    },
+    "date": 1797187603049,
+    "duration": 209994,
+    "left": {
+      "bet_amount": 904193,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 4,
+      "name": "Gromit",
+      "normal_bettors": 21,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1284837,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 8,
+      "name": "Rayman",
+      "normal_bettors": 26,
+      "win_streak": 1
+    },
+    "sum": 141657499,
+    "tier": "P",
+    "winner": "Right"
   }
 ]
