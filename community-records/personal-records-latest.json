@@ -1027947,5 +1027947,59 @@
     "sum": 5999,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 37396
+    },
+    "date": 1797185735651,
+    "duration": 79998,
+    "left": {
+      "bet_amount": 1979242,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 9,
+      "name": "Yawara",
+      "normal_bettors": 33,
+      "win_streak": -7
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 638145,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 6,
+      "name": "Aty",
+      "normal_bettors": 13,
+      "win_streak": -6
+    },
+    "sum": 141665555,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1797185915860,
+    "duration": 120205,
+    "left": {
+      "bet_amount": 871440,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 6,
+      "name": "Tenkochan EX",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3292764,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 12,
+      "name": "Suija",
+      "normal_bettors": 32,
+      "win_streak": 1
+    },
+    "sum": 141628159,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
