@@ -1022576,5 +1022576,86 @@
     "sum": 141242717,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1797139125465,
+    "duration": 140012,
+    "left": {
+      "bet_amount": 2432138,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 8,
+      "name": "Broken sonic",
+      "normal_bettors": 35,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2250438,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Infinity mijinion",
+      "normal_bettors": 16,
+      "win_streak": -2
+    },
+    "sum": 141222573,
+    "tier": "X",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 719
+    },
+    "date": 1797139317652,
+    "duration": 130199,
+    "left": {
+      "bet_amount": 2160674,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 9,
+      "name": "Hamtaro",
+      "normal_bettors": 25,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 798228,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 5,
+      "name": "Frieza",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "sum": 141222572,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 19877
+    },
+    "date": 1797139531851,
+    "duration": 154199,
+    "left": {
+      "bet_amount": 1939224,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 9,
+      "name": "Jin mvc1",
+      "normal_bettors": 35,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 917257,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "March",
+      "normal_bettors": 15,
+      "win_streak": 1
+    },
+    "sum": 141224517,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
