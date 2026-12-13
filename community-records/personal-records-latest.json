@@ -1030728,5 +1030728,113 @@
     "sum": 2537,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797204804850,
+    "duration": 180205,
+    "left": {
+      "bet_amount": 320495,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 17,
+      "name": "Saishu",
+      "normal_bettors": 40,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 119735,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Sleeping nayuki",
+      "normal_bettors": 23,
+      "win_streak": -1
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 2127
+    },
+    "date": 1797204994851,
+    "duration": 133991,
+    "left": {
+      "bet_amount": 147608,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Baitang",
+      "normal_bettors": 22,
+      "win_streak": -8
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 318332,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 16,
+      "name": "Jean pielle",
+      "normal_bettors": 40,
+      "win_streak": 2
+    },
+    "sum": 2127,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 3107
+    },
+    "date": 1797205255049,
+    "duration": 200000,
+    "left": {
+      "bet_amount": 429235,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 15,
+      "name": "Nariyuki",
+      "normal_bettors": 43,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 91011,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Kid dracula",
+      "normal_bettors": 17,
+      "win_streak": 1
+    },
+    "sum": 3107,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 3762
+    },
+    "date": 1797205571448,
+    "duration": 260196,
+    "left": {
+      "bet_amount": 405598,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 14,
+      "name": "Shinki",
+      "normal_bettors": 45,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 127285,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Chronoforce",
+      "normal_bettors": 16,
+      "win_streak": 3
+    },
+    "sum": 3762,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
