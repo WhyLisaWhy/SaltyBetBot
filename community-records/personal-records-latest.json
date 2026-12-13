@@ -1030593,5 +1030593,140 @@
     "sum": 141533927,
     "tier": "P",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1797203724052,
+    "duration": 246201,
+    "left": {
+      "bet_amount": 120866,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 12,
+      "name": "Shinki",
+      "normal_bettors": 37,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 97424,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 10,
+      "name": "Leonardo",
+      "normal_bettors": 28,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797203944251,
+    "duration": 166202,
+    "left": {
+      "bet_amount": 166283,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 14,
+      "name": "Chronoforce",
+      "normal_bettors": 29,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 133307,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 8,
+      "name": "Zangief cfj",
+      "normal_bettors": 37,
+      "win_streak": -5
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 2782
+    },
+    "date": 1797204108251,
+    "duration": 110001,
+    "left": {
+      "bet_amount": 253157,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 13,
+      "name": "Kou EX3",
+      "normal_bettors": 42,
+      "win_streak": -3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 121881,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 9,
+      "name": "Powergirl",
+      "normal_bettors": 23,
+      "win_streak": -1
+    },
+    "sum": 2782,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1797204308454,
+    "duration": 144178,
+    "left": {
+      "bet_amount": 185158,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Slash EX",
+      "normal_bettors": 24,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 289512,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 16,
+      "name": "Vegeta z2",
+      "normal_bettors": 41,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 2537
+    },
+    "date": 1797204564648,
+    "duration": 196198,
+    "left": {
+      "bet_amount": 152944,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Sceptile",
+      "normal_bettors": 22,
+      "win_streak": -4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 379733,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 15,
+      "name": "Naomi",
+      "normal_bettors": 38,
+      "win_streak": -1
+    },
+    "sum": 2537,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
