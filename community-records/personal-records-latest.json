@@ -1024761,5 +1024761,86 @@
     "sum": 2289,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 3113
+    },
+    "date": 1797154411451,
+    "duration": 136001,
+    "left": {
+      "bet_amount": 574473,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 21,
+      "name": "Meiya",
+      "normal_bettors": 37,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 364090,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Souji kusanagi",
+      "normal_bettors": 22,
+      "win_streak": 2
+    },
+    "sum": 3113,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 5076
+    },
+    "date": 1797154571652,
+    "duration": 100000,
+    "left": {
+      "bet_amount": 157451,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Marvel frozen",
+      "normal_bettors": 24,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 750290,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 15,
+      "name": "Rugal bernstein (cvs)-kofm",
+      "normal_bettors": 35,
+      "win_streak": 1
+    },
+    "sum": 5076,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 6135
+    },
+    "date": 1797154753860,
+    "duration": 122208,
+    "left": {
+      "bet_amount": 617719,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 15,
+      "name": "Nono",
+      "normal_bettors": 31,
+      "win_streak": 14
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 338308,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 11,
+      "name": "Meiya",
+      "normal_bettors": 23,
+      "win_streak": 4
+    },
+    "sum": 6135,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
