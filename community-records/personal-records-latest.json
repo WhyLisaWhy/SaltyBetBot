@@ -1027542,5 +1027542,86 @@
     "sum": 141656469,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1797177877653,
+    "duration": 266203,
+    "left": {
+      "bet_amount": 64971,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Wooden_doll",
+      "normal_bettors": 22,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 120017,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 11,
+      "name": "Robo weiss",
+      "normal_bettors": 38,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 2379
+    },
+    "date": 1797178107851,
+    "duration": 174204,
+    "left": {
+      "bet_amount": 185153,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 15,
+      "name": "Mr buu EX3",
+      "normal_bettors": 38,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 56169,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Assiette",
+      "normal_bettors": 21,
+      "win_streak": -3
+    },
+    "sum": 2379,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 3092
+    },
+    "date": 1797178287847,
+    "duration": 120002,
+    "left": {
+      "bet_amount": 91932,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Kencyan",
+      "normal_bettors": 25,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 191756,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 13,
+      "name": "Angelia",
+      "normal_bettors": 32,
+      "win_streak": 4
+    },
+    "sum": 3092,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
