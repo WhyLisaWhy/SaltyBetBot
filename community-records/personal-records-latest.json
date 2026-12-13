@@ -1027920,5 +1027920,32 @@
     "sum": 5533,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 5999
+    },
+    "date": 1797181338454,
+    "duration": 396574,
+    "left": {
+      "bet_amount": 374525,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 13,
+      "name": "Angelia",
+      "normal_bettors": 28,
+      "win_streak": 7
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 723067,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 14,
+      "name": "Oyashirorika EX",
+      "normal_bettors": 32,
+      "win_streak": 8
+    },
+    "sum": 5999,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
