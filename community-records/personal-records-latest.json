@@ -1021712,5 +1021712,32 @@
     "sum": 4051,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797132589253,
+    "duration": 269191,
+    "left": {
+      "bet_amount": 749869,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 20,
+      "name": "El stinger",
+      "normal_bettors": 48,
+      "win_streak": 0
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 305574,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Judgment",
+      "normal_bettors": 29,
+      "win_streak": 2
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
