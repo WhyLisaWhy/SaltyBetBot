@@ -1027623,5 +1027623,113 @@
     "sum": 3092,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 4551
+    },
+    "date": 1797178564045,
+    "duration": 215993,
+    "left": {
+      "bet_amount": 93501,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Setsuna 02um",
+      "normal_bettors": 21,
+      "win_streak": -4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 236375,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 13,
+      "name": "Devilbat-schilt",
+      "normal_bettors": 36,
+      "win_streak": -1
+    },
+    "sum": 4551,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1797178854250,
+    "duration": 236199,
+    "left": {
+      "bet_amount": 138174,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 8,
+      "name": "Mika returna",
+      "normal_bettors": 14,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 77516,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Darkness-athena",
+      "normal_bettors": 13,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1797179038451,
+    "duration": 124003,
+    "left": {
+      "bet_amount": 72638,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 5,
+      "name": "Samus",
+      "normal_bettors": 20,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 307679,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 12,
+      "name": "Shadow diavolo",
+      "normal_bettors": 29,
+      "win_streak": 2
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1915
+    },
+    "date": 1797179260649,
+    "duration": 160203,
+    "left": {
+      "bet_amount": 181645,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Oyashirorika EX",
+      "normal_bettors": 21,
+      "win_streak": 6
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 259688,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 9,
+      "name": "Yuka",
+      "normal_bettors": 36,
+      "win_streak": 6
+    },
+    "sum": 1915,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
