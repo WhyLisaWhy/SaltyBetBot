@@ -1023494,5 +1023494,113 @@
     "sum": 141179929,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 10929
+    },
+    "date": 1797145400450,
+    "duration": 270201,
+    "left": {
+      "bet_amount": 1685126,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Neo meep140",
+      "normal_bettors": 13,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1740675,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 10,
+      "name": "King [a]",
+      "normal_bettors": 33,
+      "win_streak": -3
+    },
+    "sum": 141179930,
+    "tier": "X",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 20426
+    },
+    "date": 1797145586650,
+    "duration": 126197,
+    "left": {
+      "bet_amount": 1905231,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 9,
+      "name": "Tsubasa",
+      "normal_bettors": 31,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 814198,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Brokken",
+      "normal_bettors": 13,
+      "win_streak": 1
+    },
+    "sum": 141169001,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 17392
+    },
+    "date": 1797145776653,
+    "duration": 130001,
+    "left": {
+      "bet_amount": 888905,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 5,
+      "name": "Akari ichijo",
+      "normal_bettors": 23,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 5276291,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 14,
+      "name": "Gold len",
+      "normal_bettors": 20,
+      "win_streak": -1
+    },
+    "sum": 141148575,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 23825
+    },
+    "date": 1797146016853,
+    "duration": 180001,
+    "left": {
+      "bet_amount": 2459579,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 13,
+      "name": "Cat",
+      "normal_bettors": 30,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 984960,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Kanon EX3",
+      "normal_bettors": 20,
+      "win_streak": 2
+    },
+    "sum": 141131183,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
