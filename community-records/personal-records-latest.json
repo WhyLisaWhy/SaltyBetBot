@@ -1021631,5 +1021631,86 @@
     "sum": 2069,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 3323
+    },
+    "date": 1797131795717,
+    "duration": 196267,
+    "left": {
+      "bet_amount": 83050,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Shikieiki yamaxanadu",
+      "normal_bettors": 20,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 807223,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 21,
+      "name": "Kino's journey",
+      "normal_bettors": 58,
+      "win_streak": 9
+    },
+    "sum": 3323,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 3664
+    },
+    "date": 1797132027849,
+    "duration": 171996,
+    "left": {
+      "bet_amount": 94371,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Raven",
+      "normal_bettors": 23,
+      "win_streak": 6
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 891756,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 21,
+      "name": "El stinger",
+      "normal_bettors": 54,
+      "win_streak": 14
+    },
+    "sum": 3664,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 4051
+    },
+    "date": 1797132266048,
+    "duration": 185988,
+    "left": {
+      "bet_amount": 215782,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 12,
+      "name": "Judgment",
+      "normal_bettors": 28,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 798214,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 14,
+      "name": "Kino's journey",
+      "normal_bettors": 47,
+      "win_streak": 10
+    },
+    "sum": 4051,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
