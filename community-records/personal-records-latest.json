@@ -1021010,5 +1021010,86 @@
     "sum": 141224649,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 22858
+    },
+    "date": 1797126721675,
+    "duration": 114231,
+    "left": {
+      "bet_amount": 1172685,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 9,
+      "name": "Ange EX",
+      "normal_bettors": 19,
+      "win_streak": -7
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1425255,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 6,
+      "name": "Zwei EX6",
+      "normal_bettors": 28,
+      "win_streak": 1
+    },
+    "sum": 141200364,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1797126983846,
+    "duration": 206177,
+    "left": {
+      "bet_amount": 2233510,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 11,
+      "name": "Kintaro pim",
+      "normal_bettors": 31,
+      "win_streak": -14
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1260249,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Ogitafanada",
+      "normal_bettors": 15,
+      "win_streak": -14
+    },
+    "sum": 141227614,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 7678
+    },
+    "date": 1797127162051,
+    "duration": 120203,
+    "left": {
+      "bet_amount": 1083123,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 7,
+      "name": "Kurippudassu",
+      "normal_bettors": 22,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1980882,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 7,
+      "name": "Sieger",
+      "normal_bettors": 29,
+      "win_streak": 3
+    },
+    "sum": 141227615,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
