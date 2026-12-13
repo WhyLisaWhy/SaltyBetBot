@@ -1028379,5 +1028379,32 @@
     "sum": 141689377,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 5799
+    },
+    "date": 1797189136254,
+    "duration": 146005,
+    "left": {
+      "bet_amount": 6753658,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 9,
+      "name": "Makaryudo",
+      "normal_bettors": 27,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1103004,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 5,
+      "name": "Gtus",
+      "normal_bettors": 16,
+      "win_streak": -3
+    },
+    "sum": 141696664,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
