@@ -1021226,5 +1021226,113 @@
     "sum": 141208556,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 27825
+    },
+    "date": 1797128318854,
+    "duration": 160001,
+    "left": {
+      "bet_amount": 1554833,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 8,
+      "name": "Anita msh",
+      "normal_bettors": 35,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3560116,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 12,
+      "name": "Storm-owl",
+      "normal_bettors": 22,
+      "win_streak": -1
+    },
+    "sum": 141225607,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 25024
+    },
+    "date": 1797128459052,
+    "duration": 83997,
+    "left": {
+      "bet_amount": 1123874,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 8,
+      "name": "Trishula,doragon of the ice barrier",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2211779,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 10,
+      "name": "Commode serika",
+      "normal_bettors": 38,
+      "win_streak": 8
+    },
+    "sum": 141288199,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 26637
+    },
+    "date": 1797128595052,
+    "duration": 76003,
+    "left": {
+      "bet_amount": 1091203,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Yamisaka kureha",
+      "normal_bettors": 26,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1591589,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 8,
+      "name": "Ushio to tora",
+      "normal_bettors": 29,
+      "win_streak": 2
+    },
+    "sum": 141300773,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 27743
+    },
+    "date": 1797128766655,
+    "duration": 111400,
+    "left": {
+      "bet_amount": 2045431,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 8,
+      "name": "B.jenet motw",
+      "normal_bettors": 35,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 993553,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 9,
+      "name": "Tao jun EX",
+      "normal_bettors": 18,
+      "win_streak": -5
+    },
+    "sum": 141338699,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
