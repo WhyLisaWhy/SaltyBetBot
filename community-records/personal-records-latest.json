@@ -1024626,5 +1024626,140 @@
     "sum": 2575,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797153488651,
+    "duration": 134006,
+    "left": {
+      "bet_amount": 853401,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 14,
+      "name": "Meiya",
+      "normal_bettors": 41,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 45977,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Sentry ex",
+      "normal_bettors": 11,
+      "win_streak": -1
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1634
+    },
+    "date": 1797153668849,
+    "duration": 119997,
+    "left": {
+      "bet_amount": 859392,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 12,
+      "name": "Souji kusanagi",
+      "normal_bettors": 33,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 89593,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Janne d'arc",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "sum": 1634,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1805
+    },
+    "date": 1797153835050,
+    "duration": 106199,
+    "left": {
+      "bet_amount": 931205,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 14,
+      "name": "Jun",
+      "normal_bettors": 31,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 68814,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Marvel frozen",
+      "normal_bettors": 23,
+      "win_streak": 1
+    },
+    "sum": 1805,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1797154015255,
+    "duration": 120205,
+    "left": {
+      "bet_amount": 336357,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Sagastick negnin",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 704516,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 12,
+      "name": "Rugal bernstein (cvs)-kofm",
+      "normal_bettors": 33,
+      "win_streak": 0
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 2289
+    },
+    "date": 1797154215248,
+    "duration": 139989,
+    "left": {
+      "bet_amount": 782313,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 15,
+      "name": "Nono",
+      "normal_bettors": 40,
+      "win_streak": 13
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 282135,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Zangief kof",
+      "normal_bettors": 15,
+      "win_streak": 1
+    },
+    "sum": 2289,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
