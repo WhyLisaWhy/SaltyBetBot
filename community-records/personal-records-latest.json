@@ -1023386,5 +1023386,113 @@
     "sum": 141169426,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 20284
+    },
+    "date": 1797144465649,
+    "duration": 65991,
+    "left": {
+      "bet_amount": 1599276,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 10,
+      "name": "Kyo 98",
+      "normal_bettors": 27,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1150749,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Cyber shredder 2.1",
+      "normal_bettors": 18,
+      "win_streak": -1
+    },
+    "sum": 141204315,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 38800
+    },
+    "date": 1797144655849,
+    "duration": 136199,
+    "left": {
+      "bet_amount": 591078,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Menat",
+      "normal_bettors": 15,
+      "win_streak": -13
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2672825,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 13,
+      "name": "Motaro",
+      "normal_bettors": 31,
+      "win_streak": -1
+    },
+    "sum": 141218728,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1797144856051,
+    "duration": 140164,
+    "left": {
+      "bet_amount": 769881,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Sasquatch mmv",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3398974,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 13,
+      "name": "Anonym-guard",
+      "normal_bettors": 29,
+      "win_streak": -1
+    },
+    "sum": 141179928,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1797145070254,
+    "duration": 154200,
+    "left": {
+      "bet_amount": 7629159,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 16,
+      "name": "Oyashirorika EX",
+      "normal_bettors": 32,
+      "win_streak": 5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 736156,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Vanguard zero",
+      "normal_bettors": 13,
+      "win_streak": 1
+    },
+    "sum": 141179929,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
