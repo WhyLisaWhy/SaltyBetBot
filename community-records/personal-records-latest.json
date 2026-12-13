@@ -1024034,5 +1024034,113 @@
     "sum": 141034903,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 25088
+    },
+    "date": 1797149027249,
+    "duration": 146195,
+    "left": {
+      "bet_amount": 1661395,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 7,
+      "name": "Brunestud arcueid",
+      "normal_bettors": 24,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1474864,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Final",
+      "normal_bettors": 21,
+      "win_streak": 1
+    },
+    "sum": 141011060,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 34562
+    },
+    "date": 1797149277450,
+    "duration": 186203,
+    "left": {
+      "bet_amount": 4586890,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 11,
+      "name": "Servant emiya",
+      "normal_bettors": 23,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1190225,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Kyo brunestud",
+      "normal_bettors": 21,
+      "win_streak": 3
+    },
+    "sum": 141033000,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 24551
+    },
+    "date": 1797149423452,
+    "duration": 90002,
+    "left": {
+      "bet_amount": 643130,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "K joker",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2203315,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 12,
+      "name": "Allen",
+      "normal_bettors": 27,
+      "win_streak": 4
+    },
+    "sum": 141162437,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 28297
+    },
+    "date": 1797149603645,
+    "duration": 125991,
+    "left": {
+      "bet_amount": 2529011,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 12,
+      "name": "Durian",
+      "normal_bettors": 25,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 915130,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Sheik_mahael",
+      "normal_bettors": 17,
+      "win_streak": -4
+    },
+    "sum": 141137886,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
