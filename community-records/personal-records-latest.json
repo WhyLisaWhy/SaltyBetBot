@@ -1022846,5 +1022846,113 @@
     "sum": 141162109,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 25867
+    },
+    "date": 1797140979055,
+    "duration": 120203,
+    "left": {
+      "bet_amount": 2462104,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 9,
+      "name": "Real general",
+      "normal_bettors": 21,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1654092,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 6,
+      "name": "Arietta",
+      "normal_bettors": 24,
+      "win_streak": 1
+    },
+    "sum": 141170061,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 3792
+    },
+    "date": 1797141145049,
+    "duration": 105995,
+    "left": {
+      "bet_amount": 1827399,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 10,
+      "name": "Chadha",
+      "normal_bettors": 29,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1400900,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Mrkarate",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "sum": 141207971,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 29745
+    },
+    "date": 1797141309250,
+    "duration": 104201,
+    "left": {
+      "bet_amount": 820894,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Liza",
+      "normal_bettors": 21,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1827161,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 10,
+      "name": "Another takuma",
+      "normal_bettors": 21,
+      "win_streak": -1
+    },
+    "sum": 141204179,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 6421
+    },
+    "date": 1797141505449,
+    "duration": 130186,
+    "left": {
+      "bet_amount": 1596084,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 9,
+      "name": "Katakura kojuro_ch",
+      "normal_bettors": 23,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1610380,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 7,
+      "name": "Eyedol",
+      "normal_bettors": 24,
+      "win_streak": -2
+    },
+    "sum": 141174434,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
