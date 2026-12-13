@@ -1024869,5 +1024869,32 @@
     "sum": 9462,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 27038
+    },
+    "date": 1797159653452,
+    "duration": 140000,
+    "left": {
+      "bet_amount": 1577337,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 9,
+      "name": "Jack frost",
+      "normal_bettors": 25,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 842133,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 5,
+      "name": "Bob wilson EX2",
+      "normal_bettors": 19,
+      "win_streak": 1
+    },
+    "sum": 141077764,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
