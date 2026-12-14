@@ -1033698,5 +1033698,113 @@
     "sum": 141282699,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797229033450,
+    "duration": 186199,
+    "left": {
+      "bet_amount": 154716,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 18,
+      "name": "Byakuren UliL",
+      "normal_bettors": 37,
+      "win_streak": 11
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 53777,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Senna",
+      "normal_bettors": 16,
+      "win_streak": -6
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 2084
+    },
+    "date": 1797229247447,
+    "duration": 153998,
+    "left": {
+      "bet_amount": 87802,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Aegis",
+      "normal_bettors": 22,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 173268,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 17,
+      "name": "Oswald avery",
+      "normal_bettors": 33,
+      "win_streak": -1
+    },
+    "sum": 2084,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 3128
+    },
+    "date": 1797229513848,
+    "duration": 204198,
+    "left": {
+      "bet_amount": 138599,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Sakuya (shining blade)",
+      "normal_bettors": 28,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 174738,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 15,
+      "name": "Takaragiko",
+      "normal_bettors": 25,
+      "win_streak": 2
+    },
+    "sum": 3128,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 5566
+    },
+    "date": 1797229729849,
+    "duration": 155998,
+    "left": {
+      "bet_amount": 103708,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Ako tamaki",
+      "normal_bettors": 19,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 289920,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 17,
+      "name": "Himekawa kotone",
+      "normal_bettors": 37,
+      "win_streak": 2
+    },
+    "sum": 5566,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
