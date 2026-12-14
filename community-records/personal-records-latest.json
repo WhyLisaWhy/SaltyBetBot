@@ -1039987,5 +1039987,113 @@
     "sum": 1550,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 2140
+    },
+    "date": 1797279487251,
+    "duration": 200202,
+    "left": {
+      "bet_amount": 309786,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 13,
+      "name": "Actual ryu.zip",
+      "normal_bettors": 30,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 195746,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Iyo",
+      "normal_bettors": 28,
+      "win_streak": 2
+    },
+    "sum": 2140,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797279693451,
+    "duration": 150205,
+    "left": {
+      "bet_amount": 201982,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Chen-mao",
+      "normal_bettors": 20,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 379093,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 14,
+      "name": "Trainheartnet",
+      "normal_bettors": 39,
+      "win_streak": -1
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797279953650,
+    "duration": 200201,
+    "left": {
+      "bet_amount": 380216,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 15,
+      "name": "Nekonin ex",
+      "normal_bettors": 43,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 143197,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Hanyuu",
+      "normal_bettors": 18,
+      "win_streak": 3
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1797280229847,
+    "duration": 216200,
+    "left": {
+      "bet_amount": 318298,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Masked rider den-o",
+      "normal_bettors": 23,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 343791,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 15,
+      "name": "Barts",
+      "normal_bettors": 41,
+      "win_streak": 4
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
