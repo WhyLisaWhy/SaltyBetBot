@@ -1037044,5 +1037044,86 @@
     "sum": 1550,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797258734852,
+    "duration": 180200,
+    "left": {
+      "bet_amount": 801664,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 18,
+      "name": "Anita msh",
+      "normal_bettors": 37,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 331069,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 10,
+      "name": "Dis astranagant",
+      "normal_bettors": 19,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1797259041050,
+    "duration": 250197,
+    "left": {
+      "bet_amount": 552859,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 9,
+      "name": "Virginia mkv",
+      "normal_bettors": 17,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 767450,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 18,
+      "name": "Koumakan sakuya",
+      "normal_bettors": 38,
+      "win_streak": 3
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 2665
+    },
+    "date": 1797259255253,
+    "duration": 154201,
+    "left": {
+      "bet_amount": 280748,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 13,
+      "name": "Supermario64",
+      "normal_bettors": 32,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 1024928,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 16,
+      "name": "Dis astranagant",
+      "normal_bettors": 23,
+      "win_streak": 2
+    },
+    "sum": 2665,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
