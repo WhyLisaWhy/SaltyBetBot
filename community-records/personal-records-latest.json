@@ -1040230,5 +1040230,113 @@
     "sum": 14265,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 44768
+    },
+    "date": 1797283148050,
+    "duration": 144200,
+    "left": {
+      "bet_amount": 677569,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 3,
+      "name": "Yukarin ex",
+      "normal_bettors": 11,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3994064,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 16,
+      "name": "Element",
+      "normal_bettors": 36,
+      "win_streak": 1
+    },
+    "sum": 141320262,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 15169
+    },
+    "date": 1797283368258,
+    "duration": 164208,
+    "left": {
+      "bet_amount": 1260110,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Sinobu amou",
+      "normal_bettors": 21,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2955863,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 10,
+      "name": "Namazu",
+      "normal_bettors": 29,
+      "win_streak": -1
+    },
+    "sum": 141327773,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 25232
+    },
+    "date": 1797283564451,
+    "duration": 136200,
+    "left": {
+      "bet_amount": 1726490,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 10,
+      "name": "Yuki_the_crimsondead",
+      "normal_bettors": 31,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2061959,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Main Man Knuckles",
+      "normal_bettors": 17,
+      "win_streak": 1
+    },
+    "sum": 141334207,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1432
+    },
+    "date": 1797283814651,
+    "duration": 196201,
+    "left": {
+      "bet_amount": 871678,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 4,
+      "name": "Kurosaki shun",
+      "normal_bettors": 15,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3134487,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 12,
+      "name": "Degola",
+      "normal_bettors": 34,
+      "win_streak": 2
+    },
+    "sum": 141363908,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
