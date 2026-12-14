@@ -1040095,5 +1040095,86 @@
     "sum": 1550,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 2979
+    },
+    "date": 1797280514057,
+    "duration": 224209,
+    "left": {
+      "bet_amount": 135062,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Foxy the pirate",
+      "normal_bettors": 23,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 367527,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 15,
+      "name": "Gaira",
+      "normal_bettors": 38,
+      "win_streak": 5
+    },
+    "sum": 2979,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797280740246,
+    "duration": 166197,
+    "left": {
+      "bet_amount": 206163,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 12,
+      "name": "Actual ryu.zip",
+      "normal_bettors": 25,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 480888,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 15,
+      "name": "Trainheartnet",
+      "normal_bettors": 38,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 5139
+    },
+    "date": 1797280924249,
+    "duration": 130002,
+    "left": {
+      "bet_amount": 474892,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 10,
+      "name": "Hanyuu",
+      "normal_bettors": 21,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 432125,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 16,
+      "name": "Barts",
+      "normal_bettors": 38,
+      "win_streak": 5
+    },
+    "sum": 5139,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
