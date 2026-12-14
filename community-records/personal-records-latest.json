@@ -1040176,5 +1040176,59 @@
     "sum": 5139,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 10721
+    },
+    "date": 1797281260650,
+    "duration": 276204,
+    "left": {
+      "bet_amount": 208473,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Foxy the pirate",
+      "normal_bettors": 23,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 619985,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 16,
+      "name": "Actual ryu.zip",
+      "normal_bettors": 39,
+      "win_streak": 3
+    },
+    "sum": 10721,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 14265
+    },
+    "date": 1797281502469,
+    "duration": 185819,
+    "left": {
+      "bet_amount": 498099,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 19,
+      "name": "Barts",
+      "normal_bettors": 43,
+      "win_streak": 6
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 363510,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Actual ryu.zip",
+      "normal_bettors": 19,
+      "win_streak": 3
+    },
+    "sum": 14265,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
