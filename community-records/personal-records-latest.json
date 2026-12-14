@@ -1036722,5 +1036722,57 @@
     "sum": 141466464,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": "None",
+    "date": 1797255340053,
+    "duration": 80008,
+    "left": {
+      "bet_amount": 15761,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 1,
+      "name": "Ulquiorra cifer",
+      "normal_bettors": 9,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 206164,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 14,
+      "name": "Gin ichimaru",
+      "normal_bettors": 33,
+      "win_streak": -1
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797255794451,
+    "duration": 190198,
+    "left": {
+      "bet_amount": 381704,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 14,
+      "name": "Kyogoku majikina mioh",
+      "normal_bettors": 27,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 160697,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Black-rock_shooter",
+      "normal_bettors": 21,
+      "win_streak": -1
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
