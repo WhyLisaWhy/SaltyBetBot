@@ -1030944,5 +1030944,32 @@
     "sum": 3096,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 4146
+    },
+    "date": 1797206762247,
+    "duration": 194197,
+    "left": {
+      "bet_amount": 692027,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 13,
+      "name": "Saishu",
+      "normal_bettors": 21,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 164604,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 13,
+      "name": "Jean pielle",
+      "normal_bettors": 16,
+      "win_streak": 4
+    },
+    "sum": 4146,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
