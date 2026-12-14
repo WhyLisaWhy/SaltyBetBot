@@ -1039123,5 +1039123,113 @@
     "sum": 141542276,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 17136
+    },
+    "date": 1797273248454,
+    "duration": 140205,
+    "left": {
+      "bet_amount": 1004696,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 5,
+      "name": "Rage rock ex",
+      "normal_bettors": 20,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1544307,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 12,
+      "name": "Vixen ex",
+      "normal_bettors": 28,
+      "win_streak": -1
+    },
+    "sum": 141516203,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 36486
+    },
+    "date": 1797273398450,
+    "duration": 90000,
+    "left": {
+      "bet_amount": 2939526,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 15,
+      "name": "Shigen EX3",
+      "normal_bettors": 32,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 916842,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "C.dome",
+      "normal_bettors": 11,
+      "win_streak": -7
+    },
+    "sum": 141527230,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 29305
+    },
+    "date": 1797273662650,
+    "duration": 204198,
+    "left": {
+      "bet_amount": 2156689,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 9,
+      "name": "Stg hero man",
+      "normal_bettors": 21,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1517214,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 9,
+      "name": "Angelia",
+      "normal_bettors": 26,
+      "win_streak": -1
+    },
+    "sum": 141538471,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 12309
+    },
+    "date": 1797273934851,
+    "duration": 206189,
+    "left": {
+      "bet_amount": 2034294,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 9,
+      "name": "Sekiponki",
+      "normal_bettors": 22,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1588183,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 10,
+      "name": "King_ghidorah",
+      "normal_bettors": 23,
+      "win_streak": 3
+    },
+    "sum": 141509166,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
