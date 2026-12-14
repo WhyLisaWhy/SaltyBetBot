@@ -1036774,5 +1036774,113 @@
     "sum": 1550,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1797256010650,
+    "duration": 154193,
+    "left": {
+      "bet_amount": 99065,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Virginia mkv",
+      "normal_bettors": 13,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 608962,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 15,
+      "name": "Lee(mugen)",
+      "normal_bettors": 40,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797256240859,
+    "duration": 174206,
+    "left": {
+      "bet_amount": 1007373,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 17,
+      "name": "Gelonimon",
+      "normal_bettors": 36,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 80615,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 1,
+      "name": "Mion sonozaki",
+      "normal_bettors": 16,
+      "win_streak": 4
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1674
+    },
+    "date": 1797256491053,
+    "duration": 184203,
+    "left": {
+      "bet_amount": 804996,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 15,
+      "name": "Koumakan sakuya",
+      "normal_bettors": 34,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 154146,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Suzushina yuriko",
+      "normal_bettors": 17,
+      "win_streak": 3
+    },
+    "sum": 1674,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1994
+    },
+    "date": 1797256797251,
+    "duration": 250165,
+    "left": {
+      "bet_amount": 238690,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Kakine tetoku",
+      "normal_bettors": 13,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 438828,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 15,
+      "name": "Supermario64",
+      "normal_bettors": 38,
+      "win_streak": -3
+    },
+    "sum": 1994,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
