@@ -1037179,5 +1037179,86 @@
     "sum": 141471634,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 26404
+    },
+    "date": 1797260742454,
+    "duration": 110202,
+    "left": {
+      "bet_amount": 665464,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Sarashina",
+      "normal_bettors": 14,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 8127965,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 14,
+      "name": "Broli",
+      "normal_bettors": 33,
+      "win_streak": 2
+    },
+    "sum": 141453621,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 11257
+    },
+    "date": 1797260902453,
+    "duration": 100001,
+    "left": {
+      "bet_amount": 579825,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Shaq fu EX3",
+      "normal_bettors": 12,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2541975,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 14,
+      "name": "Evange",
+      "normal_bettors": 35,
+      "win_streak": -1
+    },
+    "sum": 141455776,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 24311
+    },
+    "date": 1797261088652,
+    "duration": 129997,
+    "left": {
+      "bet_amount": 3375594,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 11,
+      "name": "Mami tomoe ai",
+      "normal_bettors": 32,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 620706,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Ghost kick",
+      "normal_bettors": 12,
+      "win_streak": -5
+    },
+    "sum": 141444519,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
