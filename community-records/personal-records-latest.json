@@ -1033968,5 +1033968,86 @@
     "sum": 8671,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 11083
+    },
+    "date": 1797232017645,
+    "duration": 306196,
+    "left": {
+      "bet_amount": 396173,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 11,
+      "name": "The great khali",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 131169,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 13,
+      "name": "Yueng soi leng",
+      "normal_bettors": 7,
+      "win_streak": 2
+    },
+    "sum": 11083,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 41950
+    },
+    "date": 1797232203843,
+    "duration": 126202,
+    "left": {
+      "bet_amount": 321919,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 13,
+      "name": "Byakuren UliL",
+      "normal_bettors": 26,
+      "win_streak": 13
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 365295,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 12,
+      "name": "Himekawa kotone",
+      "normal_bettors": 31,
+      "win_streak": 4
+    },
+    "sum": 41950,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1797232424050,
+    "duration": 160203,
+    "left": {
+      "bet_amount": 667418,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 20,
+      "name": "Animus EX3",
+      "normal_bettors": 38,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 197759,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Yueng soi leng",
+      "normal_bettors": 19,
+      "win_streak": 3
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
