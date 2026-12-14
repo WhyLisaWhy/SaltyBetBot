@@ -1041256,5 +1041256,113 @@
     "sum": 141284417,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 6301
+    },
+    "date": 1797289629249,
+    "duration": 146197,
+    "left": {
+      "bet_amount": 2070787,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 10,
+      "name": "Rin_tohsaka",
+      "normal_bettors": 36,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1361258,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "May lee",
+      "normal_bettors": 18,
+      "win_streak": -3
+    },
+    "sum": 141284418,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 17135
+    },
+    "date": 1797289763252,
+    "duration": 74000,
+    "left": {
+      "bet_amount": 1428926,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 7,
+      "name": "To-to-",
+      "normal_bettors": 33,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1518988,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Custom shinobi shou",
+      "normal_bettors": 23,
+      "win_streak": 2
+    },
+    "sum": 141288548,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 23611
+    },
+    "date": 1797289923446,
+    "duration": 93982,
+    "left": {
+      "bet_amount": 1332509,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Yukyuuzan anji",
+      "normal_bettors": 22,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2029362,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 10,
+      "name": "Kamen rider drive",
+      "normal_bettors": 34,
+      "win_streak": -6
+    },
+    "sum": 141271413,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 33694
+    },
+    "date": 1797290103659,
+    "duration": 120202,
+    "left": {
+      "bet_amount": 2316927,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 11,
+      "name": "Asha",
+      "normal_bettors": 31,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 952116,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 3,
+      "name": "To-to-",
+      "normal_bettors": 24,
+      "win_streak": 3
+    },
+    "sum": 141286739,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
