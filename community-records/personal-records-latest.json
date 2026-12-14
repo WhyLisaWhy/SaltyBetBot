@@ -1039663,5 +1039663,113 @@
     "sum": 141255040,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 28804
+    },
+    "date": 1797276829250,
+    "duration": 160197,
+    "left": {
+      "bet_amount": 1972993,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 8,
+      "name": "Dan of steel",
+      "normal_bettors": 31,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 908449,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Luke cage",
+      "normal_bettors": 16,
+      "win_streak": -2
+    },
+    "sum": 141275751,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 31775
+    },
+    "date": 1797277009452,
+    "duration": 120201,
+    "left": {
+      "bet_amount": 834271,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 9,
+      "name": "Mini zeroko",
+      "normal_bettors": 18,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1294805,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Lf2 - john",
+      "normal_bettors": 25,
+      "win_streak": 1
+    },
+    "sum": 141288823,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 25394
+    },
+    "date": 1797277159454,
+    "duration": 89998,
+    "left": {
+      "bet_amount": 1205193,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 7,
+      "name": "Lihua",
+      "normal_bettors": 18,
+      "win_streak": -6
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 922406,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 7,
+      "name": "Mc'chris",
+      "normal_bettors": 23,
+      "win_streak": -1
+    },
+    "sum": 141257048,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 28146
+    },
+    "date": 1797277299654,
+    "duration": 86204,
+    "left": {
+      "bet_amount": 1097014,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 8,
+      "name": "Gulcasa",
+      "normal_bettors": 27,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1690895,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Mad dog",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "sum": 141276083,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
