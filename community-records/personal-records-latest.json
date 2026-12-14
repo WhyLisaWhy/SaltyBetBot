@@ -1036371,5 +1036371,86 @@
     "sum": 141243953,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 34572
+    },
+    "date": 1797252730050,
+    "duration": 160203,
+    "left": {
+      "bet_amount": 1652765,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 12,
+      "name": "Cliff-tsunade-godaime",
+      "normal_bettors": 26,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 974405,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 2,
+      "name": "Shimakaze",
+      "normal_bettors": 19,
+      "win_streak": 1
+    },
+    "sum": 141245720,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 23606
+    },
+    "date": 1797252950252,
+    "duration": 150199,
+    "left": {
+      "bet_amount": 1042580,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 7,
+      "name": "Android 16 EX3",
+      "normal_bettors": 26,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1878871,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Broly n",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "sum": 141265685,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 20018
+    },
+    "date": 1797253160453,
+    "duration": 150202,
+    "left": {
+      "bet_amount": 458273,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 3,
+      "name": "Shaq fu EX3",
+      "normal_bettors": 12,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2538713,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 12,
+      "name": "Dream madotsuki",
+      "normal_bettors": 31,
+      "win_streak": -1
+    },
+    "sum": 141278622,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
