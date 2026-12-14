@@ -1030971,5 +1030971,32 @@
     "sum": 4146,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797207180847,
+    "duration": 362596,
+    "left": {
+      "bet_amount": 304526,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 21,
+      "name": "Shinki",
+      "normal_bettors": 32,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 274756,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 12,
+      "name": "Saishu",
+      "normal_bettors": 24,
+      "win_streak": 2
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
