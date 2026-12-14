@@ -1030836,5 +1030836,113 @@
     "sum": 3762,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 4932
+    },
+    "date": 1797205787451,
+    "duration": 161996,
+    "left": {
+      "bet_amount": 514531,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 25,
+      "name": "Powergirl",
+      "normal_bettors": 35,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 95076,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Vegeta z2",
+      "normal_bettors": 20,
+      "win_streak": 2
+    },
+    "sum": 4932,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1797206011649,
+    "duration": 170198,
+    "left": {
+      "bet_amount": 148290,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Sceptile",
+      "normal_bettors": 17,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 760185,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 24,
+      "name": "Saishu",
+      "normal_bettors": 46,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1852
+    },
+    "date": 1797206221847,
+    "duration": 154196,
+    "left": {
+      "bet_amount": 558083,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 22,
+      "name": "Jean pielle",
+      "normal_bettors": 29,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 375936,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Nariyuki",
+      "normal_bettors": 30,
+      "win_streak": 1
+    },
+    "sum": 1852,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 3096
+    },
+    "date": 1797206512050,
+    "duration": 230186,
+    "left": {
+      "bet_amount": 742533,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 18,
+      "name": "Shinki",
+      "normal_bettors": 33,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 252726,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 10,
+      "name": "Vegeta z2",
+      "normal_bettors": 25,
+      "win_streak": 3
+    },
+    "sum": 3096,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
