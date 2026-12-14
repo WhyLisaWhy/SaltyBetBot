@@ -1034049,5 +1034049,32 @@
     "sum": 1550,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797232744652,
+    "duration": 260605,
+    "left": {
+      "bet_amount": 490627,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 14,
+      "name": "Byakuren UliL",
+      "normal_bettors": 35,
+      "win_streak": 14
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 319823,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Animus EX3",
+      "normal_bettors": 26,
+      "win_streak": 2
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
