@@ -1036452,5 +1036452,140 @@
     "sum": 141278622,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 28717
+    },
+    "date": 1797253312450,
+    "duration": 95996,
+    "left": {
+      "bet_amount": 1320947,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "D4 uesugi kensin",
+      "normal_bettors": 23,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 687879,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 6,
+      "name": "Insect",
+      "normal_bettors": 15,
+      "win_streak": -2
+    },
+    "sum": 141384876,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 30957
+    },
+    "date": 1797253496652,
+    "duration": 124200,
+    "left": {
+      "bet_amount": 975143,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 8,
+      "name": "Yamisaka kureha",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1178818,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 5,
+      "name": "Ciel kagura",
+      "normal_bettors": 21,
+      "win_streak": -9
+    },
+    "sum": 141356159,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 25376
+    },
+    "date": 1797253692853,
+    "duration": 136201,
+    "left": {
+      "bet_amount": 1686433,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 8,
+      "name": "Papillon",
+      "normal_bettors": 29,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 626462,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Kusanagi xiii",
+      "normal_bettors": 13,
+      "win_streak": -1
+    },
+    "sum": 141325202,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 30335
+    },
+    "date": 1797253987051,
+    "duration": 234196,
+    "left": {
+      "bet_amount": 2816538,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 14,
+      "name": "Nameless-kofm",
+      "normal_bettors": 25,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 680532,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Alvaaron",
+      "normal_bettors": 18,
+      "win_streak": -7
+    },
+    "sum": 141299826,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 12475
+    },
+    "date": 1797254187251,
+    "duration": 140199,
+    "left": {
+      "bet_amount": 605584,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Dominatrix",
+      "normal_bettors": 13,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 5910858,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 13,
+      "name": "Larxene",
+      "normal_bettors": 29,
+      "win_streak": -2
+    },
+    "sum": 141269491,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
