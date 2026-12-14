@@ -1035453,5 +1035453,113 @@
     "sum": 141375128,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 37312
+    },
+    "date": 1797246395069,
+    "duration": 100217,
+    "left": {
+      "bet_amount": 653091,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Mahvel elena",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1470675,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 7,
+      "name": "Archetype sun",
+      "normal_bettors": 26,
+      "win_streak": 1
+    },
+    "sum": 141380321,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 12096
+    },
+    "date": 1797246605054,
+    "duration": 150002,
+    "left": {
+      "bet_amount": 1075474,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 3,
+      "name": "Surtur",
+      "normal_bettors": 21,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 861256,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 11,
+      "name": "Chester stoddart",
+      "normal_bettors": 16,
+      "win_streak": 2
+    },
+    "sum": 141343009,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1238
+    },
+    "date": 1797246775251,
+    "duration": 113996,
+    "left": {
+      "bet_amount": 2478958,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Majin Virginia",
+      "normal_bettors": 9,
+      "win_streak": -7
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3225523,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 14,
+      "name": "Jax",
+      "normal_bettors": 30,
+      "win_streak": 1
+    },
+    "sum": 141330913,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 20578
+    },
+    "date": 1797246937466,
+    "duration": 106217,
+    "left": {
+      "bet_amount": 685893,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Hulk mvc2",
+      "normal_bettors": 13,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1932558,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 10,
+      "name": "Missingno.",
+      "normal_bettors": 29,
+      "win_streak": 2
+    },
+    "sum": 141331865,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
