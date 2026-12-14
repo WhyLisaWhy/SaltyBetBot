@@ -1034859,5 +1034859,140 @@
     "sum": 141279000,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 32921
+    },
+    "date": 1797242589852,
+    "duration": 120001,
+    "left": {
+      "bet_amount": 1423408,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 7,
+      "name": "Yuki kushinada",
+      "normal_bettors": 27,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1264748,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Kiyoshi",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "sum": 141323657,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 736
+    },
+    "date": 1797242774049,
+    "duration": 123993,
+    "left": {
+      "bet_amount": 819073,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Liu yungmie",
+      "normal_bettors": 11,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1583267,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 8,
+      "name": "Queen the spade",
+      "normal_bettors": 29,
+      "win_streak": 2
+    },
+    "sum": 141352248,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1137
+    },
+    "date": 1797242974251,
+    "duration": 144199,
+    "left": {
+      "bet_amount": 865392,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Peeking lord pirate",
+      "normal_bettors": 9,
+      "win_streak": -5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 5416075,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 11,
+      "name": "Godzilla(gb)",
+      "normal_bettors": 32,
+      "win_streak": 3
+    },
+    "sum": 141352629,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 41744
+    },
+    "date": 1797243166453,
+    "duration": 126200,
+    "left": {
+      "bet_amount": 1380052,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 8,
+      "name": "Gouki x",
+      "normal_bettors": 20,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1145272,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 7,
+      "name": "2nd r.s.p",
+      "normal_bettors": 17,
+      "win_streak": -2
+    },
+    "sum": 141352811,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 11220
+    },
+    "date": 1797243290455,
+    "duration": 64004,
+    "left": {
+      "bet_amount": 648322,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Silver surfer EX",
+      "normal_bettors": 15,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2068150,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 11,
+      "name": "Roomi",
+      "normal_bettors": 25,
+      "win_streak": -2
+    },
+    "sum": 141311067,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
