@@ -1034508,5 +1034508,86 @@
     "sum": 141365100,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 36584
+    },
+    "date": 1797239995851,
+    "duration": 116095,
+    "left": {
+      "bet_amount": 832965,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 6,
+      "name": "Kung fu man nihil",
+      "normal_bettors": 22,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1502048,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Julian solo poseidon",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "sum": 141367810,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 6568
+    },
+    "date": 1797240228049,
+    "duration": 172198,
+    "left": {
+      "bet_amount": 903624,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Ninja megazord",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2691225,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 12,
+      "name": "Dare devil",
+      "normal_bettors": 21,
+      "win_streak": -14
+    },
+    "sum": 141331226,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 23700
+    },
+    "date": 1797240486251,
+    "duration": 200201,
+    "left": {
+      "bet_amount": 891701,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Lucario",
+      "normal_bettors": 13,
+      "win_streak": -5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1877100,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 9,
+      "name": "Tomoka minato",
+      "normal_bettors": 26,
+      "win_streak": -1
+    },
+    "sum": 141324658,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
