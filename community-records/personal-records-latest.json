@@ -1047871,5 +1047871,113 @@
     "sum": 140944505,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 30889
+    },
+    "date": 1797338846250,
+    "duration": 100001,
+    "left": {
+      "bet_amount": 768217,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 6,
+      "name": "Scorpion EX3",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1369224,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 8,
+      "name": "Divine sagat",
+      "normal_bettors": 30,
+      "win_streak": 1
+    },
+    "sum": 140944504,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 40111
+    },
+    "date": 1797339022451,
+    "duration": 146125,
+    "left": {
+      "bet_amount": 1967588,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 8,
+      "name": "Dark-baltan",
+      "normal_bettors": 26,
+      "win_streak": 5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1345291,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 6,
+      "name": "Noroko EX3",
+      "normal_bettors": 15,
+      "win_streak": -5
+    },
+    "sum": 140913615,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 10794
+    },
+    "date": 1797339226450,
+    "duration": 149995,
+    "left": {
+      "bet_amount": 2316975,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 11,
+      "name": "Peijin-san",
+      "normal_bettors": 27,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 655312,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Evil kung fu man mkii",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "sum": 140970582,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1695
+    },
+    "date": 1797339382652,
+    "duration": 90002,
+    "left": {
+      "bet_amount": 353249,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Bloody flandre",
+      "normal_bettors": 11,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2419448,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 13,
+      "name": "Krizalid-kofm-kbr",
+      "normal_bettors": 33,
+      "win_streak": 5
+    },
+    "sum": 140959788,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
