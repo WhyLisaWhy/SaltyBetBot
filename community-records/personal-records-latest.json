@@ -1041796,5 +1041796,113 @@
     "sum": 141108808,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1818
+    },
+    "date": 1797293094051,
+    "duration": 150198,
+    "left": {
+      "bet_amount": 1659532,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 7,
+      "name": "Masked rider den-o",
+      "normal_bettors": 25,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1744114,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Lightning cb",
+      "normal_bettors": 23,
+      "win_streak": 1
+    },
+    "sum": 141111591,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 24253
+    },
+    "date": 1797293304052,
+    "duration": 150002,
+    "left": {
+      "bet_amount": 2975390,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 10,
+      "name": "Faust(ac)",
+      "normal_bettors": 31,
+      "win_streak": 4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 708566,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "W-tenko",
+      "normal_bettors": 15,
+      "win_streak": -2
+    },
+    "sum": 141113320,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1014
+    },
+    "date": 1797293510252,
+    "duration": 150000,
+    "left": {
+      "bet_amount": 491703,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Nixhemera",
+      "normal_bettors": 12,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3489069,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 10,
+      "name": "Boshy",
+      "normal_bettors": 37,
+      "win_streak": 7
+    },
+    "sum": 141089067,
+    "tier": "X",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 26578
+    },
+    "date": 1797293754450,
+    "duration": 179999,
+    "left": {
+      "bet_amount": 2665636,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 11,
+      "name": "Cyclops_cota",
+      "normal_bettors": 31,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 921696,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Eva-beatrice",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "sum": 141088053,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
