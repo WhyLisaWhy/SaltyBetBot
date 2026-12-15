@@ -1049815,5 +1049815,140 @@
     "sum": 142091983,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 14622
+    },
+    "date": 1797352593049,
+    "duration": 90004,
+    "left": {
+      "bet_amount": 866410,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 7,
+      "name": "Doduo",
+      "normal_bettors": 18,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 757130,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Aqua",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "sum": 142072254,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 30079
+    },
+    "date": 1797352759250,
+    "duration": 100195,
+    "left": {
+      "bet_amount": 1134945,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 5,
+      "name": "Hellbat schilt",
+      "normal_bettors": 22,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 899413,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "MB-02",
+      "normal_bettors": 19,
+      "win_streak": -2
+    },
+    "sum": 142084820,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 24362
+    },
+    "date": 1797352899252,
+    "duration": 80004,
+    "left": {
+      "bet_amount": 1094188,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 8,
+      "name": "Bobby mk ii",
+      "normal_bettors": 21,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 944456,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Sirius",
+      "normal_bettors": 20,
+      "win_streak": -2
+    },
+    "sum": 142054741,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 17777
+    },
+    "date": 1797353099452,
+    "duration": 139999,
+    "left": {
+      "bet_amount": 1109146,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 6,
+      "name": "Lf2 - louis",
+      "normal_bettors": 30,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 952005,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 10,
+      "name": "Renge miyauchi",
+      "normal_bettors": 12,
+      "win_streak": -1
+    },
+    "sum": 142030379,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 21002
+    },
+    "date": 1797353259650,
+    "duration": 100200,
+    "left": {
+      "bet_amount": 453002,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 3,
+      "name": "Pyro",
+      "normal_bettors": 12,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3086730,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 14,
+      "name": "Lina",
+      "normal_bettors": 33,
+      "win_streak": 1
+    },
+    "sum": 142045397,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
