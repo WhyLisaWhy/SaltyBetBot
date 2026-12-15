@@ -1046089,5 +1046089,113 @@
     "sum": 1550,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797326306248,
+    "duration": 93996,
+    "left": {
+      "bet_amount": 250335,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 14,
+      "name": "Super dante",
+      "normal_bettors": 32,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 82029,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Kamitsurugi",
+      "normal_bettors": 18,
+      "win_streak": -3
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 2055
+    },
+    "date": 1797326542452,
+    "duration": 176203,
+    "left": {
+      "bet_amount": 149093,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 10,
+      "name": "Tokinomiya kamui EX3",
+      "normal_bettors": 33,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 152109,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Slamgief",
+      "normal_bettors": 22,
+      "win_streak": -4
+    },
+    "sum": 2055,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 4124
+    },
+    "date": 1797326736656,
+    "duration": 140202,
+    "left": {
+      "bet_amount": 81517,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Elsa la conti",
+      "normal_bettors": 15,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 260769,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 13,
+      "name": "Anastasia",
+      "normal_bettors": 36,
+      "win_streak": 4
+    },
+    "sum": 4124,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1797326932851,
+    "duration": 136199,
+    "left": {
+      "bet_amount": 122803,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Mr.karateka",
+      "normal_bettors": 18,
+      "win_streak": -4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 245053,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 14,
+      "name": "Ryugen",
+      "normal_bettors": 33,
+      "win_streak": 5
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
