@@ -1050895,5 +1050895,140 @@
     "sum": 142086360,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1460
+    },
+    "date": 1797359564452,
+    "duration": 109999,
+    "left": {
+      "bet_amount": 2105025,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 9,
+      "name": "Sigeru",
+      "normal_bettors": 28,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1003580,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Serena",
+      "normal_bettors": 20,
+      "win_streak": -4
+    },
+    "sum": 142086362,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 37075
+    },
+    "date": 1797359738650,
+    "duration": 114199,
+    "left": {
+      "bet_amount": 1380632,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 8,
+      "name": "K'",
+      "normal_bettors": 26,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1286539,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 11,
+      "name": "D'raven",
+      "normal_bettors": 17,
+      "win_streak": 1
+    },
+    "sum": 142087058,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 25289
+    },
+    "date": 1797359890652,
+    "duration": 85990,
+    "left": {
+      "bet_amount": 2286074,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 14,
+      "name": "Diana kof",
+      "normal_bettors": 30,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 508873,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 4,
+      "name": "Poochy",
+      "normal_bettors": 13,
+      "win_streak": -1
+    },
+    "sum": 142120703,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 9199
+    },
+    "date": 1797360024852,
+    "duration": 80126,
+    "left": {
+      "bet_amount": 603684,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 8,
+      "name": "Raph EX2",
+      "normal_bettors": 9,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1699848,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 9,
+      "name": "Zero suicide",
+      "normal_bettors": 31,
+      "win_streak": 1
+    },
+    "sum": 142095414,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 31367
+    },
+    "date": 1797360235058,
+    "duration": 150207,
+    "left": {
+      "bet_amount": 899891,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Irriana",
+      "normal_bettors": 11,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2414956,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 12,
+      "name": "Homura EX",
+      "normal_bettors": 35,
+      "win_streak": 8
+    },
+    "sum": 142120928,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
