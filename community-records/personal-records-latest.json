@@ -1052191,5 +1052191,86 @@
     "sum": 1550,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 2320
+    },
+    "date": 1797368819854,
+    "duration": 322401,
+    "left": {
+      "bet_amount": 123994,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Thunder-iku",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 183121,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 9,
+      "name": "Bonkers",
+      "normal_bettors": 39,
+      "win_streak": 4
+    },
+    "sum": 2320,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1797369104049,
+    "duration": 224200,
+    "left": {
+      "bet_amount": 184972,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Rockula",
+      "normal_bettors": 27,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 144472,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 11,
+      "name": "Demigod meep140",
+      "normal_bettors": 31,
+      "win_streak": -1
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 3514
+    },
+    "date": 1797369374252,
+    "duration": 210206,
+    "left": {
+      "bet_amount": 264534,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 14,
+      "name": "Arcueid_brunestud",
+      "normal_bettors": 38,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 130648,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Kinopio EX",
+      "normal_bettors": 23,
+      "win_streak": -1
+    },
+    "sum": 3514,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
