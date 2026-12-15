@@ -1049950,5 +1049950,113 @@
     "sum": 142045397,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 8643
+    },
+    "date": 1797353393654,
+    "duration": 79997,
+    "left": {
+      "bet_amount": 422865,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Irori",
+      "normal_bettors": 10,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3143871,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 11,
+      "name": "Sakura EX3",
+      "normal_bettors": 34,
+      "win_streak": 1
+    },
+    "sum": 142048459,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 20223
+    },
+    "date": 1797353529851,
+    "duration": 76202,
+    "left": {
+      "bet_amount": 673314,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Oira",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1962968,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 9,
+      "name": "Roadsign",
+      "normal_bettors": 27,
+      "win_streak": 1
+    },
+    "sum": 142049619,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 12093
+    },
+    "date": 1797353669851,
+    "duration": 86005,
+    "left": {
+      "bet_amount": 600889,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Frieza dbs",
+      "normal_bettors": 16,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1773423,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 8,
+      "name": "Orochi ioro",
+      "normal_bettors": 29,
+      "win_streak": -1
+    },
+    "sum": 142056485,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 31091
+    },
+    "date": 1797353870051,
+    "duration": 140201,
+    "left": {
+      "bet_amount": 892378,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 9,
+      "name": "Lyndis",
+      "normal_bettors": 18,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1058188,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 9,
+      "name": "Baldi",
+      "normal_bettors": 23,
+      "win_streak": -2
+    },
+    "sum": 142060555,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
