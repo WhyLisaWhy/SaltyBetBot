@@ -1052056,5 +1052056,140 @@
     "sum": 142503479,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 17689
+    },
+    "date": 1797367522850,
+    "duration": 162197,
+    "left": {
+      "bet_amount": 891345,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Lil' chirno",
+      "normal_bettors": 14,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2203812,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 12,
+      "name": "Kaguya.luna",
+      "normal_bettors": 37,
+      "win_streak": 1
+    },
+    "sum": 142503702,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 30159
+    },
+    "date": 1797367642861,
+    "duration": 66010,
+    "left": {
+      "bet_amount": 366187,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Feilin",
+      "normal_bettors": 10,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1562711,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 10,
+      "name": "Yukionna",
+      "normal_bettors": 37,
+      "win_streak": -2
+    },
+    "sum": 142510800,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 16976
+    },
+    "date": 1797367756252,
+    "duration": 53380,
+    "left": {
+      "bet_amount": 1783908,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 9,
+      "name": "D4 makoto kikuchi",
+      "normal_bettors": 34,
+      "win_streak": 4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 683659,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Gian",
+      "normal_bettors": 14,
+      "win_streak": -3
+    },
+    "sum": 142517734,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1797368207253,
+    "duration": 180003,
+    "left": {
+      "bet_amount": 67951,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Jean valjean",
+      "normal_bettors": 14,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 124972,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 11,
+      "name": "Bunny marry",
+      "normal_bettors": 43,
+      "win_streak": -3
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1797368437449,
+    "duration": 169992,
+    "left": {
+      "bet_amount": 101926,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Brian battler",
+      "normal_bettors": 21,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 203800,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 15,
+      "name": "Kyoko_sakura EX",
+      "normal_bettors": 39,
+      "win_streak": -1
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
