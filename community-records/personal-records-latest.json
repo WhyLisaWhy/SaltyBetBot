@@ -1045846,5 +1045846,113 @@
     "sum": 140957357,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 32382
+    },
+    "date": 1797324548850,
+    "duration": 99998,
+    "left": {
+      "bet_amount": 1045049,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 5,
+      "name": "Hashi EX3",
+      "normal_bettors": 28,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3733091,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 10,
+      "name": "Galford nrf",
+      "normal_bettors": 12,
+      "win_streak": -1
+    },
+    "sum": 140935825,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 23215
+    },
+    "date": 1797324705048,
+    "duration": 96198,
+    "left": {
+      "bet_amount": 485450,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Dark link mythos",
+      "normal_bettors": 11,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2748251,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 13,
+      "name": "Maria EX",
+      "normal_bettors": 32,
+      "win_streak": 1
+    },
+    "sum": 141048023,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 31774
+    },
+    "date": 1797324899250,
+    "duration": 130201,
+    "left": {
+      "bet_amount": 1851658,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 10,
+      "name": "Lieselotte_achenbach",
+      "normal_bettors": 32,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 876514,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Eva-01 srw",
+      "normal_bettors": 12,
+      "win_streak": 1
+    },
+    "sum": 141024808,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 16380
+    },
+    "date": 1797325039255,
+    "duration": 84009,
+    "left": {
+      "bet_amount": 318194,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Lion magnus",
+      "normal_bettors": 9,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2684886,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 12,
+      "name": "Real Shuma",
+      "normal_bettors": 33,
+      "win_streak": -1
+    },
+    "sum": 140993034,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
