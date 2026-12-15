@@ -1043227,5 +1043227,86 @@
     "sum": 22447,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 25321
+    },
+    "date": 1797302809651,
+    "duration": 260198,
+    "left": {
+      "bet_amount": 389796,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 20,
+      "name": "Kamen rider kiva",
+      "normal_bettors": 30,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 443330,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 10,
+      "name": "Seth-kofm",
+      "normal_bettors": 28,
+      "win_streak": 2
+    },
+    "sum": 25321,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1797303035882,
+    "duration": 166232,
+    "left": {
+      "bet_amount": 874078,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 25,
+      "name": "Jinx",
+      "normal_bettors": 30,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 108050,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Anny hamilton",
+      "normal_bettors": 25,
+      "win_streak": 3
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797303246050,
+    "duration": 150201,
+    "left": {
+      "bet_amount": 828430,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 17,
+      "name": "Homura EX",
+      "normal_bettors": 35,
+      "win_streak": 6
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 154286,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 12,
+      "name": "Seth-kofm",
+      "normal_bettors": 26,
+      "win_streak": 3
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
