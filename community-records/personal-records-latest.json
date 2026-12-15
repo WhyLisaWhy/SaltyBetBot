@@ -1052515,5 +1052515,113 @@
     "sum": 2327,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 12948
+    },
+    "date": 1797372054653,
+    "duration": 290601,
+    "left": {
+      "bet_amount": 469537,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 14,
+      "name": "Demigod meep140",
+      "normal_bettors": 32,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 338728,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Akira",
+      "normal_bettors": 25,
+      "win_streak": 2
+    },
+    "sum": 12948,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 23926
+    },
+    "date": 1797372771051,
+    "duration": 70197,
+    "left": {
+      "bet_amount": 2256721,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 14,
+      "name": "Leo jmf",
+      "normal_bettors": 30,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 884851,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Hugo dc",
+      "normal_bettors": 14,
+      "win_streak": -1
+    },
+    "sum": 142546217,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 443
+    },
+    "date": 1797372915070,
+    "duration": 90219,
+    "left": {
+      "bet_amount": 3423259,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 14,
+      "name": "Red arremer",
+      "normal_bettors": 30,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 732096,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Kung fu qb man",
+      "normal_bettors": 19,
+      "win_streak": -5
+    },
+    "sum": 142555500,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 10848
+    },
+    "date": 1797373075251,
+    "duration": 100200,
+    "left": {
+      "bet_amount": 609769,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Sailor moon kof",
+      "normal_bettors": 13,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2460589,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 12,
+      "name": "Mui ex",
+      "normal_bettors": 34,
+      "win_streak": 6
+    },
+    "sum": 142555595,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
