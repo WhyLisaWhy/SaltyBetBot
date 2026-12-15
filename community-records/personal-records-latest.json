@@ -1053325,5 +1053325,113 @@
     "sum": 142570550,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 38588
+    },
+    "date": 1797377658650,
+    "duration": 95998,
+    "left": {
+      "bet_amount": 3074910,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 13,
+      "name": "Gogan",
+      "normal_bettors": 33,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 904465,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Blanka 0d",
+      "normal_bettors": 15,
+      "win_streak": -4
+    },
+    "sum": 142597450,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 18737
+    },
+    "date": 1797377862852,
+    "duration": 144002,
+    "left": {
+      "bet_amount": 1685430,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 12,
+      "name": "Butthead",
+      "normal_bettors": 30,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 841172,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Yuri_shiranui",
+      "normal_bettors": 18,
+      "win_streak": -1
+    },
+    "sum": 142608660,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1797378063060,
+    "duration": 144011,
+    "left": {
+      "bet_amount": 3086801,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 9,
+      "name": "Ryo EX3",
+      "normal_bettors": 21,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1590094,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 8,
+      "name": "Nostalgia critic",
+      "normal_bettors": 25,
+      "win_streak": 1
+    },
+    "sum": 142589923,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1797378195253,
+    "duration": 72202,
+    "left": {
+      "bet_amount": 693480,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 5,
+      "name": "Michael max",
+      "normal_bettors": 17,
+      "win_streak": -14
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 6680224,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 10,
+      "name": "Saito",
+      "normal_bettors": 28,
+      "win_streak": -1
+    },
+    "sum": 142589924,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
