@@ -1043146,5 +1043146,86 @@
     "sum": 10036,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 15644
+    },
+    "date": 1797302049062,
+    "duration": 126002,
+    "left": {
+      "bet_amount": 647097,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 21,
+      "name": "Jinx",
+      "normal_bettors": 29,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 96071,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Mimic",
+      "normal_bettors": 24,
+      "win_streak": 1
+    },
+    "sum": 15644,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 17912
+    },
+    "date": 1797302289258,
+    "duration": 180138,
+    "left": {
+      "bet_amount": 545136,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 18,
+      "name": "Anny hamilton",
+      "normal_bettors": 36,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 142526,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Lf2 - davis",
+      "normal_bettors": 19,
+      "win_streak": 1
+    },
+    "sum": 17912,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 22447
+    },
+    "date": 1797302489451,
+    "duration": 140199,
+    "left": {
+      "bet_amount": 655238,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 16,
+      "name": "Homura EX",
+      "normal_bettors": 35,
+      "win_streak": 5
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 86744,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Mvc2 iceman",
+      "normal_bettors": 24,
+      "win_streak": 1
+    },
+    "sum": 22447,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
