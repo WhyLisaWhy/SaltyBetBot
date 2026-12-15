@@ -1051327,5 +1051327,113 @@
     "sum": 142135420,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 34706
+    },
+    "date": 1797362388652,
+    "duration": 166000,
+    "left": {
+      "bet_amount": 1974443,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 11,
+      "name": "Ruili kong",
+      "normal_bettors": 31,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 762610,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 5,
+      "name": "Suneo",
+      "normal_bettors": 13,
+      "win_streak": -6
+    },
+    "sum": 142265209,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 6723
+    },
+    "date": 1797362564852,
+    "duration": 120202,
+    "left": {
+      "bet_amount": 1971586,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 9,
+      "name": "Drizzt do'urden",
+      "normal_bettors": 21,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1068191,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 7,
+      "name": "Suiseiseki",
+      "normal_bettors": 22,
+      "win_streak": 5
+    },
+    "sum": 142351154,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 4256
+    },
+    "date": 1797362789048,
+    "duration": 170196,
+    "left": {
+      "bet_amount": 1319199,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 11,
+      "name": "Mimizuku_professor",
+      "normal_bettors": 23,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1052095,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "K.goemon",
+      "normal_bettors": 20,
+      "win_streak": -3
+    },
+    "sum": 142344431,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 5766
+    },
+    "date": 1797362929255,
+    "duration": 90203,
+    "left": {
+      "bet_amount": 1328846,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 8,
+      "name": "Rawr",
+      "normal_bettors": 22,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1353843,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 8,
+      "name": "Dr. weil",
+      "normal_bettors": 22,
+      "win_streak": -3
+    },
+    "sum": 142347815,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
