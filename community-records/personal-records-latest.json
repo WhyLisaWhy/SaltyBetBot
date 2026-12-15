@@ -1045441,5 +1045441,140 @@
     "sum": 141014213,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1797321874651,
+    "duration": 126002,
+    "left": {
+      "bet_amount": 1021690,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Seinosuke",
+      "normal_bettors": 14,
+      "win_streak": 0
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4832016,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 11,
+      "name": "O. warrior",
+      "normal_bettors": 31,
+      "win_streak": 2
+    },
+    "sum": 141038893,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 19844
+    },
+    "date": 1797322020854,
+    "duration": 86194,
+    "left": {
+      "bet_amount": 1650285,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Guarborg",
+      "normal_bettors": 19,
+      "win_streak": 4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4423680,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 10,
+      "name": "Sekiponki",
+      "normal_bettors": 26,
+      "win_streak": 2
+    },
+    "sum": 141038892,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 41510
+    },
+    "date": 1797322171050,
+    "duration": 90197,
+    "left": {
+      "bet_amount": 2671452,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 11,
+      "name": "Alicephia",
+      "normal_bettors": 27,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 604805,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Ohga",
+      "normal_bettors": 13,
+      "win_streak": -1
+    },
+    "sum": 141019048,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 19806
+    },
+    "date": 1797322345049,
+    "duration": 114001,
+    "left": {
+      "bet_amount": 1162271,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Akagi shigeru",
+      "normal_bettors": 13,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1333384,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 10,
+      "name": "Storm_cota",
+      "normal_bettors": 32,
+      "win_streak": 1
+    },
+    "sum": 141028302,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1797322535249,
+    "duration": 134200,
+    "left": {
+      "bet_amount": 1186385,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 6,
+      "name": "Koichi",
+      "normal_bettors": 26,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 11077809,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 11,
+      "name": "Daphne",
+      "normal_bettors": 19,
+      "win_streak": -7
+    },
+    "sum": 141008496,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
