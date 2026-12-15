@@ -1049302,5 +1049302,113 @@
     "sum": 200228,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 37543
+    },
+    "date": 1797348672067,
+    "duration": 236216,
+    "left": {
+      "bet_amount": 413861,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 10,
+      "name": "Slamdunk",
+      "normal_bettors": 30,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 149490,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Atsuko tomohara",
+      "normal_bettors": 26,
+      "win_streak": 5
+    },
+    "sum": 150171,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 40651
+    },
+    "date": 1797348878051,
+    "duration": 146005,
+    "left": {
+      "bet_amount": 451590,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 10,
+      "name": "Prinny",
+      "normal_bettors": 31,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 258321,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 11,
+      "name": "Shion EX3",
+      "normal_bettors": 25,
+      "win_streak": 1
+    },
+    "sum": 162604,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 45985
+    },
+    "date": 1797349138452,
+    "duration": 200200,
+    "left": {
+      "bet_amount": 294781,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 12,
+      "name": "Steel",
+      "normal_bettors": 22,
+      "win_streak": 5
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 356770,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 13,
+      "name": "Fefnir",
+      "normal_bettors": 34,
+      "win_streak": 6
+    },
+    "sum": 183938,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 54399
+    },
+    "date": 1797349268452,
+    "duration": 70003,
+    "left": {
+      "bet_amount": 419563,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 12,
+      "name": "Slamdunk",
+      "normal_bettors": 32,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 236012,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 11,
+      "name": "Prinny",
+      "normal_bettors": 21,
+      "win_streak": 4
+    },
+    "sum": 217595,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
