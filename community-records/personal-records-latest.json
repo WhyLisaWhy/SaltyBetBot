@@ -1052461,5 +1052461,59 @@
     "sum": 1550,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1797371327851,
+    "duration": 150198,
+    "left": {
+      "bet_amount": 369860,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Jean valjean",
+      "normal_bettors": 22,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 736767,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 16,
+      "name": "Demigod meep140",
+      "normal_bettors": 38,
+      "win_streak": 2
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 2327
+    },
+    "date": 1797371708053,
+    "duration": 320200,
+    "left": {
+      "bet_amount": 1023175,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 14,
+      "name": "Kinopio EX",
+      "normal_bettors": 38,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 221856,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 13,
+      "name": "Akira",
+      "normal_bettors": 20,
+      "win_streak": 2
+    },
+    "sum": 2327,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
