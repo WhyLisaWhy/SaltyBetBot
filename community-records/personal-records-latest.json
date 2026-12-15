@@ -1049221,5 +1049221,86 @@
     "sum": 19164,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 24887
+    },
+    "date": 1797347941453,
+    "duration": 186203,
+    "left": {
+      "bet_amount": 157421,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Clark steel",
+      "normal_bettors": 34,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 316326,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 9,
+      "name": "Shion EX3",
+      "normal_bettors": 25,
+      "win_streak": -1
+    },
+    "sum": 24887,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 36369
+    },
+    "date": 1797348205652,
+    "duration": 204195,
+    "left": {
+      "bet_amount": 70641,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Steel",
+      "normal_bettors": 18,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 482128,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 12,
+      "name": "Eharu EX3",
+      "normal_bettors": 37,
+      "win_streak": 3
+    },
+    "sum": 36369,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 50057
+    },
+    "date": 1797348375859,
+    "duration": 110208,
+    "left": {
+      "bet_amount": 218193,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Fefnir",
+      "normal_bettors": 19,
+      "win_streak": 5
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 255051,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 9,
+      "name": "Rila estancia",
+      "normal_bettors": 35,
+      "win_streak": 9
+    },
+    "sum": 200228,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
