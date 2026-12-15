@@ -1047061,5 +1047061,113 @@
     "sum": 141045900,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1797333467851,
+    "duration": 86000,
+    "left": {
+      "bet_amount": 540527,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 3,
+      "name": "Luke",
+      "normal_bettors": 9,
+      "win_streak": 0
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 6127211,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 11,
+      "name": "Tron Bonne MVC2",
+      "normal_bettors": 30,
+      "win_streak": 1
+    },
+    "sum": 141063081,
+    "tier": "P",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 4545
+    },
+    "date": 1797333818252,
+    "duration": 53991,
+    "left": {
+      "bet_amount": 1624841,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 9,
+      "name": "Enoch",
+      "normal_bettors": 25,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 672052,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Chloe heartfield",
+      "normal_bettors": 17,
+      "win_streak": 3
+    },
+    "sum": 141063080,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 21481
+    },
+    "date": 1797333968452,
+    "duration": 90168,
+    "left": {
+      "bet_amount": 901635,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Kim hoon EX",
+      "normal_bettors": 13,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1081841,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 8,
+      "name": "Sanada kojiroh",
+      "normal_bettors": 22,
+      "win_streak": 4
+    },
+    "sum": 141064955,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 13470
+    },
+    "date": 1797334108450,
+    "duration": 79998,
+    "left": {
+      "bet_amount": 340176,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 1,
+      "name": "Omega rugal 95",
+      "normal_bettors": 12,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3126527,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 12,
+      "name": "Narukana EX3",
+      "normal_bettors": 26,
+      "win_streak": 4
+    },
+    "sum": 141082510,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
