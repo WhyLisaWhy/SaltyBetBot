@@ -1046332,5 +1046332,59 @@
     "sum": 13250,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1797328023645,
+    "duration": 111925,
+    "left": {
+      "bet_amount": 114961,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Tokinomiya kamui EX3",
+      "normal_bettors": 12,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 848830,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 19,
+      "name": "Ryugen",
+      "normal_bettors": 41,
+      "win_streak": 7
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1760
+    },
+    "date": 1797328337653,
+    "duration": 258002,
+    "left": {
+      "bet_amount": 133948,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Boa hancock",
+      "normal_bettors": 19,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 684668,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 17,
+      "name": "Ryugen",
+      "normal_bettors": 29,
+      "win_streak": 7
+    },
+    "sum": 1760,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
