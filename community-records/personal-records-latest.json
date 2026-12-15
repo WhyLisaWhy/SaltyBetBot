@@ -1042795,5 +1042795,113 @@
     "sum": 141145889,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 32011
+    },
+    "date": 1797299338850,
+    "duration": 83973,
+    "left": {
+      "bet_amount": 893943,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 5,
+      "name": "Eirin rp",
+      "normal_bettors": 28,
+      "win_streak": 4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1363543,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 10,
+      "name": "New kakyoin",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "sum": 141149972,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 11883
+    },
+    "date": 1797299515052,
+    "duration": 116000,
+    "left": {
+      "bet_amount": 5657284,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 18,
+      "name": "Super metroid",
+      "normal_bettors": 32,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 555888,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Borer",
+      "normal_bettors": 15,
+      "win_streak": -3
+    },
+    "sum": 141117961,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 17293
+    },
+    "date": 1797299695252,
+    "duration": 120203,
+    "left": {
+      "bet_amount": 2378961,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 14,
+      "name": "Real general",
+      "normal_bettors": 29,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 442248,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Final bison",
+      "normal_bettors": 12,
+      "win_streak": -4
+    },
+    "sum": 141119127,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 14534
+    },
+    "date": 1797299809253,
+    "duration": 53988,
+    "left": {
+      "bet_amount": 627290,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Gonbe",
+      "normal_bettors": 10,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4024131,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 12,
+      "name": "Hover",
+      "normal_bettors": 36,
+      "win_streak": 6
+    },
+    "sum": 141122319,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
