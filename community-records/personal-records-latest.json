@@ -1045954,5 +1045954,140 @@
     "sum": 140993034,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 23773
+    },
+    "date": 1797325174850,
+    "duration": 75605,
+    "left": {
+      "bet_amount": 2784362,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 13,
+      "name": "Sasquatch 71113",
+      "normal_bettors": 33,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 792132,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Wanda",
+      "normal_bettors": 12,
+      "win_streak": -3
+    },
+    "sum": 140976654,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1797325625651,
+    "duration": 180001,
+    "left": {
+      "bet_amount": 115366,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 12,
+      "name": "Default mugen character",
+      "normal_bettors": 30,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 76827,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 8,
+      "name": "Vebel",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 3832
+    },
+    "date": 1797325801854,
+    "duration": 116004,
+    "left": {
+      "bet_amount": 80202,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Archetype sun",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 178034,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 11,
+      "name": "K-core",
+      "normal_bettors": 35,
+      "win_streak": 8
+    },
+    "sum": 3832,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1797325956048,
+    "duration": 94195,
+    "left": {
+      "bet_amount": 121862,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Soushihan k.s.k 12p color",
+      "normal_bettors": 10,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 264051,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 16,
+      "name": "Skolldir",
+      "normal_bettors": 39,
+      "win_streak": -1
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797326152052,
+    "duration": 136001,
+    "left": {
+      "bet_amount": 254677,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 13,
+      "name": "Mictlan",
+      "normal_bettors": 34,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 218455,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Boa hancock",
+      "normal_bettors": 21,
+      "win_streak": -4
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
