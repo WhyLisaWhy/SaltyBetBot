@@ -1051732,5 +1051732,113 @@
     "sum": 142416740,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 470
+    },
+    "date": 1797365008853,
+    "duration": 206167,
+    "left": {
+      "bet_amount": 802703,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 6,
+      "name": "Akane satomura",
+      "normal_bettors": 9,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1132399,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 9,
+      "name": "Ryu A",
+      "normal_bettors": 34,
+      "win_streak": 0
+    },
+    "sum": 142429685,
+    "tier": "P",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1274
+    },
+    "date": 1797365243053,
+    "duration": 174203,
+    "left": {
+      "bet_amount": 1584831,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 8,
+      "name": "Foxy roxy",
+      "normal_bettors": 29,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1708158,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 9,
+      "name": "Mickey rogers aof1",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "sum": 142430019,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 15043
+    },
+    "date": 1797365413048,
+    "duration": 113995,
+    "left": {
+      "bet_amount": 3124189,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 12,
+      "name": "New rubber soul",
+      "normal_bettors": 34,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 635525,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Jet-stingray",
+      "normal_bettors": 14,
+      "win_streak": -1
+    },
+    "sum": 142428745,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 32120
+    },
+    "date": 1797365679251,
+    "duration": 209998,
+    "left": {
+      "bet_amount": 555162,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Setsuna hsr",
+      "normal_bettors": 12,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2330821,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 13,
+      "name": "Kikyo_ex",
+      "normal_bettors": 32,
+      "win_streak": 5
+    },
+    "sum": 142431791,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
