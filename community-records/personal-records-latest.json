@@ -1049140,5 +1049140,86 @@
     "sum": 5087,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 10697
+    },
+    "date": 1797347144850,
+    "duration": 120197,
+    "left": {
+      "bet_amount": 110414,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Goddman batman",
+      "normal_bettors": 21,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 271220,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 13,
+      "name": "Slamdunk",
+      "normal_bettors": 36,
+      "win_streak": 1
+    },
+    "sum": 10697,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 14887
+    },
+    "date": 1797347348900,
+    "duration": 150042,
+    "left": {
+      "bet_amount": 97955,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Paul phoenix",
+      "normal_bettors": 20,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 326141,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 13,
+      "name": "Atsuko tomohara",
+      "normal_bettors": 32,
+      "win_streak": 4
+    },
+    "sum": 14887,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 19164
+    },
+    "date": 1797347695249,
+    "duration": 284199,
+    "left": {
+      "bet_amount": 112678,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Shocker",
+      "normal_bettors": 22,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 358160,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 12,
+      "name": "Prinny",
+      "normal_bettors": 33,
+      "win_streak": 2
+    },
+    "sum": 19164,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
