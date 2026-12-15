@@ -1049410,5 +1049410,86 @@
     "sum": 217595,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 61171
+    },
+    "date": 1797349586251,
+    "duration": 263807,
+    "left": {
+      "bet_amount": 453035,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 18,
+      "name": "Fefnir",
+      "normal_bettors": 29,
+      "win_streak": 7
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 385670,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Slamdunk",
+      "normal_bettors": 24,
+      "win_streak": 3
+    },
+    "sum": 244684,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1797350325252,
+    "duration": 80003,
+    "left": {
+      "bet_amount": 2718216,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 10,
+      "name": "Giant gunter",
+      "normal_bettors": 31,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 561232,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Whispy woods",
+      "normal_bettors": 14,
+      "win_streak": -4
+    },
+    "sum": 142040931,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1739
+    },
+    "date": 1797350495448,
+    "duration": 106191,
+    "left": {
+      "bet_amount": 895989,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Lucia",
+      "normal_bettors": 20,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2281293,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 10,
+      "name": "Ravange",
+      "normal_bettors": 25,
+      "win_streak": 6
+    },
+    "sum": 142040930,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
