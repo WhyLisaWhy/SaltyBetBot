@@ -1052623,5 +1052623,113 @@
     "sum": 142555595,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 25786
+    },
+    "date": 1797373291253,
+    "duration": 156002,
+    "left": {
+      "bet_amount": 2275941,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 11,
+      "name": "Miyako(coh)",
+      "normal_bettors": 26,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 834273,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Paprika",
+      "normal_bettors": 17,
+      "win_streak": -2
+    },
+    "sum": 142558272,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 5884
+    },
+    "date": 1797373431452,
+    "duration": 80001,
+    "left": {
+      "bet_amount": 1569671,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 11,
+      "name": "Gideon",
+      "normal_bettors": 24,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1001493,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Jade umk3",
+      "normal_bettors": 19,
+      "win_streak": -2
+    },
+    "sum": 142626509,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 3374
+    },
+    "date": 1797373601460,
+    "duration": 110009,
+    "left": {
+      "bet_amount": 5876881,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 12,
+      "name": "Small Ryu",
+      "normal_bettors": 30,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 603408,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 8,
+      "name": "Aokiji kuzan",
+      "normal_bettors": 13,
+      "win_streak": -4
+    },
+    "sum": 142635678,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 8564
+    },
+    "date": 1797373791652,
+    "duration": 124006,
+    "left": {
+      "bet_amount": 372644,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Abare bishamon",
+      "normal_bettors": 9,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3451109,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 13,
+      "name": "Jivai",
+      "normal_bettors": 33,
+      "win_streak": 1
+    },
+    "sum": 142636025,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
