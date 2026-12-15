@@ -1047763,5 +1047763,113 @@
     "sum": 141019806,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 17416
+    },
+    "date": 1797337955451,
+    "duration": 119997,
+    "left": {
+      "bet_amount": 567360,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 2,
+      "name": "Kanae",
+      "normal_bettors": 13,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2353891,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 14,
+      "name": "Rockman",
+      "normal_bettors": 30,
+      "win_streak": 4
+    },
+    "sum": 141012697,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 17180
+    },
+    "date": 1797338145652,
+    "duration": 135999,
+    "left": {
+      "bet_amount": 1808223,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 8,
+      "name": "Kaede ngbc",
+      "normal_bettors": 29,
+      "win_streak": 5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 713352,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Elle",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "sum": 141016864,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 21343
+    },
+    "date": 1797338556068,
+    "duration": 156216,
+    "left": {
+      "bet_amount": 1138012,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 6,
+      "name": "Kazama sogetsu EX3",
+      "normal_bettors": 17,
+      "win_streak": -5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 978336,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 7,
+      "name": "Kusanagi xiii",
+      "normal_bettors": 21,
+      "win_streak": 1
+    },
+    "sum": 140965848,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1797338694050,
+    "duration": 77998,
+    "left": {
+      "bet_amount": 306115,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 2,
+      "name": "Poison",
+      "normal_bettors": 10,
+      "win_streak": -14
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 6816124,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 11,
+      "name": "Zangeese EX2",
+      "normal_bettors": 32,
+      "win_streak": -2
+    },
+    "sum": 140944505,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
