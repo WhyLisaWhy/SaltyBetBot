@@ -1044064,5 +1044064,113 @@
     "sum": 141041070,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 20772
+    },
+    "date": 1797312985653,
+    "duration": 130185,
+    "left": {
+      "bet_amount": 4028448,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 12,
+      "name": "Bubbles DG",
+      "normal_bettors": 25,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1350826,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 9,
+      "name": "Rugal bernstein (cvs)-kofm",
+      "normal_bettors": 22,
+      "win_streak": -2
+    },
+    "sum": 141193870,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 10439
+    },
+    "date": 1797313175878,
+    "duration": 130227,
+    "left": {
+      "bet_amount": 822015,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Hyo amano",
+      "normal_bettors": 15,
+      "win_streak": -5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2679407,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 9,
+      "name": "Queen of heart",
+      "normal_bettors": 38,
+      "win_streak": -3
+    },
+    "sum": 141173098,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 41348
+    },
+    "date": 1797313355853,
+    "duration": 114002,
+    "left": {
+      "bet_amount": 3058903,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 10,
+      "name": "Ako tamaki",
+      "normal_bettors": 36,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 902738,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Aegis",
+      "normal_bettors": 14,
+      "win_streak": -1
+    },
+    "sum": 141162659,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 29743
+    },
+    "date": 1797313482048,
+    "duration": 65957,
+    "left": {
+      "bet_amount": 1078412,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 7,
+      "name": "Ohga",
+      "normal_bettors": 21,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1351532,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 8,
+      "name": "Saggot v2",
+      "normal_bettors": 24,
+      "win_streak": 3
+    },
+    "sum": 141174699,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
