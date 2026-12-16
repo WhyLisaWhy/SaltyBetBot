@@ -1064825,5 +1064825,86 @@
     "sum": 8938,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 10152
+    },
+    "date": 1797460513847,
+    "duration": 144202,
+    "left": {
+      "bet_amount": 580994,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 19,
+      "name": "Gonzales",
+      "normal_bettors": 38,
+      "win_streak": 7
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 114040,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Admiral fujitora",
+      "normal_bettors": 27,
+      "win_streak": 3
+    },
+    "sum": 10152,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 12111
+    },
+    "date": 1797460750049,
+    "duration": 170195,
+    "left": {
+      "bet_amount": 672509,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 20,
+      "name": "Ultron is",
+      "normal_bettors": 41,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 121640,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Negativezero",
+      "normal_bettors": 26,
+      "win_streak": 2
+    },
+    "sum": 12111,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 55203
+    },
+    "date": 1797461045652,
+    "duration": 235602,
+    "left": {
+      "bet_amount": 791010,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 30,
+      "name": "Gonzales",
+      "normal_bettors": 45,
+      "win_streak": 8
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 256278,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Negativezero",
+      "normal_bettors": 24,
+      "win_streak": 2
+    },
+    "sum": 73006,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
