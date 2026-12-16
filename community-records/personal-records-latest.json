@@ -1058750,5 +1058750,32 @@
     "sum": 11181,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797418786651,
+    "duration": 159802,
+    "left": {
+      "bet_amount": 738553,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 10,
+      "name": "Donald mcdonald",
+      "normal_bettors": 27,
+      "win_streak": 7
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 345361,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 10,
+      "name": "Vice-kofm",
+      "normal_bettors": 24,
+      "win_streak": 2
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
