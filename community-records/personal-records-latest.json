@@ -1058588,5 +1058588,86 @@
     "sum": 2626,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 3246
+    },
+    "date": 1797417435850,
+    "duration": 250201,
+    "left": {
+      "bet_amount": 444360,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 9,
+      "name": "Donald mcdonald",
+      "normal_bettors": 32,
+      "win_streak": 5
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 105786,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Gaia EX3",
+      "normal_bettors": 18,
+      "win_streak": 4
+    },
+    "sum": 3246,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 4014
+    },
+    "date": 1797417712052,
+    "duration": 216168,
+    "left": {
+      "bet_amount": 152199,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Eagle",
+      "normal_bettors": 21,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 390496,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 8,
+      "name": "Houoh",
+      "normal_bettors": 30,
+      "win_streak": 1
+    },
+    "sum": 4014,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 5563
+    },
+    "date": 1797417876249,
+    "duration": 104195,
+    "left": {
+      "bet_amount": 338253,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 11,
+      "name": "Vice-kofm",
+      "normal_bettors": 31,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 88926,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Goku mythos",
+      "normal_bettors": 20,
+      "win_streak": 3
+    },
+    "sum": 5563,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
