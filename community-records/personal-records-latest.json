@@ -1055620,5 +1055620,32 @@
     "sum": 1550,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 2015
+    },
+    "date": 1797393599094,
+    "duration": 166043,
+    "left": {
+      "bet_amount": 160747,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Destoroyah ex",
+      "normal_bettors": 17,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 1074708,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 25,
+      "name": "The owner of eden",
+      "normal_bettors": 45,
+      "win_streak": 8
+    },
+    "sum": 2015,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
