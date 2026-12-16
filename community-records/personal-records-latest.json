@@ -1061828,5 +1061828,86 @@
     "sum": 4646,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 2685
+    },
+    "date": 1797440988447,
+    "duration": 69994,
+    "left": {
+      "bet_amount": 627476,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 2,
+      "name": "Raymoo",
+      "normal_bettors": 11,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2448642,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 12,
+      "name": "Rugal b. EX",
+      "normal_bettors": 40,
+      "win_streak": 3
+    },
+    "sum": 143428847,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 6520
+    },
+    "date": 1797441098671,
+    "duration": 50221,
+    "left": {
+      "bet_amount": 1148393,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Footee",
+      "normal_bettors": 18,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1797790,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 9,
+      "name": "Wangchang EX",
+      "normal_bettors": 33,
+      "win_streak": 3
+    },
+    "sum": 143429535,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 29908
+    },
+    "date": 1797441252656,
+    "duration": 94006,
+    "left": {
+      "bet_amount": 1003698,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 5,
+      "name": "Tomoka minato",
+      "normal_bettors": 22,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1363767,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 8,
+      "name": "Orochi-takashi",
+      "normal_bettors": 23,
+      "win_streak": -1
+    },
+    "sum": 143433685,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
