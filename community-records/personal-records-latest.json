@@ -1061774,5 +1061774,59 @@
     "sum": 3959,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797439881653,
+    "duration": 166200,
+    "left": {
+      "bet_amount": 175598,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 9,
+      "name": "Rutee",
+      "normal_bettors": 28,
+      "win_streak": 10
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 353786,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 12,
+      "name": "Albert wesker ex",
+      "normal_bettors": 29,
+      "win_streak": 4
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 4646
+    },
+    "date": 1797440129488,
+    "duration": 183834,
+    "left": {
+      "bet_amount": 274925,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Kamen rider accel",
+      "normal_bettors": 21,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 427851,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 9,
+      "name": "Rutee",
+      "normal_bettors": 38,
+      "win_streak": 10
+    },
+    "sum": 4646,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
