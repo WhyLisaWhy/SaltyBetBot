@@ -1064069,5 +1064069,113 @@
     "sum": 143415883,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1797454965452,
+    "duration": 150199,
+    "left": {
+      "bet_amount": 1352325,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 7,
+      "name": "Majin vegeta z2",
+      "normal_bettors": 37,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 5516277,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Sanosuke",
+      "normal_bettors": 18,
+      "win_streak": 0
+    },
+    "sum": 143494151,
+    "tier": "P",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 17767
+    },
+    "date": 1797455251656,
+    "duration": 226205,
+    "left": {
+      "bet_amount": 836237,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 6,
+      "name": "Arrange_shiori",
+      "normal_bettors": 24,
+      "win_streak": 4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3916988,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 8,
+      "name": "Chargeman len",
+      "normal_bettors": 24,
+      "win_streak": 1
+    },
+    "sum": 143494150,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 13051
+    },
+    "date": 1797455395651,
+    "duration": 90001,
+    "left": {
+      "bet_amount": 794347,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Myon gitsune",
+      "normal_bettors": 17,
+      "win_streak": -8
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2040594,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 9,
+      "name": "Hi_guma",
+      "normal_bettors": 37,
+      "win_streak": 3
+    },
+    "sum": 143497926,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 29439
+    },
+    "date": 1797455585851,
+    "duration": 129998,
+    "left": {
+      "bet_amount": 795877,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 7,
+      "name": "Pairon",
+      "normal_bettors": 23,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 967895,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 5,
+      "name": "Pandon fe",
+      "normal_bettors": 23,
+      "win_streak": -1
+    },
+    "sum": 143484875,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
