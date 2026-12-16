@@ -1060775,5 +1060775,140 @@
     "sum": 143185041,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1797432459664,
+    "duration": 100011,
+    "left": {
+      "bet_amount": 815701,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Sonson",
+      "normal_bettors": 13,
+      "win_streak": -5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1459475,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 8,
+      "name": "Asahina mikuru EX",
+      "normal_bettors": 31,
+      "win_streak": 6
+    },
+    "sum": 143191286,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 27837
+    },
+    "date": 1797432633849,
+    "duration": 114198,
+    "left": {
+      "bet_amount": 1951451,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 9,
+      "name": "Tuna",
+      "normal_bettors": 20,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 918298,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Fio!",
+      "normal_bettors": 23,
+      "win_streak": 2
+    },
+    "sum": 143191285,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 15414
+    },
+    "date": 1797432796055,
+    "duration": 106201,
+    "left": {
+      "bet_amount": 1002333,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Yuen-joe",
+      "normal_bettors": 15,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1046729,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 7,
+      "name": "Plastic man ex",
+      "normal_bettors": 27,
+      "win_streak": 1
+    },
+    "sum": 143163448,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 39771
+    },
+    "date": 1797432980049,
+    "duration": 123996,
+    "left": {
+      "bet_amount": 744595,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Waha+",
+      "normal_bettors": 11,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1301568,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 8,
+      "name": "Umvc onix",
+      "normal_bettors": 33,
+      "win_streak": -1
+    },
+    "sum": 143177995,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 10731
+    },
+    "date": 1797433126251,
+    "duration": 86001,
+    "left": {
+      "bet_amount": 1405074,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 9,
+      "name": "Blue blood",
+      "normal_bettors": 30,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1201447,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Deoxys",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "sum": 143243991,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
