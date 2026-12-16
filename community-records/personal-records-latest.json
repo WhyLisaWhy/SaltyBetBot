@@ -1058131,5 +1058131,86 @@
     "sum": 143017429,
     "tier": "X",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 33438
+    },
+    "date": 1797413789054,
+    "duration": 94004,
+    "left": {
+      "bet_amount": 1170728,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 8,
+      "name": "Zen&rei",
+      "normal_bettors": 17,
+      "win_streak": -11
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 668414,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 5,
+      "name": "Kirigamine kiriko",
+      "normal_bettors": 24,
+      "win_streak": -1
+    },
+    "sum": 143010576,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 2721
+    },
+    "date": 1797414001259,
+    "duration": 146207,
+    "left": {
+      "bet_amount": 689273,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 4,
+      "name": "Bruno bucciarati",
+      "normal_bettors": 15,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 996574,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 7,
+      "name": "Alucard RAI",
+      "normal_bettors": 22,
+      "win_streak": 6
+    },
+    "sum": 142977138,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 3535
+    },
+    "date": 1797414141253,
+    "duration": 86001,
+    "left": {
+      "bet_amount": 6826072,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 11,
+      "name": "Gonzales s-r",
+      "normal_bettors": 28,
+      "win_streak": 17
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 384152,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 2,
+      "name": "Mysty_monkstyle",
+      "normal_bettors": 10,
+      "win_streak": -1
+    },
+    "sum": 142981057,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
