@@ -1056754,5 +1056754,113 @@
     "sum": 142739761,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 34648
+    },
+    "date": 1797404759855,
+    "duration": 144003,
+    "left": {
+      "bet_amount": 3087740,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 11,
+      "name": "Maverick hunter zero",
+      "normal_bettors": 37,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 660258,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Ron max",
+      "normal_bettors": 13,
+      "win_streak": -1
+    },
+    "sum": 142724342,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 25383
+    },
+    "date": 1797404970050,
+    "duration": 143999,
+    "left": {
+      "bet_amount": 586086,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Eni blackdragon",
+      "normal_bettors": 15,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2385575,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 10,
+      "name": "Destiny.dio",
+      "normal_bettors": 30,
+      "win_streak": 6
+    },
+    "sum": 142731669,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 8263
+    },
+    "date": 1797405156252,
+    "duration": 124199,
+    "left": {
+      "bet_amount": 2458799,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 10,
+      "name": "Jonathan crane",
+      "normal_bettors": 38,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 487185,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 3,
+      "name": "Ron max",
+      "normal_bettors": 10,
+      "win_streak": -2
+    },
+    "sum": 142737840,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 18209
+    },
+    "date": 1797405362453,
+    "duration": 146201,
+    "left": {
+      "bet_amount": 954109,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 7,
+      "name": "Nonon jakuzure",
+      "normal_bettors": 21,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1103074,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 7,
+      "name": "Enuma elish",
+      "normal_bettors": 24,
+      "win_streak": 1
+    },
+    "sum": 142739472,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
