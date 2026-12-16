@@ -1059506,5 +1059506,113 @@
     "sum": 142941845,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 4282
+    },
+    "date": 1797424481458,
+    "duration": 99967,
+    "left": {
+      "bet_amount": 7564188,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 10,
+      "name": "Rugal EX3",
+      "normal_bettors": 36,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 535808,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 3,
+      "name": "Damian shade",
+      "normal_bettors": 10,
+      "win_streak": -13
+    },
+    "sum": 142944216,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 16883
+    },
+    "date": 1797424607664,
+    "duration": 66212,
+    "left": {
+      "bet_amount": 389437,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 2,
+      "name": "Psylocke EX2",
+      "normal_bettors": 17,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2295142,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 11,
+      "name": "Rouwe EX3",
+      "normal_bettors": 26,
+      "win_streak": -3
+    },
+    "sum": 142944520,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 18266
+    },
+    "date": 1797424751650,
+    "duration": 83955,
+    "left": {
+      "bet_amount": 2814754,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 10,
+      "name": "Oyashiro_chie",
+      "normal_bettors": 32,
+      "win_streak": 16
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 762715,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Rapterrometh",
+      "normal_bettors": 14,
+      "win_streak": 1
+    },
+    "sum": 143039886,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 12956
+    },
+    "date": 1797424927851,
+    "duration": 106199,
+    "left": {
+      "bet_amount": 1403596,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 5,
+      "name": "Dormammu-r",
+      "normal_bettors": 28,
+      "win_streak": 4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 956399,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Kanji tatsumi",
+      "normal_bettors": 13,
+      "win_streak": 3
+    },
+    "sum": 143105719,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
