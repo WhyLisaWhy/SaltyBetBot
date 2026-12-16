@@ -1054729,5 +1054729,113 @@
     "sum": 142626591,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 20435
+    },
+    "date": 1797386577653,
+    "duration": 166003,
+    "left": {
+      "bet_amount": 819002,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 9,
+      "name": "Genocide sans",
+      "normal_bettors": 25,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1371708,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "R-akatsuki",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "sum": 142660558,
+    "tier": "X",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 17929
+    },
+    "date": 1797386771851,
+    "duration": 134200,
+    "left": {
+      "bet_amount": 1218141,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 9,
+      "name": "Regin",
+      "normal_bettors": 23,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1450406,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 8,
+      "name": "Akiha tohno EX",
+      "normal_bettors": 22,
+      "win_streak": -1
+    },
+    "sum": 142693951,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 7614
+    },
+    "date": 1797386928047,
+    "duration": 96198,
+    "left": {
+      "bet_amount": 801097,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 6,
+      "name": "Buttercup DG",
+      "normal_bettors": 19,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1521570,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 9,
+      "name": "Azrael cpex",
+      "normal_bettors": 26,
+      "win_streak": -1
+    },
+    "sum": 142676022,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 28305
+    },
+    "date": 1797387172252,
+    "duration": 190193,
+    "left": {
+      "bet_amount": 2071292,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 10,
+      "name": "Majin vegeta EX3",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2280345,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 9,
+      "name": "Gran torino",
+      "normal_bettors": 34,
+      "win_streak": 1
+    },
+    "sum": 142680011,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
