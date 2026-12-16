@@ -1059911,5 +1059911,113 @@
     "sum": 143058726,
     "tier": "P",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 29937
+    },
+    "date": 1797427161656,
+    "duration": 86203,
+    "left": {
+      "bet_amount": 2433368,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 8,
+      "name": "Jenny",
+      "normal_bettors": 17,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1015344,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 5,
+      "name": "Azrael",
+      "normal_bettors": 25,
+      "win_streak": -1
+    },
+    "sum": 143059288,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 26730
+    },
+    "date": 1797427361652,
+    "duration": 145994,
+    "left": {
+      "bet_amount": 910980,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 1,
+      "name": "Lyzer",
+      "normal_bettors": 17,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2243469,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 13,
+      "name": "Satoko",
+      "normal_bettors": 32,
+      "win_streak": -1
+    },
+    "sum": 143029351,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 23643
+    },
+    "date": 1797427521849,
+    "duration": 99999,
+    "left": {
+      "bet_amount": 447089,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Ryougi_shiki",
+      "normal_bettors": 10,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2136463,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 9,
+      "name": "Eins EX6",
+      "normal_bettors": 33,
+      "win_streak": -2
+    },
+    "sum": 143040078,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 31426
+    },
+    "date": 1797427742050,
+    "duration": 166193,
+    "left": {
+      "bet_amount": 1600799,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Spider girl",
+      "normal_bettors": 21,
+      "win_streak": -8
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 599769,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 7,
+      "name": "Merkava",
+      "normal_bettors": 21,
+      "win_streak": -2
+    },
+    "sum": 143044972,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
