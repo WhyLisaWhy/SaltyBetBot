@@ -1054432,5 +1054432,113 @@
     "sum": 142659017,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 21883
+    },
+    "date": 1797384804251,
+    "duration": 130002,
+    "left": {
+      "bet_amount": 1187788,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 10,
+      "name": "Hitosyura ex",
+      "normal_bettors": 23,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1504580,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Joker_tohno",
+      "normal_bettors": 22,
+      "win_streak": -1
+    },
+    "sum": 142662256,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 21730
+    },
+    "date": 1797384950449,
+    "duration": 92197,
+    "left": {
+      "bet_amount": 830056,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 7,
+      "name": "Yui_kutuna EX",
+      "normal_bettors": 19,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1210327,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 9,
+      "name": "Yuri lowell",
+      "normal_bettors": 29,
+      "win_streak": 1
+    },
+    "sum": 142640373,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 28072
+    },
+    "date": 1797385124452,
+    "duration": 113999,
+    "left": {
+      "bet_amount": 1702589,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 12,
+      "name": "Lilica felchenerow",
+      "normal_bettors": 31,
+      "win_streak": 9
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1178092,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Kagami EX3",
+      "normal_bettors": 16,
+      "win_streak": -2
+    },
+    "sum": 142618643,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 24159
+    },
+    "date": 1797385260651,
+    "duration": 75991,
+    "left": {
+      "bet_amount": 1332191,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 6,
+      "name": "Milla basset",
+      "normal_bettors": 26,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 861801,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 8,
+      "name": "Undyne the undying",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "sum": 142637753,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
