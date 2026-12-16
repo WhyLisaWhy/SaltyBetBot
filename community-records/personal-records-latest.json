@@ -1056484,5 +1056484,113 @@
     "sum": 142761635,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 20773
+    },
+    "date": 1797402902451,
+    "duration": 84000,
+    "left": {
+      "bet_amount": 3228655,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 9,
+      "name": "Masked_dedede",
+      "normal_bettors": 36,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 735887,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Prinny asagi dood",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "sum": 142762549,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 26322
+    },
+    "date": 1797403092653,
+    "duration": 130202,
+    "left": {
+      "bet_amount": 2316817,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 10,
+      "name": "Tora shou",
+      "normal_bettors": 31,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 728010,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 2,
+      "name": "Cvs terry bogard",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "sum": 142767254,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 20504
+    },
+    "date": 1797403258849,
+    "duration": 100205,
+    "left": {
+      "bet_amount": 1012631,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Robo weiss",
+      "normal_bettors": 17,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1449135,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 12,
+      "name": "Koakuma_ac",
+      "normal_bettors": 29,
+      "win_streak": 1
+    },
+    "sum": 142740932,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 26105
+    },
+    "date": 1797403458853,
+    "duration": 135998,
+    "left": {
+      "bet_amount": 2300196,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 8,
+      "name": "Mictlan EX",
+      "normal_bettors": 27,
+      "win_streak": 11
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1801351,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Ultimate astro",
+      "normal_bettors": 20,
+      "win_streak": -11
+    },
+    "sum": 142769693,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
