@@ -1058669,5 +1058669,86 @@
     "sum": 5563,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 7002
+    },
+    "date": 1797418156649,
+    "duration": 224397,
+    "left": {
+      "bet_amount": 141380,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 10,
+      "name": "Ada wong",
+      "normal_bettors": 25,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 289997,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 11,
+      "name": "Don patch",
+      "normal_bettors": 28,
+      "win_streak": 1
+    },
+    "sum": 7002,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 10336
+    },
+    "date": 1797418362652,
+    "duration": 146199,
+    "left": {
+      "bet_amount": 1077262,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 13,
+      "name": "Donald mcdonald",
+      "normal_bettors": 35,
+      "win_streak": 6
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 88840,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Houoh",
+      "normal_bettors": 17,
+      "win_streak": 2
+    },
+    "sum": 10336,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 11181
+    },
+    "date": 1797418566855,
+    "duration": 150204,
+    "left": {
+      "bet_amount": 157106,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Vice-kofm",
+      "normal_bettors": 30,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 401336,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 14,
+      "name": "Don patch",
+      "normal_bettors": 22,
+      "win_streak": 2
+    },
+    "sum": 11181,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
