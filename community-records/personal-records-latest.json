@@ -1056214,5 +1056214,113 @@
     "sum": 142659611,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 10601
+    },
+    "date": 1797401105050,
+    "duration": 150199,
+    "left": {
+      "bet_amount": 1686956,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 9,
+      "name": "T.a.c.",
+      "normal_bettors": 28,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 866922,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Poulet",
+      "normal_bettors": 22,
+      "win_streak": -1
+    },
+    "sum": 142661955,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 21573
+    },
+    "date": 1797401325252,
+    "duration": 160201,
+    "left": {
+      "bet_amount": 2421330,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 10,
+      "name": "Kishimax EX2",
+      "normal_bettors": 29,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 736922,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Lenalee-mvc EX3",
+      "normal_bettors": 16,
+      "win_streak": -7
+    },
+    "sum": 142651354,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 28169
+    },
+    "date": 1797401501452,
+    "duration": 116202,
+    "left": {
+      "bet_amount": 1581835,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 11,
+      "name": "Dios",
+      "normal_bettors": 30,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 757898,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 3,
+      "name": "Rip_saber",
+      "normal_bettors": 15,
+      "win_streak": 1
+    },
+    "sum": 142657862,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 39483
+    },
+    "date": 1797401681452,
+    "duration": 116000,
+    "left": {
+      "bet_amount": 591282,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Main Man Knuckles",
+      "normal_bettors": 12,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1384633,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 11,
+      "name": "Mr heart & ms heart",
+      "normal_bettors": 34,
+      "win_streak": -1
+    },
+    "sum": 142671123,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
