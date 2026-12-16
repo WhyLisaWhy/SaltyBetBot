@@ -1061072,5 +1061072,113 @@
     "sum": 143341416,
     "tier": "P",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 30569
+    },
+    "date": 1797434453251,
+    "duration": 49953,
+    "left": {
+      "bet_amount": 1110280,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 7,
+      "name": "Inubisu",
+      "normal_bettors": 26,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1094005,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Half orc",
+      "normal_bettors": 15,
+      "win_streak": 1
+    },
+    "sum": 143341417,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 2527
+    },
+    "date": 1797434607450,
+    "duration": 93978,
+    "left": {
+      "bet_amount": 2859180,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 9,
+      "name": "Adol christin",
+      "normal_bettors": 29,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 646732,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 5,
+      "name": "Aioros de sagitario",
+      "normal_bettors": 18,
+      "win_streak": -1
+    },
+    "sum": 143310848,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 21199
+    },
+    "date": 1797434855651,
+    "duration": 188201,
+    "left": {
+      "bet_amount": 1318539,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 6,
+      "name": "Blade rider",
+      "normal_bettors": 23,
+      "win_streak": -5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1153939,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 7,
+      "name": "Krusty",
+      "normal_bettors": 24,
+      "win_streak": -14
+    },
+    "sum": 143311420,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 22027
+    },
+    "date": 1797435077854,
+    "duration": 170203,
+    "left": {
+      "bet_amount": 2514639,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 11,
+      "name": "Hatate_himekaidou",
+      "normal_bettors": 36,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 728206,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Ninja EX3",
+      "normal_bettors": 15,
+      "win_streak": 3
+    },
+    "sum": 143290221,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
