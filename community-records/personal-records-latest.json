@@ -1058912,5 +1058912,113 @@
     "sum": 142816032,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 20616
+    },
+    "date": 1797420926651,
+    "duration": 100003,
+    "left": {
+      "bet_amount": 2973574,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 11,
+      "name": "Rain",
+      "normal_bettors": 28,
+      "win_streak": 5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 475379,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 3,
+      "name": "Battousai",
+      "normal_bettors": 9,
+      "win_streak": -2
+    },
+    "sum": 142810985,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 884
+    },
+    "date": 1797421110849,
+    "duration": 130198,
+    "left": {
+      "bet_amount": 799558,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 4,
+      "name": "Marie",
+      "normal_bettors": 13,
+      "win_streak": 0
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2599569,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 9,
+      "name": "Cci kyo",
+      "normal_bettors": 22,
+      "win_streak": 1
+    },
+    "sum": 142814259,
+    "tier": "P",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 36076
+    },
+    "date": 1797421280850,
+    "duration": 109999,
+    "left": {
+      "bet_amount": 612091,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Charlotte s",
+      "normal_bettors": 13,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1206044,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 9,
+      "name": "Disrupter",
+      "normal_bettors": 23,
+      "win_streak": -1
+    },
+    "sum": 142814531,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1876
+    },
+    "date": 1797421417051,
+    "duration": 75999,
+    "left": {
+      "bet_amount": 752419,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Hu-mizuchi",
+      "normal_bettors": 21,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2572502,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 10,
+      "name": "Marisa EX",
+      "normal_bettors": 24,
+      "win_streak": -4
+    },
+    "sum": 142832309,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
