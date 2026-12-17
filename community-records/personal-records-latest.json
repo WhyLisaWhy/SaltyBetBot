@@ -1072979,5 +1072979,113 @@
     "sum": 143844044,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 26734
+    },
+    "date": 1797525306655,
+    "duration": 80004,
+    "left": {
+      "bet_amount": 1156740,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 6,
+      "name": "Anakaris",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3568804,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 12,
+      "name": "Mr.r",
+      "normal_bettors": 31,
+      "win_streak": -3
+    },
+    "sum": 143862901,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 29462
+    },
+    "date": 1797525566852,
+    "duration": 200196,
+    "left": {
+      "bet_amount": 2097907,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 9,
+      "name": "Hotaru futaba",
+      "normal_bettors": 23,
+      "win_streak": -6
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 718028,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 7,
+      "name": "Capricorn shura",
+      "normal_bettors": 22,
+      "win_streak": 2
+    },
+    "sum": 143836167,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 25297
+    },
+    "date": 1797525727053,
+    "duration": 100201,
+    "left": {
+      "bet_amount": 624108,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Cody_a",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2749707,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 15,
+      "name": "Zoro",
+      "normal_bettors": 35,
+      "win_streak": -4
+    },
+    "sum": 143918856,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 35204
+    },
+    "date": 1797525907050,
+    "duration": 113969,
+    "left": {
+      "bet_amount": 2396402,
+      "ignored_bettors": 14,
+      "illuminati_bettors": 11,
+      "name": "Master morrigan",
+      "normal_bettors": 32,
+      "win_streak": -7
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1495576,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 9,
+      "name": "Lucky jordan",
+      "normal_bettors": 22,
+      "win_streak": 1
+    },
+    "sum": 143893559,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
