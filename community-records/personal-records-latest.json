@@ -1066391,5 +1066391,140 @@
     "sum": 143716155,
     "tier": "X",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1797475739654,
+    "duration": 72003,
+    "left": {
+      "bet_amount": 435310,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 1,
+      "name": "Omega red",
+      "normal_bettors": 14,
+      "win_streak": -14
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 7621945,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 13,
+      "name": "Pokita",
+      "normal_bettors": 35,
+      "win_streak": -1
+    },
+    "sum": 143725444,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 26155
+    },
+    "date": 1797475973851,
+    "duration": 176199,
+    "left": {
+      "bet_amount": 405588,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Heracross",
+      "normal_bettors": 10,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 7037289,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 12,
+      "name": "Orochi ioro",
+      "normal_bettors": 39,
+      "win_streak": 1
+    },
+    "sum": 143725445,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 29403
+    },
+    "date": 1797476138053,
+    "duration": 110202,
+    "left": {
+      "bet_amount": 4340144,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 9,
+      "name": "Tachibana ukyo",
+      "normal_bettors": 30,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4707309,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Arena",
+      "normal_bettors": 20,
+      "win_streak": -5
+    },
+    "sum": 143726947,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 27449
+    },
+    "date": 1797476288053,
+    "duration": 94000,
+    "left": {
+      "bet_amount": 2282746,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 9,
+      "name": "Laguna",
+      "normal_bettors": 25,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1061708,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 4,
+      "name": "Iria",
+      "normal_bettors": 16,
+      "win_streak": -4
+    },
+    "sum": 143758623,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 27109
+    },
+    "date": 1797476484251,
+    "duration": 136000,
+    "left": {
+      "bet_amount": 2377327,
+      "ignored_bettors": 14,
+      "illuminati_bettors": 11,
+      "name": "Dio S",
+      "normal_bettors": 30,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 532843,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Satsuki vp EX3",
+      "normal_bettors": 12,
+      "win_streak": -1
+    },
+    "sum": 143731174,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
