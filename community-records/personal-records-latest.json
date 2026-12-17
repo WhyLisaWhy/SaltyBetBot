@@ -1068875,5 +1068875,113 @@
     "sum": 143638768,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 20804
+    },
+    "date": 1797497376662,
+    "duration": 114012,
+    "left": {
+      "bet_amount": 3229514,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 13,
+      "name": "Akari kamigishi",
+      "normal_bettors": 35,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 986133,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Rolento sfxt",
+      "normal_bettors": 13,
+      "win_streak": -4
+    },
+    "sum": 143628987,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 25422
+    },
+    "date": 1797497536850,
+    "duration": 99999,
+    "left": {
+      "bet_amount": 1290921,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 8,
+      "name": "Duester",
+      "normal_bettors": 18,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1131696,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 6,
+      "name": "Vixen ex",
+      "normal_bettors": 27,
+      "win_streak": 1
+    },
+    "sum": 143635299,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 19009
+    },
+    "date": 1797497717052,
+    "duration": 124202,
+    "left": {
+      "bet_amount": 547573,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 1,
+      "name": "Marluxia",
+      "normal_bettors": 13,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2903166,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 16,
+      "name": "Tiria",
+      "normal_bettors": 32,
+      "win_streak": -2
+    },
+    "sum": 143663661,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 22616
+    },
+    "date": 1797497919052,
+    "duration": 145990,
+    "left": {
+      "bet_amount": 3367429,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 14,
+      "name": "Missingno.",
+      "normal_bettors": 35,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 567983,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Leo EX2",
+      "normal_bettors": 13,
+      "win_streak": 2
+    },
+    "sum": 143761064,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
