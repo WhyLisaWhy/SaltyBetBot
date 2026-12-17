@@ -1071710,5 +1071710,113 @@
     "sum": 143869052,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 42784
+    },
+    "date": 1797517168249,
+    "duration": 159996,
+    "left": {
+      "bet_amount": 1459385,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 7,
+      "name": "Rajaa len",
+      "normal_bettors": 29,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1677150,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 10,
+      "name": "Carmilla",
+      "normal_bettors": 17,
+      "win_streak": -2
+    },
+    "sum": 143893800,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 2408
+    },
+    "date": 1797517288469,
+    "duration": 60014,
+    "left": {
+      "bet_amount": 569007,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Erimaki",
+      "normal_bettors": 13,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3013255,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 16,
+      "name": "Alissa",
+      "normal_bettors": 35,
+      "win_streak": -2
+    },
+    "sum": 143851016,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 20421
+    },
+    "date": 1797517464650,
+    "duration": 116198,
+    "left": {
+      "bet_amount": 1353145,
+      "ignored_bettors": 15,
+      "illuminati_bettors": 11,
+      "name": "Shigen EX3",
+      "normal_bettors": 27,
+      "win_streak": 5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1038817,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Shimo EX",
+      "normal_bettors": 16,
+      "win_streak": 4
+    },
+    "sum": 143851471,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 10625
+    },
+    "date": 1797517664655,
+    "duration": 140003,
+    "left": {
+      "bet_amount": 4546983,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 16,
+      "name": "Schlussel-pre",
+      "normal_bettors": 33,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 792748,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Wild iori",
+      "normal_bettors": 18,
+      "win_streak": 2
+    },
+    "sum": 143877559,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
