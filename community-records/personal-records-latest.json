@@ -1067606,5 +1067606,86 @@
     "sum": 143657650,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1797484000253,
+    "duration": 164202,
+    "left": {
+      "bet_amount": 55569,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Dodoria ex",
+      "normal_bettors": 17,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 165282,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 17,
+      "name": "Shura",
+      "normal_bettors": 44,
+      "win_streak": -1
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 2067
+    },
+    "date": 1797484372451,
+    "duration": 310202,
+    "left": {
+      "bet_amount": 67763,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Zeruel",
+      "normal_bettors": 19,
+      "win_streak": -11
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 192495,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 15,
+      "name": "Omake",
+      "normal_bettors": 42,
+      "win_streak": 6
+    },
+    "sum": 2067,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797484622650,
+    "duration": 190197,
+    "left": {
+      "bet_amount": 241281,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 12,
+      "name": "Iyo",
+      "normal_bettors": 30,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 121648,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Patoelietoe 2",
+      "normal_bettors": 29,
+      "win_streak": 4
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
