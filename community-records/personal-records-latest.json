@@ -1065797,5 +1065797,113 @@
     "sum": 143650632,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 22613
+    },
+    "date": 1797472136848,
+    "duration": 150195,
+    "left": {
+      "bet_amount": 1990277,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 8,
+      "name": "Akane yatogi",
+      "normal_bettors": 28,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1283481,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 9,
+      "name": "Efreet",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "sum": 143643667,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 40703
+    },
+    "date": 1797472283056,
+    "duration": 86182,
+    "left": {
+      "bet_amount": 795893,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 3,
+      "name": "Noroko EX3",
+      "normal_bettors": 14,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1528189,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 9,
+      "name": "Mizuki EX2",
+      "normal_bettors": 29,
+      "win_streak": -1
+    },
+    "sum": 143621054,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 34904
+    },
+    "date": 1797472453050,
+    "duration": 108002,
+    "left": {
+      "bet_amount": 3719184,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 10,
+      "name": "Umvc_marisa",
+      "normal_bettors": 36,
+      "win_streak": 6
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1428302,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 7,
+      "name": "Mattrex",
+      "normal_bettors": 13,
+      "win_streak": -6
+    },
+    "sum": 143580351,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 42776
+    },
+    "date": 1797472663251,
+    "duration": 156192,
+    "left": {
+      "bet_amount": 3118304,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 12,
+      "name": "German santa",
+      "normal_bettors": 37,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 485307,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Tony won",
+      "normal_bettors": 13,
+      "win_streak": -2
+    },
+    "sum": 143593631,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
