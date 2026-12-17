@@ -1067768,5 +1067768,140 @@
     "sum": 4638,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 9828
+    },
+    "date": 1797485509453,
+    "duration": 160202,
+    "left": {
+      "bet_amount": 301428,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 10,
+      "name": "Haohmaru CVS",
+      "normal_bettors": 27,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 216142,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 10,
+      "name": "William the hedgefox",
+      "normal_bettors": 26,
+      "win_streak": 1
+    },
+    "sum": 9828,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797485763651,
+    "duration": 194198,
+    "left": {
+      "bet_amount": 449147,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 15,
+      "name": "Tiria",
+      "normal_bettors": 42,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 203711,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Jack in dia",
+      "normal_bettors": 17,
+      "win_streak": 2
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797485963856,
+    "duration": 140204,
+    "left": {
+      "bet_amount": 327040,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 16,
+      "name": "Shura",
+      "normal_bettors": 40,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 373638,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Zeruel",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 3313
+    },
+    "date": 1797486173852,
+    "duration": 150000,
+    "left": {
+      "bet_amount": 157641,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Iyo",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 499485,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 13,
+      "name": "Belmont trusdale",
+      "normal_bettors": 42,
+      "win_streak": 6
+    },
+    "sum": 3313,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 13595
+    },
+    "date": 1797486464052,
+    "duration": 234000,
+    "left": {
+      "bet_amount": 249542,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Ippo",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 494431,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 14,
+      "name": "Dk",
+      "normal_bettors": 42,
+      "win_streak": 5
+    },
+    "sum": 13595,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
