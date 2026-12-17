@@ -1073951,5 +1073951,59 @@
     "sum": 5014,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 8031
+    },
+    "date": 1797532552247,
+    "duration": 284199,
+    "left": {
+      "bet_amount": 180084,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 12,
+      "name": "Ice climbers",
+      "normal_bettors": 30,
+      "win_streak": -3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 496370,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Weather dopant",
+      "normal_bettors": 31,
+      "win_streak": -2
+    },
+    "sum": 8031,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 29223
+    },
+    "date": 1797532772448,
+    "duration": 160195,
+    "left": {
+      "bet_amount": 532278,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 17,
+      "name": "Prismatic jam",
+      "normal_bettors": 41,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 129512,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Grant-kofm",
+      "normal_bettors": 21,
+      "win_streak": 1
+    },
+    "sum": 29223,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
