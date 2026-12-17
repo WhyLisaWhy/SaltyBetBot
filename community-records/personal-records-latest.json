@@ -1067687,5 +1067687,86 @@
     "sum": 1550,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 2327
+    },
+    "date": 1797484848851,
+    "duration": 162200,
+    "left": {
+      "bet_amount": 130342,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Goku ssj dios",
+      "normal_bettors": 20,
+      "win_streak": -14
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 362613,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 21,
+      "name": "Belmont trusdale",
+      "normal_bettors": 40,
+      "win_streak": 5
+    },
+    "sum": 2327,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 3159
+    },
+    "date": 1797485019049,
+    "duration": 112195,
+    "left": {
+      "bet_amount": 153713,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 10,
+      "name": "Mr.megane",
+      "normal_bettors": 27,
+      "win_streak": -14
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 325322,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 11,
+      "name": "Ippo",
+      "normal_bettors": 34,
+      "win_streak": -7
+    },
+    "sum": 3159,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 4638
+    },
+    "date": 1797485293252,
+    "duration": 216201,
+    "left": {
+      "bet_amount": 279421,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Dr manhattan -mgmx-",
+      "normal_bettors": 19,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 245095,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 12,
+      "name": "Dk",
+      "normal_bettors": 39,
+      "win_streak": 4
+    },
+    "sum": 4638,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
