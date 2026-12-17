@@ -1066796,5 +1066796,113 @@
     "sum": 143747228,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 26949
+    },
+    "date": 1797478497863,
+    "duration": 120012,
+    "left": {
+      "bet_amount": 867175,
+      "ignored_bettors": 14,
+      "illuminati_bettors": 7,
+      "name": "No.6 hibiki",
+      "normal_bettors": 24,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1907248,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Ayaka fonstead",
+      "normal_bettors": 21,
+      "win_streak": -1
+    },
+    "sum": 143739591,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 4360
+    },
+    "date": 1797478668051,
+    "duration": 116173,
+    "left": {
+      "bet_amount": 886827,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Zenryoku",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2286636,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 12,
+      "name": "White rbdm-kof",
+      "normal_bettors": 30,
+      "win_streak": 2
+    },
+    "sum": 143797076,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 30544
+    },
+    "date": 1797478872060,
+    "duration": 144007,
+    "left": {
+      "bet_amount": 2973854,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 15,
+      "name": "Flawless specter",
+      "normal_bettors": 33,
+      "win_streak": 6
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 901587,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Saiki",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "sum": 143792716,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 33155
+    },
+    "date": 1797479002250,
+    "duration": 69990,
+    "left": {
+      "bet_amount": 2905391,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Hyper meca tau",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1971972,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 9,
+      "name": "Reisen udongein inaba",
+      "normal_bettors": 27,
+      "win_streak": -3
+    },
+    "sum": 143801882,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
