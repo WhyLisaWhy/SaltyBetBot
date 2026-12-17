@@ -1071575,5 +1071575,140 @@
     "sum": 143853943,
     "tier": "P",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 17677
+    },
+    "date": 1797516271651,
+    "duration": 164198,
+    "left": {
+      "bet_amount": 1234925,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 6,
+      "name": "Masaki anzu EX3",
+      "normal_bettors": 25,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1140021,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 8,
+      "name": "Hiro-ex",
+      "normal_bettors": 14,
+      "win_streak": -4
+    },
+    "sum": 143853944,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 2381
+    },
+    "date": 1797516437660,
+    "duration": 110006,
+    "left": {
+      "bet_amount": 3070149,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 12,
+      "name": "Washizu iwao",
+      "normal_bettors": 30,
+      "win_streak": 7
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 909980,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Guardian",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "sum": 143870033,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 24195
+    },
+    "date": 1797516591851,
+    "duration": 93983,
+    "left": {
+      "bet_amount": 1207256,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 7,
+      "name": "Red hulk",
+      "normal_bettors": 25,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1171575,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Li park",
+      "normal_bettors": 19,
+      "win_streak": 1
+    },
+    "sum": 143870739,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 18899
+    },
+    "date": 1797516737851,
+    "duration": 85997,
+    "left": {
+      "bet_amount": 1118249,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 4,
+      "name": "Rouga(coh)",
+      "normal_bettors": 17,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1354263,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 10,
+      "name": "Leon c",
+      "normal_bettors": 26,
+      "win_streak": -1
+    },
+    "sum": 143846544,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 17802
+    },
+    "date": 1797516938054,
+    "duration": 136003,
+    "left": {
+      "bet_amount": 1347863,
+      "ignored_bettors": 14,
+      "illuminati_bettors": 7,
+      "name": "Surtur",
+      "normal_bettors": 28,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 951777,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 9,
+      "name": "Sounanda",
+      "normal_bettors": 17,
+      "win_streak": -3
+    },
+    "sum": 143869052,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
