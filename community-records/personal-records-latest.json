@@ -1072304,5 +1072304,86 @@
     "sum": 143970987,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 36626
+    },
+    "date": 1797520845252,
+    "duration": 76000,
+    "left": {
+      "bet_amount": 4252570,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 12,
+      "name": "Diana kof",
+      "normal_bettors": 30,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 802237,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Efreet",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "sum": 143975233,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 36583
+    },
+    "date": 1797521009463,
+    "duration": 104214,
+    "left": {
+      "bet_amount": 2642795,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 12,
+      "name": "Kukulkan",
+      "normal_bettors": 31,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 744768,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Final",
+      "normal_bettors": 14,
+      "win_streak": -2
+    },
+    "sum": 143938607,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 25050
+    },
+    "date": 1797521235454,
+    "duration": 166004,
+    "left": {
+      "bet_amount": 1922462,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 10,
+      "name": "Ex iori xiii",
+      "normal_bettors": 29,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 999569,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 5,
+      "name": "Azusa hinomori",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "sum": 143902024,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
