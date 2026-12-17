@@ -1074167,5 +1074167,86 @@
     "sum": 2098,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 18216
+    },
+    "date": 1797539239250,
+    "duration": 140000,
+    "left": {
+      "bet_amount": 1212024,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Hiryu",
+      "normal_bettors": 20,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1833983,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 13,
+      "name": "Wyler xi ver",
+      "normal_bettors": 33,
+      "win_streak": 2
+    },
+    "sum": 144045782,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 34558
+    },
+    "date": 1797539413466,
+    "duration": 120218,
+    "left": {
+      "bet_amount": 1517426,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Petshop",
+      "normal_bettors": 14,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2207920,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 15,
+      "name": "Eve silvan",
+      "normal_bettors": 38,
+      "win_streak": -1
+    },
+    "sum": 144027566,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1797539563651,
+    "duration": 94201,
+    "left": {
+      "bet_amount": 1009223,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Rusty",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2254882,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 16,
+      "name": "K' 13",
+      "normal_bettors": 38,
+      "win_streak": -1
+    },
+    "sum": 144050951,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
