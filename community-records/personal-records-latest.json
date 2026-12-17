@@ -1075760,5 +1075760,86 @@
     "sum": 144569593,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 16953
+    },
+    "date": 1797549570447,
+    "duration": 94196,
+    "left": {
+      "bet_amount": 2302305,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 7,
+      "name": "Tuna",
+      "normal_bettors": 21,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1063338,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 7,
+      "name": "The fabled sagileocorn",
+      "normal_bettors": 20,
+      "win_streak": 4
+    },
+    "sum": 144576627,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 2766
+    },
+    "date": 1797549720448,
+    "duration": 93999,
+    "left": {
+      "bet_amount": 676987,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Goblin",
+      "normal_bettors": 10,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 7342742,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 15,
+      "name": "Sailor nix",
+      "normal_bettors": 38,
+      "win_streak": -2
+    },
+    "sum": 144584400,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 8784
+    },
+    "date": 1797550070852,
+    "duration": 110201,
+    "left": {
+      "bet_amount": 941570,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Momimomi",
+      "normal_bettors": 13,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2566249,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 11,
+      "name": "Ecila",
+      "normal_bettors": 31,
+      "win_streak": -2
+    },
+    "sum": 144584655,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
