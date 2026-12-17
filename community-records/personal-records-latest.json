@@ -1067957,5 +1067957,59 @@
     "sum": 1550,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797487246849,
+    "duration": 190197,
+    "left": {
+      "bet_amount": 937580,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 27,
+      "name": "Dk",
+      "normal_bettors": 40,
+      "win_streak": 6
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 146596,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "William the hedgefox",
+      "normal_bettors": 17,
+      "win_streak": 3
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1792
+    },
+    "date": 1797487599450,
+    "duration": 292600,
+    "left": {
+      "bet_amount": 854046,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 28,
+      "name": "Shura",
+      "normal_bettors": 34,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 193084,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Dk",
+      "normal_bettors": 24,
+      "win_streak": 6
+    },
+    "sum": 1792,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
