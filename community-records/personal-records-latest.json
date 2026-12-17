@@ -1071008,5 +1071008,113 @@
     "sum": 3076,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 3784
+    },
+    "date": 1797511654123,
+    "duration": 174270,
+    "left": {
+      "bet_amount": 280121,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 13,
+      "name": "Fluttershy",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 435864,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 13,
+      "name": "Carol tea",
+      "normal_bettors": 32,
+      "win_streak": 1
+    },
+    "sum": 3784,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 9594
+    },
+    "date": 1797511866052,
+    "duration": 151997,
+    "left": {
+      "bet_amount": 205882,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 11,
+      "name": "Kaun jashin",
+      "normal_bettors": 20,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 676305,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 17,
+      "name": "Rughadjeen",
+      "normal_bettors": 35,
+      "win_streak": 2
+    },
+    "sum": 9594,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 12474
+    },
+    "date": 1797512030254,
+    "duration": 104001,
+    "left": {
+      "bet_amount": 773212,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 17,
+      "name": "Reak.f",
+      "normal_bettors": 36,
+      "win_streak": 7
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 181089,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 10,
+      "name": "Fluttershy",
+      "normal_bettors": 17,
+      "win_streak": 2
+    },
+    "sum": 12474,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797512286453,
+    "duration": 196203,
+    "left": {
+      "bet_amount": 891842,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 18,
+      "name": "Rughadjeen",
+      "normal_bettors": 34,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 179299,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Reak.f",
+      "normal_bettors": 21,
+      "win_streak": 7
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
