@@ -1073087,5 +1073087,113 @@
     "sum": 143893559,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 28639
+    },
+    "date": 1797526123251,
+    "duration": 156001,
+    "left": {
+      "bet_amount": 2032647,
+      "ignored_bettors": 14,
+      "illuminati_bettors": 12,
+      "name": "Kishimax EX2",
+      "normal_bettors": 34,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 845881,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Divine sagat",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "sum": 143858355,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 32385
+    },
+    "date": 1797526303451,
+    "duration": 119999,
+    "left": {
+      "bet_amount": 2435337,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 15,
+      "name": "Nightwolf",
+      "normal_bettors": 30,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 629528,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Shaoran lee",
+      "normal_bettors": 17,
+      "win_streak": -1
+    },
+    "sum": 143870108,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 17375
+    },
+    "date": 1797526483652,
+    "duration": 120201,
+    "left": {
+      "bet_amount": 372627,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Deluxe ai",
+      "normal_bettors": 11,
+      "win_streak": -8
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3799277,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 15,
+      "name": "Akane inuwaka ex",
+      "normal_bettors": 37,
+      "win_streak": 4
+    },
+    "sum": 143878370,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 13640
+    },
+    "date": 1797526667645,
+    "duration": 129995,
+    "left": {
+      "bet_amount": 3464023,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 13,
+      "name": "Roppen heimer EX",
+      "normal_bettors": 36,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1267017,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Liquid snake",
+      "normal_bettors": 17,
+      "win_streak": 2
+    },
+    "sum": 143880067,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
