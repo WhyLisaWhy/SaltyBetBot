@@ -1071116,5 +1071116,59 @@
     "sum": 1550,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 8076
+    },
+    "date": 1797513107052,
+    "duration": 50000,
+    "left": {
+      "bet_amount": 3552650,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 13,
+      "name": "Amber lamps",
+      "normal_bettors": 34,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 431781,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Boss psyqhical-b",
+      "normal_bettors": 13,
+      "win_streak": -2
+    },
+    "sum": 143881461,
+    "tier": "X",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 31590
+    },
+    "date": 1797513323253,
+    "duration": 160001,
+    "left": {
+      "bet_amount": 2117258,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 10,
+      "name": "Twintail",
+      "normal_bettors": 26,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 476246,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 4,
+      "name": "Trunks mvc",
+      "normal_bettors": 14,
+      "win_streak": -4
+    },
+    "sum": 143882441,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
