@@ -1065365,5 +1065365,140 @@
     "sum": 143476771,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 13033
+    },
+    "date": 1797469482850,
+    "duration": 134198,
+    "left": {
+      "bet_amount": 1309778,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 8,
+      "name": "Blake belladonna",
+      "normal_bettors": 22,
+      "win_streak": -8
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2769807,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Gentarou and foze",
+      "normal_bettors": 25,
+      "win_streak": -3
+    },
+    "sum": 143479708,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 32290
+    },
+    "date": 1797469662851,
+    "duration": 113993,
+    "left": {
+      "bet_amount": 1970240,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 8,
+      "name": "Kirino kousaka",
+      "normal_bettors": 28,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 947860,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 6,
+      "name": "Gold len",
+      "normal_bettors": 26,
+      "win_streak": 1
+    },
+    "sum": 143506998,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 25645
+    },
+    "date": 1797469869054,
+    "duration": 145921,
+    "left": {
+      "bet_amount": 1658516,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 8,
+      "name": "Kanorin",
+      "normal_bettors": 35,
+      "win_streak": 5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 824506,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Lightning cb",
+      "normal_bettors": 14,
+      "win_streak": 2
+    },
+    "sum": 143571906,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1797470019252,
+    "duration": 90001,
+    "left": {
+      "bet_amount": 6624528,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 14,
+      "name": "Yami yugi",
+      "normal_bettors": 38,
+      "win_streak": 5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 677954,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 2,
+      "name": "Axl x7",
+      "normal_bettors": 17,
+      "win_streak": 1
+    },
+    "sum": 143621936,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 29185
+    },
+    "date": 1797470169252,
+    "duration": 89999,
+    "left": {
+      "bet_amount": 512839,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 3,
+      "name": "Bang EX2",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3626432,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 12,
+      "name": "Wood man",
+      "normal_bettors": 35,
+      "win_streak": -1
+    },
+    "sum": 143621937,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
