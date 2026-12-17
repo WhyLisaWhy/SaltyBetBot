@@ -1070927,5 +1070927,86 @@
     "sum": 1804,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 2026
+    },
+    "date": 1797510939452,
+    "duration": 136199,
+    "left": {
+      "bet_amount": 132387,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Kasumi todo",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 456360,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 16,
+      "name": "Kaun jashin",
+      "normal_bettors": 35,
+      "win_streak": 1
+    },
+    "sum": 2026,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 2612
+    },
+    "date": 1797511193659,
+    "duration": 194207,
+    "left": {
+      "bet_amount": 601651,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 17,
+      "name": "Rughadjeen",
+      "normal_bettors": 37,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 107308,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Agent nash",
+      "normal_bettors": 17,
+      "win_streak": 1
+    },
+    "sum": 2612,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 3076
+    },
+    "date": 1797511419853,
+    "duration": 166199,
+    "left": {
+      "bet_amount": 571074,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 14,
+      "name": "Reak.f",
+      "normal_bettors": 39,
+      "win_streak": 6
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 132063,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Hamakaze",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "sum": 3076,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
