@@ -1075193,5 +1075193,113 @@
     "sum": 144240665,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1797545909451,
+    "duration": 74000,
+    "left": {
+      "bet_amount": 1452861,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 5,
+      "name": "Black magician girl",
+      "normal_bettors": 30,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2188787,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 12,
+      "name": "Jilche",
+      "normal_bettors": 21,
+      "win_streak": -2
+    },
+    "sum": 144246265,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 19167
+    },
+    "date": 1797546169649,
+    "duration": 203999,
+    "left": {
+      "bet_amount": 3272022,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 11,
+      "name": "Raphael",
+      "normal_bettors": 34,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 585478,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 6,
+      "name": "Human paladin",
+      "normal_bettors": 15,
+      "win_streak": 1
+    },
+    "sum": 144246264,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 26373
+    },
+    "date": 1797546409851,
+    "duration": 174001,
+    "left": {
+      "bet_amount": 788781,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 6,
+      "name": "Kamen rider kaixa",
+      "normal_bettors": 16,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2012819,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 12,
+      "name": "!shizumaru",
+      "normal_bettors": 32,
+      "win_streak": 1
+    },
+    "sum": 144227097,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1797546580049,
+    "duration": 109995,
+    "left": {
+      "bet_amount": 633402,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Machinegun unit",
+      "normal_bettors": 15,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4720167,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 15,
+      "name": "Aoc",
+      "normal_bettors": 39,
+      "win_streak": 2
+    },
+    "sum": 144237299,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
