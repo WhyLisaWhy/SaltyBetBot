@@ -1074248,5 +1074248,86 @@
     "sum": 144050951,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 37641
+    },
+    "date": 1797539693649,
+    "duration": 70001,
+    "left": {
+      "bet_amount": 1151740,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 3,
+      "name": "To-to-",
+      "normal_bettors": 18,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2942322,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 17,
+      "name": "Remy sf3",
+      "normal_bettors": 36,
+      "win_streak": 2
+    },
+    "sum": 144050952,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1670
+    },
+    "date": 1797539853849,
+    "duration": 104198,
+    "left": {
+      "bet_amount": 2376998,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 12,
+      "name": "No.6 hibiki",
+      "normal_bettors": 31,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 859188,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 9,
+      "name": "Royal guard",
+      "normal_bettors": 19,
+      "win_streak": -4
+    },
+    "sum": 144013311,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 14169
+    },
+    "date": 1797540019851,
+    "duration": 106000,
+    "left": {
+      "bet_amount": 595422,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Zoicite",
+      "normal_bettors": 13,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4825008,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 19,
+      "name": "Sakura kyoko",
+      "normal_bettors": 39,
+      "win_streak": -2
+    },
+    "sum": 144011641,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
