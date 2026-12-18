@@ -1083320,5 +1083320,59 @@
     "sum": 45991,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 56634
+    },
+    "date": 1797609790452,
+    "duration": 123961,
+    "left": {
+      "bet_amount": 423739,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 14,
+      "name": "Rucheca",
+      "normal_bettors": 35,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 533367,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Otona suzu",
+      "normal_bettors": 24,
+      "win_streak": 3
+    },
+    "sum": 70474,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 27787
+    },
+    "date": 1797610229052,
+    "duration": 382555,
+    "left": {
+      "bet_amount": 330208,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 15,
+      "name": "Dark ash-drg",
+      "normal_bettors": 39,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 838421,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Otona suzu",
+      "normal_bettors": 22,
+      "win_streak": 3
+    },
+    "sum": 111149,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
