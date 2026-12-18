@@ -1083374,5 +1083374,113 @@
     "sum": 111149,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 40862
+    },
+    "date": 1797612480452,
+    "duration": 109998,
+    "left": {
+      "bet_amount": 643775,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Dr.minerva",
+      "normal_bettors": 12,
+      "win_streak": -5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2045340,
+      "ignored_bettors": 15,
+      "illuminati_bettors": 10,
+      "name": "Wing",
+      "normal_bettors": 31,
+      "win_streak": -1
+    },
+    "sum": 144941970,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1797612660663,
+    "duration": 119960,
+    "left": {
+      "bet_amount": 567029,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Yuri pots",
+      "normal_bettors": 10,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4173962,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 16,
+      "name": "Shingo",
+      "normal_bettors": 38,
+      "win_streak": -1
+    },
+    "sum": 144954580,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 17490
+    },
+    "date": 1797612784849,
+    "duration": 70164,
+    "left": {
+      "bet_amount": 434674,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Kiruo_v1.18",
+      "normal_bettors": 11,
+      "win_streak": -6
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 5831940,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 17,
+      "name": "Deka kohaku!",
+      "normal_bettors": 40,
+      "win_streak": 8
+    },
+    "sum": 144954581,
+    "tier": "X",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 15936
+    },
+    "date": 1797612930851,
+    "duration": 85999,
+    "left": {
+      "bet_amount": 4935907,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 14,
+      "name": "Yujiro-hanma",
+      "normal_bettors": 39,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 832922,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "White len k",
+      "normal_bettors": 13,
+      "win_streak": -1
+    },
+    "sum": 144955881,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
