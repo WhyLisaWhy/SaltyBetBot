@@ -1081862,5 +1081862,113 @@
     "sum": 144723485,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 17402
+    },
+    "date": 1797599088451,
+    "duration": 154199,
+    "left": {
+      "bet_amount": 2963557,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 14,
+      "name": "Diabolic blackheart",
+      "normal_bettors": 31,
+      "win_streak": 4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1156681,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Hellbat schilt",
+      "normal_bettors": 15,
+      "win_streak": -2
+    },
+    "sum": 144687542,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 570
+    },
+    "date": 1797599256651,
+    "duration": 108199,
+    "left": {
+      "bet_amount": 735277,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Hammer bro",
+      "normal_bettors": 11,
+      "win_streak": -14
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2307166,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 11,
+      "name": "Geese xi",
+      "normal_bettors": 32,
+      "win_streak": 4
+    },
+    "sum": 144694295,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 24870
+    },
+    "date": 1797599414653,
+    "duration": 100001,
+    "left": {
+      "bet_amount": 1631190,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Kousonsyou",
+      "normal_bettors": 17,
+      "win_streak": -7
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1174692,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 9,
+      "name": "Young_rugal",
+      "normal_bettors": 25,
+      "win_streak": 2
+    },
+    "sum": 144694477,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 9950
+    },
+    "date": 1797599634853,
+    "duration": 160199,
+    "left": {
+      "bet_amount": 461486,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "250% b.weapon",
+      "normal_bettors": 12,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 8338088,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 17,
+      "name": "Slamdunk",
+      "normal_bettors": 34,
+      "win_streak": -1
+    },
+    "sum": 144669607,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
