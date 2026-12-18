@@ -1082510,5 +1082510,140 @@
     "sum": 145003311,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 11043
+    },
+    "date": 1797603515851,
+    "duration": 166000,
+    "left": {
+      "bet_amount": 670881,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Yagami-ad",
+      "normal_bettors": 10,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3088560,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 16,
+      "name": "Magic geese",
+      "normal_bettors": 35,
+      "win_streak": 9
+    },
+    "sum": 144978446,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1356
+    },
+    "date": 1797603710050,
+    "duration": 133988,
+    "left": {
+      "bet_amount": 850723,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Videl",
+      "normal_bettors": 13,
+      "win_streak": 0
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1309807,
+      "ignored_bettors": 14,
+      "illuminati_bettors": 8,
+      "name": "Magaki",
+      "normal_bettors": 29,
+      "win_streak": 0
+    },
+    "sum": 144980837,
+    "tier": "P",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 24303
+    },
+    "date": 1797603886262,
+    "duration": 114210,
+    "left": {
+      "bet_amount": 1248519,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 9,
+      "name": "Ryoga hibiki",
+      "normal_bettors": 28,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1074793,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Kagami ex",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "sum": 144981717,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1797604052450,
+    "duration": 106197,
+    "left": {
+      "bet_amount": 527209,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Dan svc chaos",
+      "normal_bettors": 10,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3184484,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 15,
+      "name": "Yuusuke",
+      "normal_bettors": 33,
+      "win_streak": 1
+    },
+    "sum": 145002239,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 20947
+    },
+    "date": 1797604226450,
+    "duration": 120001,
+    "left": {
+      "bet_amount": 1966242,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 10,
+      "name": "Mr. bear",
+      "normal_bettors": 16,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 936988,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 5,
+      "name": "Gehorsam",
+      "normal_bettors": 25,
+      "win_streak": -1
+    },
+    "sum": 145002246,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
