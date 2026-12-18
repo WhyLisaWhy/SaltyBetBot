@@ -1079567,5 +1079567,140 @@
     "sum": 144659647,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 20063
+    },
+    "date": 1797580273850,
+    "duration": 90000,
+    "left": {
+      "bet_amount": 752281,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Daimon 98",
+      "normal_bettors": 15,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1971578,
+      "ignored_bettors": 15,
+      "illuminati_bettors": 10,
+      "name": "Gulcasa",
+      "normal_bettors": 29,
+      "win_streak": -3
+    },
+    "sum": 144636229,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 25138
+    },
+    "date": 1797580420052,
+    "duration": 90200,
+    "left": {
+      "bet_amount": 1624729,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "63",
+      "normal_bettors": 20,
+      "win_streak": -5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3173968,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 11,
+      "name": "Abigail",
+      "normal_bettors": 24,
+      "win_streak": -1
+    },
+    "sum": 144616166,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 10455
+    },
+    "date": 1797580610049,
+    "duration": 129999,
+    "left": {
+      "bet_amount": 2025313,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 10,
+      "name": "Commander keen",
+      "normal_bettors": 33,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 594451,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Black guardian",
+      "normal_bettors": 13,
+      "win_streak": -1
+    },
+    "sum": 144664526,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 13487
+    },
+    "date": 1797580790252,
+    "duration": 119998,
+    "left": {
+      "bet_amount": 958930,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 5,
+      "name": "Yagumo og",
+      "normal_bettors": 17,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1880912,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 13,
+      "name": "Albus",
+      "normal_bettors": 30,
+      "win_streak": 8
+    },
+    "sum": 144699531,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1797580990462,
+    "duration": 140210,
+    "left": {
+      "bet_amount": 2347129,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 13,
+      "name": "Oozura bebi",
+      "normal_bettors": 32,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2091678,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Cell Hyper Dimension",
+      "normal_bettors": 18,
+      "win_streak": -4
+    },
+    "sum": 144686044,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
