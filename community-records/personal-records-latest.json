@@ -1080755,5 +1080755,113 @@
     "sum": 144685211,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 19989
+    },
+    "date": 1797591066060,
+    "duration": 126010,
+    "left": {
+      "bet_amount": 1139401,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 6,
+      "name": "Fordy",
+      "normal_bettors": 25,
+      "win_streak": 5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1887363,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Joe swanson",
+      "normal_bettors": 21,
+      "win_streak": -1
+    },
+    "sum": 144659961,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 24212
+    },
+    "date": 1797591186251,
+    "duration": 60000,
+    "left": {
+      "bet_amount": 1453928,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 7,
+      "name": "Usa-godzilla",
+      "normal_bettors": 29,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 891085,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 7,
+      "name": "Nakoruru ex EX3",
+      "normal_bettors": 13,
+      "win_streak": -4
+    },
+    "sum": 144692501,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 10077
+    },
+    "date": 1797591366452,
+    "duration": 124201,
+    "left": {
+      "bet_amount": 1414098,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 7,
+      "name": "Ninja kain",
+      "normal_bettors": 26,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1124815,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 7,
+      "name": "Kusa i nagi",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "sum": 144668289,
+    "tier": "X",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1023
+    },
+    "date": 1797591596650,
+    "duration": 170119,
+    "left": {
+      "bet_amount": 534475,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Luise EX3",
+      "normal_bettors": 13,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3581382,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 11,
+      "name": "Gohan ssj5",
+      "normal_bettors": 30,
+      "win_streak": 0
+    },
+    "sum": 144680846,
+    "tier": "P",
+    "winner": "Left"
   }
 ]
