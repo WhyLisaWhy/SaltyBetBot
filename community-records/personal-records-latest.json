@@ -1085561,5 +1085561,113 @@
     "sum": 145070514,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 35020
+    },
+    "date": 1797626177249,
+    "duration": 75926,
+    "left": {
+      "bet_amount": 4324454,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 17,
+      "name": "A-rugal",
+      "normal_bettors": 34,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 558745,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Injya 1p",
+      "normal_bettors": 11,
+      "win_streak": 1
+    },
+    "sum": 145053277,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1797626437451,
+    "duration": 199998,
+    "left": {
+      "bet_amount": 1434815,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 8,
+      "name": "Dansai-san",
+      "normal_bettors": 28,
+      "win_streak": 0
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1169226,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 7,
+      "name": "Mrkarate aof",
+      "normal_bettors": 14,
+      "win_streak": 0
+    },
+    "sum": 145057766,
+    "tier": "P",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1797626637653,
+    "duration": 139994,
+    "left": {
+      "bet_amount": 607738,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Exocist(dnf)",
+      "normal_bettors": 10,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2743200,
+      "ignored_bettors": 15,
+      "illuminati_bettors": 12,
+      "name": "Count duckula",
+      "normal_bettors": 31,
+      "win_streak": 2
+    },
+    "sum": 145057768,
+    "tier": "P",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 3892
+    },
+    "date": 1797626817850,
+    "duration": 120198,
+    "left": {
+      "bet_amount": 914375,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Cvtw sol badguy",
+      "normal_bettors": 17,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1837838,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 10,
+      "name": "Knuckles mythos",
+      "normal_bettors": 25,
+      "win_streak": -1
+    },
+    "sum": 145057769,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
