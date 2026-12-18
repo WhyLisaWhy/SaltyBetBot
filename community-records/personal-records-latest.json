@@ -1080134,5 +1080134,113 @@
     "sum": 2038,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1797584661250,
+    "duration": 220203,
+    "left": {
+      "bet_amount": 131724,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Jonathan asb",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 522049,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 17,
+      "name": "Orochi akuma",
+      "normal_bettors": 40,
+      "win_streak": 4
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1940
+    },
+    "date": 1797584867248,
+    "duration": 141998,
+    "left": {
+      "bet_amount": 557513,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 17,
+      "name": "Rugal bernstein",
+      "normal_bettors": 37,
+      "win_streak": 5
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 120869,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Kusanagi xiii",
+      "normal_bettors": 17,
+      "win_streak": 3
+    },
+    "sum": 1940,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 2360
+    },
+    "date": 1797585081452,
+    "duration": 156003,
+    "left": {
+      "bet_amount": 227951,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 14,
+      "name": "Hawk",
+      "normal_bettors": 23,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 431807,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 13,
+      "name": "G-phoenix",
+      "normal_bettors": 31,
+      "win_streak": 2
+    },
+    "sum": 2360,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 3600
+    },
+    "date": 1797585287649,
+    "duration": 145999,
+    "left": {
+      "bet_amount": 51620,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Sonia rotd",
+      "normal_bettors": 13,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 794768,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 22,
+      "name": "Orochi akuma",
+      "normal_bettors": 41,
+      "win_streak": 5
+    },
+    "sum": 3600,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
