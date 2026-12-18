@@ -1080296,5 +1080296,59 @@
     "sum": 3127,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 14299
+    },
+    "date": 1797587931651,
+    "duration": 130000,
+    "left": {
+      "bet_amount": 5504244,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 15,
+      "name": "Aoba",
+      "normal_bettors": 32,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 467192,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 3,
+      "name": "Rentaro satomi EX7",
+      "normal_bettors": 11,
+      "win_streak": -5
+    },
+    "sum": 144714713,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 22865
+    },
+    "date": 1797588115853,
+    "duration": 124201,
+    "left": {
+      "bet_amount": 1282267,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 7,
+      "name": "Yuri_shiranui",
+      "normal_bettors": 22,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 839482,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 6,
+      "name": "O. warrior",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "sum": 144715924,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
