@@ -1082105,5 +1082105,140 @@
     "sum": 144744801,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 16382
+    },
+    "date": 1797600775851,
+    "duration": 160199,
+    "left": {
+      "bet_amount": 2874378,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 15,
+      "name": "Alice buster",
+      "normal_bettors": 34,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 551417,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Snorlax EX2",
+      "normal_bettors": 13,
+      "win_streak": 1
+    },
+    "sum": 144748607,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 45136
+    },
+    "date": 1797601042052,
+    "duration": 206201,
+    "left": {
+      "bet_amount": 636217,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Ruby rose",
+      "normal_bettors": 13,
+      "win_streak": -11
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4735832,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 15,
+      "name": "Psylocke mvc2",
+      "normal_bettors": 36,
+      "win_streak": -2
+    },
+    "sum": 144751732,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1797601172050,
+    "duration": 69998,
+    "left": {
+      "bet_amount": 1610073,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 10,
+      "name": "Ssf2x dhalsim",
+      "normal_bettors": 23,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1028081,
+      "ignored_bettors": 14,
+      "illuminati_bettors": 6,
+      "name": "Another leona",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "sum": 145065456,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 2830
+    },
+    "date": 1797601298059,
+    "duration": 72005,
+    "left": {
+      "bet_amount": 834992,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Michael",
+      "normal_bettors": 18,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2215438,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 12,
+      "name": "Nmori_yagami",
+      "normal_bettors": 29,
+      "win_streak": -1
+    },
+    "sum": 145065455,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 24130
+    },
+    "date": 1797601472246,
+    "duration": 113994,
+    "left": {
+      "bet_amount": 1003409,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Thwomp",
+      "normal_bettors": 13,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1840294,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 10,
+      "name": "Kamen rider shadow rx",
+      "normal_bettors": 31,
+      "win_streak": -2
+    },
+    "sum": 145062625,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
