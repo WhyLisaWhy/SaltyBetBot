@@ -1086290,5 +1086290,113 @@
     "sum": 2969,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 3376
+    },
+    "date": 1797631555450,
+    "duration": 195997,
+    "left": {
+      "bet_amount": 198882,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 13,
+      "name": "Jedah",
+      "normal_bettors": 23,
+      "win_streak": 7
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 490971,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 13,
+      "name": "Human bo",
+      "normal_bettors": 35,
+      "win_streak": 6
+    },
+    "sum": 3376,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797631745652,
+    "duration": 130202,
+    "left": {
+      "bet_amount": 424433,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 17,
+      "name": "Ow the edge",
+      "normal_bettors": 44,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 202317,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Wolfgang Krauser",
+      "normal_bettors": 15,
+      "win_streak": 3
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 2287
+    },
+    "date": 1797631921963,
+    "duration": 116314,
+    "left": {
+      "bet_amount": 414089,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 14,
+      "name": "Revlius",
+      "normal_bettors": 33,
+      "win_streak": 8
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 237865,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Fei long hd",
+      "normal_bettors": 27,
+      "win_streak": 3
+    },
+    "sum": 2287,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 3594
+    },
+    "date": 1797632111851,
+    "duration": 129989,
+    "left": {
+      "bet_amount": 438563,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 15,
+      "name": "Dhalsim svc chaos",
+      "normal_bettors": 33,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 470338,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 15,
+      "name": "Shin saito",
+      "normal_bettors": 27,
+      "win_streak": 1
+    },
+    "sum": 3594,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
