@@ -1078595,5 +1078595,140 @@
     "sum": 144700864,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 31836
+    },
+    "date": 1797573712652,
+    "duration": 74003,
+    "left": {
+      "bet_amount": 2705074,
+      "ignored_bettors": 15,
+      "illuminati_bettors": 14,
+      "name": "Ryona",
+      "normal_bettors": 30,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 698047,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Bloodia EX3",
+      "normal_bettors": 15,
+      "win_streak": 1
+    },
+    "sum": 144699475,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 8634
+    },
+    "date": 1797573904851,
+    "duration": 130199,
+    "left": {
+      "bet_amount": 2338435,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 10,
+      "name": "Mr. kaze",
+      "normal_bettors": 19,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1039320,
+      "ignored_bettors": 15,
+      "illuminati_bettors": 7,
+      "name": "Kim as",
+      "normal_bettors": 24,
+      "win_streak": 1
+    },
+    "sum": 144707595,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 2993
+    },
+    "date": 1797574129052,
+    "duration": 164170,
+    "left": {
+      "bet_amount": 1663042,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Bonobono",
+      "normal_bettors": 17,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1269229,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 9,
+      "name": "Weiss ritter",
+      "normal_bettors": 27,
+      "win_streak": 0
+    },
+    "sum": 144711419,
+    "tier": "P",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 2575
+    },
+    "date": 1797574359252,
+    "duration": 200201,
+    "left": {
+      "bet_amount": 802238,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Baltan",
+      "normal_bettors": 12,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1719472,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 10,
+      "name": "Wendy",
+      "normal_bettors": 29,
+      "win_streak": 4
+    },
+    "sum": 144713700,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 20573
+    },
+    "date": 1797574549452,
+    "duration": 134200,
+    "left": {
+      "bet_amount": 1003496,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 7,
+      "name": "Yuki morikawa",
+      "normal_bettors": 24,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1412748,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 8,
+      "name": "Armor lord",
+      "normal_bettors": 21,
+      "win_streak": -2
+    },
+    "sum": 144719202,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
