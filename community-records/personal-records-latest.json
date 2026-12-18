@@ -1076489,5 +1076489,113 @@
     "sum": 144626028,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 28945
+    },
+    "date": 1797554107851,
+    "duration": 49993,
+    "left": {
+      "bet_amount": 1617093,
+      "ignored_bettors": 14,
+      "illuminati_bettors": 7,
+      "name": "Dormammu",
+      "normal_bettors": 23,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1134725,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 10,
+      "name": "Alucks",
+      "normal_bettors": 22,
+      "win_streak": 4
+    },
+    "sum": 144588132,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1797554261853,
+    "duration": 94004,
+    "left": {
+      "bet_amount": 620675,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Baseballman",
+      "normal_bettors": 11,
+      "win_streak": -7
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 7773178,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 13,
+      "name": "Kim wu ki2",
+      "normal_bettors": 37,
+      "win_streak": -2
+    },
+    "sum": 144559187,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 32433
+    },
+    "date": 1797554464070,
+    "duration": 140019,
+    "left": {
+      "bet_amount": 2390623,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 11,
+      "name": "Galmnk",
+      "normal_bettors": 33,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 941283,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Timothy hawk",
+      "normal_bettors": 14,
+      "win_streak": -2
+    },
+    "sum": 144559188,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 19633
+    },
+    "date": 1797554654249,
+    "duration": 129998,
+    "left": {
+      "bet_amount": 3019146,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 15,
+      "name": "Boss black battler",
+      "normal_bettors": 32,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 578704,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "A-rei",
+      "normal_bettors": 14,
+      "win_streak": -7
+    },
+    "sum": 144638817,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
