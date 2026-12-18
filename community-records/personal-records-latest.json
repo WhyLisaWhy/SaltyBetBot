@@ -1076759,5 +1076759,59 @@
     "sum": 144623669,
     "tier": "X",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 35728
+    },
+    "date": 1797555895249,
+    "duration": 114200,
+    "left": {
+      "bet_amount": 2512395,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 12,
+      "name": "Old goku",
+      "normal_bettors": 22,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2825453,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 10,
+      "name": "Ciel kagura",
+      "normal_bettors": 30,
+      "win_streak": -1
+    },
+    "sum": 144624589,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 23866
+    },
+    "date": 1797556126251,
+    "duration": 165001,
+    "left": {
+      "bet_amount": 2047905,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 11,
+      "name": "Ryder ssj4",
+      "normal_bettors": 32,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1226941,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Frieza EX3",
+      "normal_bettors": 15,
+      "win_streak": 1
+    },
+    "sum": 144588861,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
