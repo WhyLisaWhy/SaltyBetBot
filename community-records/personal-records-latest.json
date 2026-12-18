@@ -1077218,5 +1077218,113 @@
     "sum": 3470,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 11502
+    },
+    "date": 1797564933846,
+    "duration": 109994,
+    "left": {
+      "bet_amount": 623999,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Kensuke kudou",
+      "normal_bettors": 17,
+      "win_streak": -12
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3071290,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 17,
+      "name": "Mech.hisui 404",
+      "normal_bettors": 37,
+      "win_streak": 1
+    },
+    "sum": 144609664,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 42330
+    },
+    "date": 1797565176057,
+    "duration": 182209,
+    "left": {
+      "bet_amount": 523628,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Thalia",
+      "normal_bettors": 19,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2479015,
+      "ignored_bettors": 14,
+      "illuminati_bettors": 14,
+      "name": "Honoka",
+      "normal_bettors": 30,
+      "win_streak": -1
+    },
+    "sum": 144611993,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 16062
+    },
+    "date": 1797565306250,
+    "duration": 76202,
+    "left": {
+      "bet_amount": 1311497,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 10,
+      "name": "Hol horse & boingo",
+      "normal_bettors": 34,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1663987,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 9,
+      "name": "Wanda",
+      "normal_bettors": 16,
+      "win_streak": -4
+    },
+    "sum": 144620785,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 14268
+    },
+    "date": 1797565490248,
+    "duration": 123998,
+    "left": {
+      "bet_amount": 2114492,
+      "ignored_bettors": 14,
+      "illuminati_bettors": 15,
+      "name": "Rockman x",
+      "normal_bettors": 29,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 748079,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Demitri EX3",
+      "normal_bettors": 15,
+      "win_streak": -3
+    },
+    "sum": 144640918,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
