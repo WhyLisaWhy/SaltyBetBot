@@ -1080026,5 +1080026,113 @@
     "sum": 11404,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 12711
+    },
+    "date": 1797583708449,
+    "duration": 160003,
+    "left": {
+      "bet_amount": 130919,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Tam tam",
+      "normal_bettors": 17,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 316005,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 14,
+      "name": "Kusanagi xiii",
+      "normal_bettors": 36,
+      "win_streak": 2
+    },
+    "sum": 12711,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 17774
+    },
+    "date": 1797583930648,
+    "duration": 166198,
+    "left": {
+      "bet_amount": 210459,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 11,
+      "name": "Hawk",
+      "normal_bettors": 23,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 284155,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Dante M",
+      "normal_bettors": 28,
+      "win_streak": -2
+    },
+    "sum": 17774,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1797584110843,
+    "duration": 126196,
+    "left": {
+      "bet_amount": 129687,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "No.6 akatsuki",
+      "normal_bettors": 25,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 410783,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 15,
+      "name": "G-phoenix",
+      "normal_bettors": 28,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 2038
+    },
+    "date": 1797584381049,
+    "duration": 216199,
+    "left": {
+      "bet_amount": 430935,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 11,
+      "name": "Miu_kurosaki",
+      "normal_bettors": 30,
+      "win_streak": 7
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 148078,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Sonia rotd",
+      "normal_bettors": 23,
+      "win_streak": 1
+    },
+    "sum": 2038,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
