@@ -1083941,5 +1083941,113 @@
     "sum": 144972369,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 802
+    },
+    "date": 1797616041450,
+    "duration": 140183,
+    "left": {
+      "bet_amount": 2810164,
+      "ignored_bettors": 14,
+      "illuminati_bettors": 10,
+      "name": "Kon-el",
+      "normal_bettors": 22,
+      "win_streak": 0
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 850031,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Lobaut",
+      "normal_bettors": 22,
+      "win_streak": 0
+    },
+    "sum": 144948534,
+    "tier": "P",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1897
+    },
+    "date": 1797616295650,
+    "duration": 200195,
+    "left": {
+      "bet_amount": 888833,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Dodo",
+      "normal_bettors": 12,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2007317,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 10,
+      "name": "Cody AC",
+      "normal_bettors": 34,
+      "win_streak": -1
+    },
+    "sum": 144947732,
+    "tier": "P",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 11288
+    },
+    "date": 1797616465653,
+    "duration": 110003,
+    "left": {
+      "bet_amount": 1135319,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Iori xiii",
+      "normal_bettors": 15,
+      "win_streak": -5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1597364,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 9,
+      "name": "Nyu",
+      "normal_bettors": 29,
+      "win_streak": -2
+    },
+    "sum": 144952008,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 4222
+    },
+    "date": 1797616635852,
+    "duration": 110154,
+    "left": {
+      "bet_amount": 813386,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Gyakutai-ojisan",
+      "normal_bettors": 11,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2453030,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 11,
+      "name": "No.9",
+      "normal_bettors": 37,
+      "win_streak": -1
+    },
+    "sum": 144967734,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
