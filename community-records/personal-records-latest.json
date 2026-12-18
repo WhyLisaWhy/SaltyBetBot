@@ -1086398,5 +1086398,86 @@
     "sum": 3594,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797632342094,
+    "duration": 176043,
+    "left": {
+      "bet_amount": 684442,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 22,
+      "name": "Jedah",
+      "normal_bettors": 43,
+      "win_streak": 8
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 265695,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Ow the edge",
+      "normal_bettors": 17,
+      "win_streak": 2
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 2151
+    },
+    "date": 1797632586249,
+    "duration": 183934,
+    "left": {
+      "bet_amount": 566493,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 18,
+      "name": "Revlius",
+      "normal_bettors": 40,
+      "win_streak": 9
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 414192,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Shin saito",
+      "normal_bettors": 21,
+      "win_streak": 2
+    },
+    "sum": 2151,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 3718
+    },
+    "date": 1797632874253,
+    "duration": 231778,
+    "left": {
+      "bet_amount": 207023,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Jedah",
+      "normal_bettors": 23,
+      "win_streak": 9
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 823684,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 19,
+      "name": "Revlius",
+      "normal_bettors": 35,
+      "win_streak": 9
+    },
+    "sum": 3718,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
