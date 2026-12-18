@@ -1081133,5 +1081133,140 @@
     "sum": 144694750,
     "tier": "P",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 24201
+    },
+    "date": 1797593686251,
+    "duration": 142199,
+    "left": {
+      "bet_amount": 1097752,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Zenryoku",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1203821,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 6,
+      "name": "Miko sd",
+      "normal_bettors": 28,
+      "win_streak": -1
+    },
+    "sum": 144694789,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 25350
+    },
+    "date": 1797593840252,
+    "duration": 93999,
+    "left": {
+      "bet_amount": 905420,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Werleck EX3",
+      "normal_bettors": 13,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1649919,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 9,
+      "name": "Heidern as",
+      "normal_bettors": 32,
+      "win_streak": 2
+    },
+    "sum": 144716423,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 18317
+    },
+    "date": 1797594130444,
+    "duration": 223993,
+    "left": {
+      "bet_amount": 809651,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Underdog",
+      "normal_bettors": 12,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1733790,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 11,
+      "name": "Phantomsheet",
+      "normal_bettors": 30,
+      "win_streak": -1
+    },
+    "sum": 144691073,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 12524
+    },
+    "date": 1797594366651,
+    "duration": 180003,
+    "left": {
+      "bet_amount": 934088,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "White rbdm-kof",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1416791,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 8,
+      "name": "Arisa",
+      "normal_bettors": 27,
+      "win_streak": 3
+    },
+    "sum": 144729430,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 4590
+    },
+    "date": 1797594516852,
+    "duration": 89996,
+    "left": {
+      "bet_amount": 552996,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Custom shinobi shou",
+      "normal_bettors": 12,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 6411337,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 16,
+      "name": "Tam-tam nrf",
+      "normal_bettors": 35,
+      "win_streak": -1
+    },
+    "sum": 144716906,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
