@@ -1080242,5 +1080242,59 @@
     "sum": 3600,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1797585491851,
+    "duration": 144200,
+    "left": {
+      "bet_amount": 529456,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 15,
+      "name": "Rugal bernstein",
+      "normal_bettors": 34,
+      "win_streak": 6
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 518882,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 12,
+      "name": "G-phoenix",
+      "normal_bettors": 20,
+      "win_streak": 3
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 3127
+    },
+    "date": 1797585741253,
+    "duration": 193401,
+    "left": {
+      "bet_amount": 402644,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Sonia rotd",
+      "normal_bettors": 12,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 855731,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 19,
+      "name": "G-phoenix",
+      "normal_bettors": 44,
+      "win_streak": 3
+    },
+    "sum": 3127,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
