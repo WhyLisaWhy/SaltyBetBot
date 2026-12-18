@@ -1080863,5 +1080863,140 @@
     "sum": 144680846,
     "tier": "P",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 24432
+    },
+    "date": 1797591816650,
+    "duration": 159999,
+    "left": {
+      "bet_amount": 2880101,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 13,
+      "name": "Akane inuwaka ex",
+      "normal_bettors": 31,
+      "win_streak": 5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 571892,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Red tornado ex",
+      "normal_bettors": 12,
+      "win_streak": -4
+    },
+    "sum": 144679823,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 12299
+    },
+    "date": 1797591976853,
+    "duration": 100005,
+    "left": {
+      "bet_amount": 2210458,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 12,
+      "name": "Setsuna 02um",
+      "normal_bettors": 24,
+      "win_streak": -5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 797371,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Gouki",
+      "normal_bettors": 18,
+      "win_streak": -2
+    },
+    "sum": 144684634,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 27200
+    },
+    "date": 1797592177051,
+    "duration": 140201,
+    "left": {
+      "bet_amount": 2375412,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 11,
+      "name": "Dink smallwood",
+      "normal_bettors": 33,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 767942,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "F91",
+      "normal_bettors": 15,
+      "win_streak": 1
+    },
+    "sum": 144689047,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 29314
+    },
+    "date": 1797592399250,
+    "duration": 172200,
+    "left": {
+      "bet_amount": 1624463,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 8,
+      "name": "Zangeese",
+      "normal_bettors": 29,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 895146,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 7,
+      "name": "Card gunner",
+      "normal_bettors": 11,
+      "win_streak": -5
+    },
+    "sum": 144661847,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 36901
+    },
+    "date": 1797592553251,
+    "duration": 99999,
+    "left": {
+      "bet_amount": 2464230,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 10,
+      "name": "Scarlet devil",
+      "normal_bettors": 20,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1322198,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Turbo ryu",
+      "normal_bettors": 24,
+      "win_streak": 1
+    },
+    "sum": 144632533,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
