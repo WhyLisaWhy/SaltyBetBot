@@ -1080485,5 +1080485,86 @@
     "sum": 144695166,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 8872
+    },
+    "date": 1797589268650,
+    "duration": 115998,
+    "left": {
+      "bet_amount": 2899225,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 15,
+      "name": "Alien guts",
+      "normal_bettors": 24,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 727779,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Natural miku",
+      "normal_bettors": 17,
+      "win_streak": 5
+    },
+    "sum": 144696474,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 9479
+    },
+    "date": 1797589472852,
+    "duration": 140002,
+    "left": {
+      "bet_amount": 922232,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 4,
+      "name": "Gokuraku tarou",
+      "normal_bettors": 17,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3270643,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 12,
+      "name": "Spelunker",
+      "normal_bettors": 26,
+      "win_streak": 0
+    },
+    "sum": 144698695,
+    "tier": "P",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 36411
+    },
+    "date": 1797589633049,
+    "duration": 94200,
+    "left": {
+      "bet_amount": 4221649,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 10,
+      "name": "Invoker",
+      "normal_bettors": 32,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1025829,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Scarlet devil",
+      "normal_bettors": 14,
+      "win_streak": 3
+    },
+    "sum": 144731970,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
