@@ -1081754,5 +1081754,113 @@
     "sum": 144726053,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 14427
+    },
+    "date": 1797598317853,
+    "duration": 180201,
+    "left": {
+      "bet_amount": 1000643,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Mr. bardock",
+      "normal_bettors": 12,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1856807,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 9,
+      "name": "Hancock EX",
+      "normal_bettors": 32,
+      "win_streak": 6
+    },
+    "sum": 144726054,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 35675
+    },
+    "date": 1797598512053,
+    "duration": 134201,
+    "left": {
+      "bet_amount": 2056189,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 13,
+      "name": "Miopinja",
+      "normal_bettors": 27,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 860955,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 2,
+      "name": "Mamizou EX",
+      "normal_bettors": 17,
+      "win_streak": 1
+    },
+    "sum": 144711627,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 22509
+    },
+    "date": 1797598642050,
+    "duration": 69999,
+    "left": {
+      "bet_amount": 1812142,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 9,
+      "name": "Aiwhen",
+      "normal_bettors": 27,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 835638,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Kaeru(chrono)",
+      "normal_bettors": 17,
+      "win_streak": 1
+    },
+    "sum": 144675952,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 35943
+    },
+    "date": 1797598868252,
+    "duration": 164200,
+    "left": {
+      "bet_amount": 628596,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Raiden EX",
+      "normal_bettors": 12,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2899699,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 15,
+      "name": "Shana_k",
+      "normal_bettors": 33,
+      "win_streak": -1
+    },
+    "sum": 144723485,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
