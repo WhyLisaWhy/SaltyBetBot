@@ -1079702,5 +1079702,113 @@
     "sum": 144686044,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 11668
+    },
+    "date": 1797581160449,
+    "duration": 125998,
+    "left": {
+      "bet_amount": 353328,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Unrock howard",
+      "normal_bettors": 9,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3808200,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 16,
+      "name": "I wanna be the ryu",
+      "normal_bettors": 35,
+      "win_streak": -1
+    },
+    "sum": 144686043,
+    "tier": "X",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 22851
+    },
+    "date": 1797581400664,
+    "duration": 180014,
+    "left": {
+      "bet_amount": 4535008,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 13,
+      "name": "Gonzales",
+      "normal_bettors": 35,
+      "win_streak": 9
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1137485,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Aqua mp",
+      "normal_bettors": 11,
+      "win_streak": -1
+    },
+    "sum": 144674375,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 22285
+    },
+    "date": 1797581580848,
+    "duration": 119998,
+    "left": {
+      "bet_amount": 1759093,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 10,
+      "name": "Debonea",
+      "normal_bettors": 22,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 650140,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Evil zodiac",
+      "normal_bettors": 20,
+      "win_streak": -2
+    },
+    "sum": 144680078,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 23863
+    },
+    "date": 1797581747051,
+    "duration": 100200,
+    "left": {
+      "bet_amount": 835242,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Cure black",
+      "normal_bettors": 15,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1377902,
+      "ignored_bettors": 15,
+      "illuminati_bettors": 11,
+      "name": "Fire sonic",
+      "normal_bettors": 27,
+      "win_streak": 1
+    },
+    "sum": 144657793,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
