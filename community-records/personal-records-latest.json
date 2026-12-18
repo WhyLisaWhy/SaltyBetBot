@@ -1082807,5 +1082807,113 @@
     "sum": 144978811,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 5216
+    },
+    "date": 1797605483450,
+    "duration": 83951,
+    "left": {
+      "bet_amount": 2155026,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 12,
+      "name": "Yukiko amagi",
+      "normal_bettors": 29,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 946737,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Akane tendo",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "sum": 144956413,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 30829
+    },
+    "date": 1797605689654,
+    "duration": 150203,
+    "left": {
+      "bet_amount": 934157,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Kang rotd",
+      "normal_bettors": 12,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1757034,
+      "ignored_bettors": 15,
+      "illuminati_bettors": 12,
+      "name": "Napalmman",
+      "normal_bettors": 32,
+      "win_streak": 3
+    },
+    "sum": 144951197,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 21253
+    },
+    "date": 1797605889852,
+    "duration": 140202,
+    "left": {
+      "bet_amount": 2429481,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 14,
+      "name": "Shiena bee",
+      "normal_bettors": 30,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1076626,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 8,
+      "name": "Soga no tojiko",
+      "normal_bettors": 13,
+      "win_streak": -4
+    },
+    "sum": 144920368,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 4758
+    },
+    "date": 1797606019891,
+    "duration": 70038,
+    "left": {
+      "bet_amount": 1864688,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 10,
+      "name": "Ness",
+      "normal_bettors": 19,
+      "win_streak": -5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1647729,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 9,
+      "name": "Chiel",
+      "normal_bettors": 27,
+      "win_streak": -2
+    },
+    "sum": 144899115,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
