@@ -1079810,5 +1079810,140 @@
     "sum": 144657793,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 32403
+    },
+    "date": 1797581917252,
+    "duration": 116199,
+    "left": {
+      "bet_amount": 932663,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 6,
+      "name": "Lilith",
+      "normal_bettors": 23,
+      "win_streak": 5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1454801,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 10,
+      "name": "Ultraman tiga",
+      "normal_bettors": 21,
+      "win_streak": -1
+    },
+    "sum": 144672012,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 29964
+    },
+    "date": 1797582087251,
+    "duration": 100001,
+    "left": {
+      "bet_amount": 527784,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Leona",
+      "normal_bettors": 11,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1990785,
+      "ignored_bettors": 15,
+      "illuminati_bettors": 12,
+      "name": "Mystic gohan EX5",
+      "normal_bettors": 30,
+      "win_streak": -3
+    },
+    "sum": 144720859,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 18534
+    },
+    "date": 1797582234853,
+    "duration": 83602,
+    "left": {
+      "bet_amount": 1610686,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 11,
+      "name": "Omega adelheid",
+      "normal_bettors": 25,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1689990,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Satsujinki",
+      "normal_bettors": 22,
+      "win_streak": -9
+    },
+    "sum": 144690895,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797582617646,
+    "duration": 109998,
+    "left": {
+      "bet_amount": 149066,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 16,
+      "name": "Miu_kurosaki",
+      "normal_bettors": 37,
+      "win_streak": 6
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 57905,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Doppo orochi",
+      "normal_bettors": 20,
+      "win_streak": -5
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 2146
+    },
+    "date": 1797582817853,
+    "duration": 140201,
+    "left": {
+      "bet_amount": 189393,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 15,
+      "name": "Sonia rotd",
+      "normal_bettors": 39,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 54190,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Ghetsis head",
+      "normal_bettors": 15,
+      "win_streak": -4
+    },
+    "sum": 2146,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
