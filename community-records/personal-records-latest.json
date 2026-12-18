@@ -1076813,5 +1076813,113 @@
     "sum": 144588861,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1797556671645,
+    "duration": 276195,
+    "left": {
+      "bet_amount": 76266,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Thomas the tanky engine",
+      "normal_bettors": 24,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 142170,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 15,
+      "name": "Rambo",
+      "normal_bettors": 37,
+      "win_streak": -1
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 2373
+    },
+    "date": 1797556857849,
+    "duration": 129984,
+    "left": {
+      "bet_amount": 56968,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Tails",
+      "normal_bettors": 18,
+      "win_streak": -8
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 228813,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 19,
+      "name": "Li xiangfei",
+      "normal_bettors": 42,
+      "win_streak": 1
+    },
+    "sum": 2373,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 2958
+    },
+    "date": 1797557182052,
+    "duration": 264203,
+    "left": {
+      "bet_amount": 262239,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 17,
+      "name": "Ryu sfxt",
+      "normal_bettors": 47,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 75826,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Moses maddigan",
+      "normal_bettors": 17,
+      "win_streak": 1
+    },
+    "sum": 2958,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 3804
+    },
+    "date": 1797557442261,
+    "duration": 200012,
+    "left": {
+      "bet_amount": 145344,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "S.clara",
+      "normal_bettors": 29,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 228341,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 12,
+      "name": "Hanzor",
+      "normal_bettors": 38,
+      "win_streak": -2
+    },
+    "sum": 3804,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
