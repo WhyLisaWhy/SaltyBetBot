@@ -1097304,5 +1097304,113 @@
     "sum": 146264808,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 25883
+    },
+    "date": 1797714180063,
+    "duration": 120008,
+    "left": {
+      "bet_amount": 1815804,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 8,
+      "name": "Deluxe chipp",
+      "normal_bettors": 27,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2082994,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 10,
+      "name": "Margaretha_solin",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "sum": 146287740,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 25451
+    },
+    "date": 1797714290053,
+    "duration": 54001,
+    "left": {
+      "bet_amount": 993109,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Creeper",
+      "normal_bettors": 21,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2437952,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 11,
+      "name": "Elias patrick v1.55",
+      "normal_bettors": 24,
+      "win_streak": -3
+    },
+    "sum": 146261857,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1615
+    },
+    "date": 1797714502249,
+    "duration": 145996,
+    "left": {
+      "bet_amount": 8156403,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 9,
+      "name": "Crash EX",
+      "normal_bettors": 36,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 775961,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Labrys",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "sum": 146322775,
+    "tier": "P",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 5315
+    },
+    "date": 1797714662454,
+    "duration": 100202,
+    "left": {
+      "bet_amount": 561393,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Lucky jordan",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 5677223,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 16,
+      "name": "Voltage zero",
+      "normal_bettors": 37,
+      "win_streak": -1
+    },
+    "sum": 146322929,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
