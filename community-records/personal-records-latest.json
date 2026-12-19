@@ -1090880,5 +1090880,86 @@
     "sum": 145503830,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 665
+    },
+    "date": 1797667507298,
+    "duration": 75995,
+    "left": {
+      "bet_amount": 4570740,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 11,
+      "name": "Asuras",
+      "normal_bettors": 32,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 701254,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Tia langray",
+      "normal_bettors": 15,
+      "win_streak": -2
+    },
+    "sum": 145509433,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 15391
+    },
+    "date": 1797667737461,
+    "duration": 176168,
+    "left": {
+      "bet_amount": 5223079,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 14,
+      "name": "Rario",
+      "normal_bettors": 34,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 736027,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Capella",
+      "normal_bettors": 13,
+      "win_streak": 2
+    },
+    "sum": 145509536,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 23852
+    },
+    "date": 1797667923648,
+    "duration": 126202,
+    "left": {
+      "bet_amount": 904622,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Angela EX",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1476692,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 10,
+      "name": "Alvin the chipmunk",
+      "normal_bettors": 25,
+      "win_streak": 2
+    },
+    "sum": 145494145,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
