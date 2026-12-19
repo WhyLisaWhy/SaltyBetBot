@@ -1091366,5 +1091366,113 @@
     "sum": 145683414,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1797670911853,
+    "duration": 163994,
+    "left": {
+      "bet_amount": 1638153,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Hornet man",
+      "normal_bettors": 24,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1466112,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 9,
+      "name": "Robo-segalow",
+      "normal_bettors": 22,
+      "win_streak": 5
+    },
+    "sum": 145689077,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 19741
+    },
+    "date": 1797671068054,
+    "duration": 100003,
+    "left": {
+      "bet_amount": 1064045,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Terry_ff3rb",
+      "normal_bettors": 17,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 943065,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 8,
+      "name": "Yui emelia",
+      "normal_bettors": 25,
+      "win_streak": 4
+    },
+    "sum": 145689076,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 28007
+    },
+    "date": 1797671242254,
+    "duration": 114202,
+    "left": {
+      "bet_amount": 899583,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Rainbow meiling",
+      "normal_bettors": 14,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1462777,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 8,
+      "name": "Maoh",
+      "normal_bettors": 29,
+      "win_streak": 6
+    },
+    "sum": 145710893,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 17929
+    },
+    "date": 1797671388258,
+    "duration": 79985,
+    "left": {
+      "bet_amount": 1768033,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 9,
+      "name": "Lady ignis",
+      "normal_bettors": 33,
+      "win_streak": 8
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1193851,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 8,
+      "name": "Real beavis",
+      "normal_bettors": 13,
+      "win_streak": -5
+    },
+    "sum": 145755060,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
