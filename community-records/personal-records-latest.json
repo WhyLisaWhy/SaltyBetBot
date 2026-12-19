@@ -1095684,5 +1095684,32 @@
     "sum": 2333,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 4590
+    },
+    "date": 1797702653050,
+    "duration": 196200,
+    "left": {
+      "bet_amount": 117370,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Red frame",
+      "normal_bettors": 16,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 567496,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 15,
+      "name": "Zhenhua lou",
+      "normal_bettors": 44,
+      "win_streak": 3
+    },
+    "sum": 4590,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
