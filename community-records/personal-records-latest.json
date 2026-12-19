@@ -1091123,5 +1091123,113 @@
     "sum": 145546563,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 18767
+    },
+    "date": 1797669274652,
+    "duration": 140200,
+    "left": {
+      "bet_amount": 4333853,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 15,
+      "name": "Orochi nagamori",
+      "normal_bettors": 32,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 451489,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 4,
+      "name": "Goku el dios excelente",
+      "normal_bettors": 10,
+      "win_streak": -3
+    },
+    "sum": 145587389,
+    "tier": "X",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 54062
+    },
+    "date": 1797669460875,
+    "duration": 126221,
+    "left": {
+      "bet_amount": 905320,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 7,
+      "name": "Alice carrol",
+      "normal_bettors": 27,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1077470,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Mvc2 iceman",
+      "normal_bettors": 12,
+      "win_streak": -2
+    },
+    "sum": 145589336,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 29593
+    },
+    "date": 1797669675053,
+    "duration": 154200,
+    "left": {
+      "bet_amount": 524349,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Shen EX2",
+      "normal_bettors": 10,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2323790,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 10,
+      "name": "Piccolo EX3",
+      "normal_bettors": 33,
+      "win_streak": 2
+    },
+    "sum": 145650053,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 18189
+    },
+    "date": 1797669821052,
+    "duration": 85999,
+    "left": {
+      "bet_amount": 1054745,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Ringlerun",
+      "normal_bettors": 17,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1143838,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 7,
+      "name": "Testament",
+      "normal_bettors": 23,
+      "win_streak": 2
+    },
+    "sum": 145656647,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
