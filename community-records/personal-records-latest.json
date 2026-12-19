@@ -1095873,5 +1095873,140 @@
     "sum": 146057683,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 280
+    },
+    "date": 1797705101051,
+    "duration": 210201,
+    "left": {
+      "bet_amount": 2674103,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 10,
+      "name": "Izura",
+      "normal_bettors": 24,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1756399,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 6,
+      "name": "Chansey",
+      "normal_bettors": 17,
+      "win_streak": -3
+    },
+    "sum": 146070650,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 31771
+    },
+    "date": 1797705291261,
+    "duration": 130211,
+    "left": {
+      "bet_amount": 782829,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Lunasa",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1384055,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 7,
+      "name": "Sanzou kongoumaru",
+      "normal_bettors": 31,
+      "win_streak": -3
+    },
+    "sum": 146070834,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 21890
+    },
+    "date": 1797705541526,
+    "duration": 180274,
+    "left": {
+      "bet_amount": 1549887,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 10,
+      "name": "Lemeza",
+      "normal_bettors": 31,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1349130,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 6,
+      "name": "Final bison",
+      "normal_bettors": 14,
+      "win_streak": 1
+    },
+    "sum": 146088401,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 5647
+    },
+    "date": 1797705687448,
+    "duration": 85996,
+    "left": {
+      "bet_amount": 949507,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Wally West",
+      "normal_bettors": 15,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3604546,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 15,
+      "name": "Goku mythos",
+      "normal_bettors": 35,
+      "win_streak": -1
+    },
+    "sum": 146066511,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 9188
+    },
+    "date": 1797705893651,
+    "duration": 146199,
+    "left": {
+      "bet_amount": 1328161,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 9,
+      "name": "G_raging",
+      "normal_bettors": 25,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1061570,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Prinny",
+      "normal_bettors": 21,
+      "win_streak": -1
+    },
+    "sum": 146067997,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
