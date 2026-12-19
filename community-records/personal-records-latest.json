@@ -1097034,5 +1097034,140 @@
     "sum": 146150551,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 19021
+    },
+    "date": 1797712548850,
+    "duration": 180199,
+    "left": {
+      "bet_amount": 1137714,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 5,
+      "name": "Johnny(coh)",
+      "normal_bettors": 19,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 998017,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 9,
+      "name": "Koishi komeiji",
+      "normal_bettors": 24,
+      "win_streak": -2
+    },
+    "sum": 146156219,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 541
+    },
+    "date": 1797712682852,
+    "duration": 73798,
+    "left": {
+      "bet_amount": 3632698,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 10,
+      "name": "Riki_k",
+      "normal_bettors": 32,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1293577,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Jeice",
+      "normal_bettors": 16,
+      "win_streak": 2
+    },
+    "sum": 146137198,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 19392
+    },
+    "date": 1797712849048,
+    "duration": 105999,
+    "left": {
+      "bet_amount": 1870128,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 8,
+      "name": "Tachibana ukyo",
+      "normal_bettors": 29,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2113620,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Jecht EX",
+      "normal_bettors": 20,
+      "win_streak": -3
+    },
+    "sum": 146137391,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 33312
+    },
+    "date": 1797713003056,
+    "duration": 94005,
+    "left": {
+      "bet_amount": 2083746,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 10,
+      "name": "Krauser",
+      "normal_bettors": 28,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1181622,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 5,
+      "name": "Trunks mvc",
+      "normal_bettors": 17,
+      "win_streak": 1
+    },
+    "sum": 146159083,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 12398
+    },
+    "date": 1797713149253,
+    "duration": 86005,
+    "left": {
+      "bet_amount": 1197306,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Sub-zero EX3",
+      "normal_bettors": 13,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2004236,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 11,
+      "name": "Shimako",
+      "normal_bettors": 34,
+      "win_streak": 1
+    },
+    "sum": 146216217,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
