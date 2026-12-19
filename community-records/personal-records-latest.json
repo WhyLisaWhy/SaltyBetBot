@@ -1095765,5 +1095765,113 @@
     "sum": 146028753,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 18860
+    },
+    "date": 1797704344451,
+    "duration": 144199,
+    "left": {
+      "bet_amount": 726067,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Monokuma",
+      "normal_bettors": 14,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2161855,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 10,
+      "name": "O_flan-var.2",
+      "normal_bettors": 35,
+      "win_streak": -2
+    },
+    "sum": 146029784,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 238
+    },
+    "date": 1797704516452,
+    "duration": 112005,
+    "left": {
+      "bet_amount": 6547942,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 11,
+      "name": "Binjyobrothers",
+      "normal_bettors": 32,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 751506,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Sheamus",
+      "normal_bettors": 15,
+      "win_streak": -4
+    },
+    "sum": 146084518,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 26863
+    },
+    "date": 1797704670651,
+    "duration": 100000,
+    "left": {
+      "bet_amount": 742145,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Belmod",
+      "normal_bettors": 12,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2461216,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 12,
+      "name": "Birdy",
+      "normal_bettors": 35,
+      "win_streak": 4
+    },
+    "sum": 146084546,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 21247
+    },
+    "date": 1797704830853,
+    "duration": 100201,
+    "left": {
+      "bet_amount": 964268,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Burter",
+      "normal_bettors": 14,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1558781,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 10,
+      "name": "Bubblun",
+      "normal_bettors": 30,
+      "win_streak": 1
+    },
+    "sum": 146057683,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
