@@ -1087775,5 +1087775,113 @@
     "sum": 145060828,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 24929
+    },
+    "date": 1797643194651,
+    "duration": 106201,
+    "left": {
+      "bet_amount": 2170500,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 10,
+      "name": "A-yuki",
+      "normal_bettors": 25,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 698492,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Huriken",
+      "normal_bettors": 22,
+      "win_streak": 3
+    },
+    "sum": 145052854,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 20000
+    },
+    "date": 1797643354652,
+    "duration": 100001,
+    "left": {
+      "bet_amount": 1118561,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Rasetsumaru",
+      "normal_bettors": 15,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2626970,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 14,
+      "name": "Zorororonoa",
+      "normal_bettors": 34,
+      "win_streak": 8
+    },
+    "sum": 145027925,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 29956
+    },
+    "date": 1797643504852,
+    "duration": 90202,
+    "left": {
+      "bet_amount": 2098581,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 11,
+      "name": "Kill bill uma-ex",
+      "normal_bettors": 34,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 788188,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 8,
+      "name": "Ecoco EX3",
+      "normal_bettors": 12,
+      "win_streak": -5
+    },
+    "sum": 145007925,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 20970
+    },
+    "date": 1797643715049,
+    "duration": 140198,
+    "left": {
+      "bet_amount": 2233274,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 9,
+      "name": "Tennma kazusanosuke",
+      "normal_bettors": 34,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 917503,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 9,
+      "name": "Mitsuru kirijo",
+      "normal_bettors": 12,
+      "win_streak": -4
+    },
+    "sum": 144977969,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
