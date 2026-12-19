@@ -1093875,5 +1093875,113 @@
     "sum": 145906750,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 25684
+    },
+    "date": 1797689899048,
+    "duration": 172195,
+    "left": {
+      "bet_amount": 5084634,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 11,
+      "name": "Fefnir",
+      "normal_bettors": 34,
+      "win_streak": 8
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 526929,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 5,
+      "name": "Sho nuff",
+      "normal_bettors": 12,
+      "win_streak": -14
+    },
+    "sum": 145912876,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 33766
+    },
+    "date": 1797690077253,
+    "duration": 120202,
+    "left": {
+      "bet_amount": 635288,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Atari dragon EX2",
+      "normal_bettors": 12,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2673844,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 12,
+      "name": "Evil ryu ssf'2 plus",
+      "normal_bettors": 33,
+      "win_streak": 4
+    },
+    "sum": 145915525,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 27273
+    },
+    "date": 1797690237252,
+    "duration": 103999,
+    "left": {
+      "bet_amount": 686415,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Rb2bob",
+      "normal_bettors": 12,
+      "win_streak": -10
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2095991,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 12,
+      "name": "General",
+      "normal_bettors": 31,
+      "win_streak": -2
+    },
+    "sum": 145881759,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 12074
+    },
+    "date": 1797690497452,
+    "duration": 204201,
+    "left": {
+      "bet_amount": 374015,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Omega rugal cvs",
+      "normal_bettors": 8,
+      "win_streak": -8
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 6802846,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 13,
+      "name": "Kongou-s",
+      "normal_bettors": 37,
+      "win_streak": 3
+    },
+    "sum": 145890576,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
