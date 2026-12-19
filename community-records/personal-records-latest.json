@@ -1088909,5 +1088909,113 @@
     "sum": 145118838,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 8886
+    },
+    "date": 1797650374255,
+    "duration": 110203,
+    "left": {
+      "bet_amount": 451307,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Blizzard",
+      "normal_bettors": 8,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2598863,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 11,
+      "name": "False valkyrie",
+      "normal_bettors": 40,
+      "win_streak": 10
+    },
+    "sum": 145139863,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 31019
+    },
+    "date": 1797650570449,
+    "duration": 130156,
+    "left": {
+      "bet_amount": 858604,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 7,
+      "name": "Voltz",
+      "normal_bettors": 18,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1024725,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 8,
+      "name": "Kunoichi nwa",
+      "normal_bettors": 22,
+      "win_streak": -4
+    },
+    "sum": 145141401,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 20603
+    },
+    "date": 1797650746452,
+    "duration": 115996,
+    "left": {
+      "bet_amount": 2129634,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 11,
+      "name": "Rapid ayaka",
+      "normal_bettors": 28,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 667943,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Yugi(emanon)",
+      "normal_bettors": 18,
+      "win_streak": -1
+    },
+    "sum": 145110382,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 18569
+    },
+    "date": 1797650946652,
+    "duration": 145977,
+    "left": {
+      "bet_amount": 765229,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Ramparudo",
+      "normal_bettors": 16,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2592623,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 8,
+      "name": "Sanae kochiya",
+      "normal_bettors": 31,
+      "win_streak": -3
+    },
+    "sum": 145116783,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
