@@ -1095117,5 +1095117,113 @@
     "sum": 146046460,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 5724
+    },
+    "date": 1797698119656,
+    "duration": 124202,
+    "left": {
+      "bet_amount": 2662467,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 12,
+      "name": "Iwaminokami",
+      "normal_bettors": 35,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 585805,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Virginia mkv",
+      "normal_bettors": 9,
+      "win_streak": -2
+    },
+    "sum": 146046761,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 25187
+    },
+    "date": 1797698361864,
+    "duration": 180212,
+    "left": {
+      "bet_amount": 2670285,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 13,
+      "name": "Custom experimental boring laggy omk beato",
+      "normal_bettors": 32,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 654035,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Gene",
+      "normal_bettors": 15,
+      "win_streak": -2
+    },
+    "sum": 146048018,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1797698642051,
+    "duration": 80198,
+    "left": {
+      "bet_amount": 6673708,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 9,
+      "name": "Ralf",
+      "normal_bettors": 30,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 477310,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 4,
+      "name": "Piccolo daimaoh",
+      "normal_bettors": 12,
+      "win_streak": 1
+    },
+    "sum": 146054130,
+    "tier": "P",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 21722
+    },
+    "date": 1797698786053,
+    "duration": 90003,
+    "left": {
+      "bet_amount": 1052037,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Ryu sf3",
+      "normal_bettors": 17,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1421400,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 10,
+      "name": "Yu-by",
+      "normal_bettors": 22,
+      "win_streak": -3
+    },
+    "sum": 146054129,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
