@@ -1098625,5 +1098625,86 @@
     "sum": 7474,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 9979
+    },
+    "date": 1797723275249,
+    "duration": 230196,
+    "left": {
+      "bet_amount": 120164,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Blackmore",
+      "normal_bettors": 29,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 524160,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 10,
+      "name": "Rinfa",
+      "normal_bettors": 35,
+      "win_streak": 1
+    },
+    "sum": 9979,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 50171
+    },
+    "date": 1797723605452,
+    "duration": 270200,
+    "left": {
+      "bet_amount": 333544,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 9,
+      "name": "Lenja",
+      "normal_bettors": 38,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 367984,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Maggilla the dragon",
+      "normal_bettors": 27,
+      "win_streak": 1
+    },
+    "sum": 50171,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797723905664,
+    "duration": 240013,
+    "left": {
+      "bet_amount": 460863,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 11,
+      "name": "Ubu",
+      "normal_bettors": 45,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 401408,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Zoma ga",
+      "normal_bettors": 19,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
