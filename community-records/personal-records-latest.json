@@ -1087046,5 +1087046,113 @@
     "sum": 145135328,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 12194
+    },
+    "date": 1797638691052,
+    "duration": 94000,
+    "left": {
+      "bet_amount": 1795120,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 7,
+      "name": "Kickboxer",
+      "normal_bettors": 26,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1845421,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 10,
+      "name": "Yacopu",
+      "normal_bettors": 20,
+      "win_streak": -2
+    },
+    "sum": 145135329,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 14525
+    },
+    "date": 1797638937260,
+    "duration": 186209,
+    "left": {
+      "bet_amount": 513151,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "E-123 omega",
+      "normal_bettors": 12,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4323952,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 13,
+      "name": "Chrysalis",
+      "normal_bettors": 35,
+      "win_streak": 1
+    },
+    "sum": 145123135,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 25857
+    },
+    "date": 1797639117445,
+    "duration": 120189,
+    "left": {
+      "bet_amount": 1264145,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 7,
+      "name": "Nekomo",
+      "normal_bettors": 29,
+      "win_streak": 4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1330851,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Hirasaka hatsune-if",
+      "normal_bettors": 18,
+      "win_streak": -1
+    },
+    "sum": 145108610,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 19011
+    },
+    "date": 1797639277460,
+    "duration": 100015,
+    "left": {
+      "bet_amount": 1743186,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 8,
+      "name": "Supermariokart",
+      "normal_bettors": 30,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1189507,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 7,
+      "name": "Shizuo-ax",
+      "normal_bettors": 11,
+      "win_streak": -2
+    },
+    "sum": 145082753,
+    "tier": "X",
+    "winner": "Left"
   }
 ]
