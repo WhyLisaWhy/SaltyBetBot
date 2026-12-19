@@ -1095225,5 +1095225,113 @@
     "sum": 146054129,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 28720
+    },
+    "date": 1797699032253,
+    "duration": 186002,
+    "left": {
+      "bet_amount": 1181340,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Celesteela",
+      "normal_bettors": 20,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1116343,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 9,
+      "name": "Assasincross",
+      "normal_bettors": 22,
+      "win_streak": 1
+    },
+    "sum": 146069965,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 18717
+    },
+    "date": 1797699202452,
+    "duration": 105999,
+    "left": {
+      "bet_amount": 921344,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Ryougi_shiki",
+      "normal_bettors": 14,
+      "win_streak": -5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1694783,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 9,
+      "name": "Devo the cursed",
+      "normal_bettors": 30,
+      "win_streak": 3
+    },
+    "sum": 146041245,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 2342
+    },
+    "date": 1797699346453,
+    "duration": 89960,
+    "left": {
+      "bet_amount": 1962062,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Sodom sfa",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 922835,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 7,
+      "name": "Lf2 - rudolf",
+      "normal_bettors": 23,
+      "win_streak": 1
+    },
+    "sum": 146022528,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1797699507653,
+    "duration": 95001,
+    "left": {
+      "bet_amount": 3576590,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 11,
+      "name": "Blue colonel",
+      "normal_bettors": 39,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 647167,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Broly lssj4",
+      "normal_bettors": 11,
+      "win_streak": -8
+    },
+    "sum": 146020186,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
