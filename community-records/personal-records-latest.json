@@ -1092660,5 +1092660,32 @@
     "sum": 1661,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 2152
+    },
+    "date": 1797680918453,
+    "duration": 174801,
+    "left": {
+      "bet_amount": 167577,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 11,
+      "name": "Pipimi",
+      "normal_bettors": 25,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 907616,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 11,
+      "name": "Kaigen ishima",
+      "normal_bettors": 29,
+      "win_streak": 3
+    },
+    "sum": 2152,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
