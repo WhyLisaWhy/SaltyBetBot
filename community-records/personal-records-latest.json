@@ -1092257,5 +1092257,84 @@
     "sum": 145931251,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": "None",
+    "date": 1797677027053,
+    "duration": 80402,
+    "left": {
+      "bet_amount": 25432,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Fair akuma",
+      "normal_bettors": 15,
+      "win_streak": 7
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 204387,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 8,
+      "name": "Zen kasen ibaraki",
+      "normal_bettors": 30,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797677507261,
+    "duration": 214206,
+    "left": {
+      "bet_amount": 502287,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 13,
+      "name": "Pipimi",
+      "normal_bettors": 42,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 103267,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Nyamo EX",
+      "normal_bettors": 13,
+      "win_streak": -1
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1868
+    },
+    "date": 1797677747460,
+    "duration": 180202,
+    "left": {
+      "bet_amount": 566900,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 12,
+      "name": "Wendy",
+      "normal_bettors": 40,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 77897,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Rim silveria",
+      "normal_bettors": 14,
+      "win_streak": -3
+    },
+    "sum": 1868,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
