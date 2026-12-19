@@ -1088315,5 +1088315,113 @@
     "sum": 145197347,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 30299
+    },
+    "date": 1797646803454,
+    "duration": 240198,
+    "left": {
+      "bet_amount": 2439120,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 15,
+      "name": "Chris_gb",
+      "normal_bettors": 29,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 776256,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Ultimate weapon chise",
+      "normal_bettors": 13,
+      "win_streak": -3
+    },
+    "sum": 145246722,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 12469
+    },
+    "date": 1797646965652,
+    "duration": 106188,
+    "left": {
+      "bet_amount": 471843,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Erisnomia",
+      "normal_bettors": 11,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2210565,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 12,
+      "name": "The ferret",
+      "normal_bettors": 36,
+      "win_streak": -1
+    },
+    "sum": 145256247,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 2049
+    },
+    "date": 1797647119652,
+    "duration": 93999,
+    "left": {
+      "bet_amount": 1358297,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 7,
+      "name": "Yamazaki cvs2",
+      "normal_bettors": 17,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2519967,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 7,
+      "name": "Terry ex02",
+      "normal_bettors": 29,
+      "win_streak": 1
+    },
+    "sum": 145243778,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 21723
+    },
+    "date": 1797647269862,
+    "duration": 90208,
+    "left": {
+      "bet_amount": 1174934,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Alter donald",
+      "normal_bettors": 15,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1318872,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 9,
+      "name": "Mokou ulil",
+      "normal_bettors": 28,
+      "win_streak": 11
+    },
+    "sum": 145247574,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
