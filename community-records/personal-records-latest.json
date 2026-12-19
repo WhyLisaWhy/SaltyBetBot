@@ -1094820,5 +1094820,140 @@
     "sum": 145849870,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 16953
+    },
+    "date": 1797696188047,
+    "duration": 176195,
+    "left": {
+      "bet_amount": 454934,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 1,
+      "name": "Battler ushiromiya",
+      "normal_bettors": 10,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 8224798,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 13,
+      "name": "Shiki nanaya",
+      "normal_bettors": 33,
+      "win_streak": -1
+    },
+    "sum": 145857774,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1797696412254,
+    "duration": 164182,
+    "left": {
+      "bet_amount": 5975609,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Hannah",
+      "normal_bettors": 19,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 806297,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 5,
+      "name": "Ibuki IV",
+      "normal_bettors": 25,
+      "win_streak": -1
+    },
+    "sum": 145858710,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 15642
+    },
+    "date": 1797696578452,
+    "duration": 110199,
+    "left": {
+      "bet_amount": 717946,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Zx",
+      "normal_bettors": 14,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2568804,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 10,
+      "name": "Orchid",
+      "normal_bettors": 32,
+      "win_streak": -1
+    },
+    "sum": 145858709,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 27555
+    },
+    "date": 1797696752449,
+    "duration": 119994,
+    "left": {
+      "bet_amount": 1144738,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Genkai",
+      "normal_bettors": 11,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1585516,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 9,
+      "name": "Knight",
+      "normal_bettors": 32,
+      "win_streak": 4
+    },
+    "sum": 145863055,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 27152
+    },
+    "date": 1797696892653,
+    "duration": 80202,
+    "left": {
+      "bet_amount": 1253076,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 8,
+      "name": "D4 uesugi kensin",
+      "normal_bettors": 26,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1644272,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 9,
+      "name": "Yuda",
+      "normal_bettors": 15,
+      "win_streak": -9
+    },
+    "sum": 145900323,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
