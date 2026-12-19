@@ -1089557,5 +1089557,59 @@
     "sum": 3999,
     "tier": "X",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 25133
+    },
+    "date": 1797659685052,
+    "duration": 166001,
+    "left": {
+      "bet_amount": 1560543,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 10,
+      "name": "Genma",
+      "normal_bettors": 16,
+      "win_streak": -7
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 979338,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 7,
+      "name": "God kula",
+      "normal_bettors": 23,
+      "win_streak": 2
+    },
+    "sum": 145123426,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 11690
+    },
+    "date": 1797659839256,
+    "duration": 100205,
+    "left": {
+      "bet_amount": 523891,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Erim",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1847949,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 11,
+      "name": "Binran",
+      "normal_bettors": 25,
+      "win_streak": -1
+    },
+    "sum": 145098293,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
