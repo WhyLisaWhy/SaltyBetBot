@@ -1093983,5 +1093983,140 @@
     "sum": 145890576,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 25000
+    },
+    "date": 1797690673650,
+    "duration": 114198,
+    "left": {
+      "bet_amount": 1233739,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 6,
+      "name": "Alien warrior",
+      "normal_bettors": 27,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 975969,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Kira yoshikage",
+      "normal_bettors": 13,
+      "win_streak": 2
+    },
+    "sum": 145891239,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 18563
+    },
+    "date": 1797690863852,
+    "duration": 130203,
+    "left": {
+      "bet_amount": 1166561,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 7,
+      "name": "Jivatma",
+      "normal_bettors": 27,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 643265,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 6,
+      "name": "Mamiya EX",
+      "normal_bettors": 13,
+      "win_streak": -3
+    },
+    "sum": 145922053,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 12146
+    },
+    "date": 1797691009850,
+    "duration": 86000,
+    "left": {
+      "bet_amount": 448039,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Haohmaru EX",
+      "normal_bettors": 8,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4563702,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 13,
+      "name": "Haku-len",
+      "normal_bettors": 36,
+      "win_streak": 7
+    },
+    "sum": 145903490,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 6851
+    },
+    "date": 1797691184050,
+    "duration": 113999,
+    "left": {
+      "bet_amount": 1030462,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 5,
+      "name": "Kenny mccormick",
+      "normal_bettors": 19,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2861877,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 9,
+      "name": "Monaka tokihoshi",
+      "normal_bettors": 28,
+      "win_streak": -1
+    },
+    "sum": 145904680,
+    "tier": "P",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 23262
+    },
+    "date": 1797691390255,
+    "duration": 146205,
+    "left": {
+      "bet_amount": 1278675,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 4,
+      "name": "Neinhalt sieger",
+      "normal_bettors": 26,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 791396,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Liu-kang",
+      "normal_bettors": 15,
+      "win_streak": -9
+    },
+    "sum": 145907141,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
