@@ -1092687,5 +1092687,113 @@
     "sum": 2152,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 34389
+    },
+    "date": 1797681900652,
+    "duration": 139999,
+    "left": {
+      "bet_amount": 2380123,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 7,
+      "name": "Cobra",
+      "normal_bettors": 33,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 639137,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 8,
+      "name": "Mystique",
+      "normal_bettors": 13,
+      "win_streak": 1
+    },
+    "sum": 145932800,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 9939
+    },
+    "date": 1797682104849,
+    "duration": 139998,
+    "left": {
+      "bet_amount": 1367513,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 8,
+      "name": "Oldmon",
+      "normal_bettors": 30,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1163867,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "The cooler yashiro",
+      "normal_bettors": 13,
+      "win_streak": 2
+    },
+    "sum": 145898411,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 41783
+    },
+    "date": 1797682251048,
+    "duration": 86195,
+    "left": {
+      "bet_amount": 2310516,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 12,
+      "name": "Aka-saber",
+      "normal_bettors": 31,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1075420,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Extra usapi-",
+      "normal_bettors": 15,
+      "win_streak": -5
+    },
+    "sum": 145888472,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 18599
+    },
+    "date": 1797682435052,
+    "duration": 124001,
+    "left": {
+      "bet_amount": 579116,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Shinshi",
+      "normal_bettors": 8,
+      "win_streak": -7
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2806639,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 11,
+      "name": "Imouto",
+      "normal_bettors": 33,
+      "win_streak": 1
+    },
+    "sum": 145846689,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
