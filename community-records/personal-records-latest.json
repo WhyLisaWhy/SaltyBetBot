@@ -1092471,5 +1092471,86 @@
     "sum": 2411,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 3922
+    },
+    "date": 1797679350653,
+    "duration": 286200,
+    "left": {
+      "bet_amount": 522255,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 9,
+      "name": "Lian-d",
+      "normal_bettors": 41,
+      "win_streak": -4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 111767,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Viola",
+      "normal_bettors": 13,
+      "win_streak": -1
+    },
+    "sum": 3922,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 4756
+    },
+    "date": 1797679546850,
+    "duration": 136198,
+    "left": {
+      "bet_amount": 887456,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 11,
+      "name": "Pipimi",
+      "normal_bettors": 42,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 47655,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Rim silveria",
+      "normal_bettors": 15,
+      "win_streak": 1
+    },
+    "sum": 4756,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 5011
+    },
+    "date": 1797679897047,
+    "duration": 295998,
+    "left": {
+      "bet_amount": 432057,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Asuka tmnt remix",
+      "normal_bettors": 24,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 268599,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Charlotte ex",
+      "normal_bettors": 28,
+      "win_streak": 1
+    },
+    "sum": 5011,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
