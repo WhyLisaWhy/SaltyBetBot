@@ -1106642,5 +1106642,113 @@
     "sum": 146554359,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 977
+    },
+    "date": 1797789946451,
+    "duration": 110199,
+    "left": {
+      "bet_amount": 715005,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Kim dong hwan",
+      "normal_bettors": 16,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1258362,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 7,
+      "name": "Captain atlantis",
+      "normal_bettors": 25,
+      "win_streak": 1
+    },
+    "sum": 146544410,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 30651
+    },
+    "date": 1797790106449,
+    "duration": 105997,
+    "left": {
+      "bet_amount": 400081,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Aku-amakusa",
+      "normal_bettors": 10,
+      "win_streak": -5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1919407,
+      "ignored_bettors": 17,
+      "illuminati_bettors": 10,
+      "name": "Cell mvc",
+      "normal_bettors": 31,
+      "win_streak": -1
+    },
+    "sum": 146508477,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 11974
+    },
+    "date": 1797790366657,
+    "duration": 200006,
+    "left": {
+      "bet_amount": 6812780,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 12,
+      "name": "Ikusan",
+      "normal_bettors": 39,
+      "win_streak": 4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 321251,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Old goku",
+      "normal_bettors": 7,
+      "win_streak": -3
+    },
+    "sum": 146514766,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 23234
+    },
+    "date": 1797790576853,
+    "duration": 156001,
+    "left": {
+      "bet_amount": 525792,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Multiple man",
+      "normal_bettors": 11,
+      "win_streak": -7
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1516014,
+      "ignored_bettors": 19,
+      "illuminati_bettors": 8,
+      "name": "M.o.d.o.k",
+      "normal_bettors": 30,
+      "win_streak": -6
+    },
+    "sum": 146515330,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
