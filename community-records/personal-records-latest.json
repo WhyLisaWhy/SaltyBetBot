@@ -1106750,5 +1106750,113 @@
     "sum": 146515330,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 31574
+    },
+    "date": 1797790747049,
+    "duration": 116198,
+    "left": {
+      "bet_amount": 602662,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Toguro 101%",
+      "normal_bettors": 12,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1696743,
+      "ignored_bettors": 16,
+      "illuminati_bettors": 8,
+      "name": "Neco-arc",
+      "normal_bettors": 31,
+      "win_streak": 8
+    },
+    "sum": 146492096,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 23021
+    },
+    "date": 1797790961249,
+    "duration": 160199,
+    "left": {
+      "bet_amount": 376828,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Cyborg_t-8p",
+      "normal_bettors": 7,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1592800,
+      "ignored_bettors": 16,
+      "illuminati_bettors": 10,
+      "name": "Liza",
+      "normal_bettors": 34,
+      "win_streak": -2
+    },
+    "sum": 146460522,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 29065
+    },
+    "date": 1797791117248,
+    "duration": 93992,
+    "left": {
+      "bet_amount": 4337514,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 13,
+      "name": "Konpaku youkumo",
+      "normal_bettors": 38,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 443335,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Baiken(ac)",
+      "normal_bettors": 12,
+      "win_streak": -3
+    },
+    "sum": 146465891,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 16993
+    },
+    "date": 1797791353452,
+    "duration": 176000,
+    "left": {
+      "bet_amount": 1569350,
+      "ignored_bettors": 16,
+      "illuminati_bettors": 9,
+      "name": "Frieza dbs",
+      "normal_bettors": 29,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 586265,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Lihua",
+      "normal_bettors": 13,
+      "win_streak": 1
+    },
+    "sum": 146468842,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
