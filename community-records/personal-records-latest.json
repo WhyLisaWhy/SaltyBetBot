@@ -1107990,5 +1107990,32 @@
     "sum": 7053,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 8585
+    },
+    "date": 1797799948866,
+    "duration": 292816,
+    "left": {
+      "bet_amount": 285288,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Golden axe",
+      "normal_bettors": 19,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 1070791,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 24,
+      "name": "Pokita",
+      "normal_bettors": 41,
+      "win_streak": 3
+    },
+    "sum": 8585,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
