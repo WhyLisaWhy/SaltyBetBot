@@ -1102999,5 +1102999,113 @@
     "sum": 146526816,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 26838
+    },
+    "date": 1797763043277,
+    "duration": 246229,
+    "left": {
+      "bet_amount": 1825725,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 7,
+      "name": "Weiss",
+      "normal_bettors": 27,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 554212,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 4,
+      "name": "Moleman",
+      "normal_bettors": 14,
+      "win_streak": -3
+    },
+    "sum": 146487308,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 12263
+    },
+    "date": 1797763183250,
+    "duration": 85990,
+    "left": {
+      "bet_amount": 1718784,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 8,
+      "name": "Paprika",
+      "normal_bettors": 27,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 720122,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Lf2 - john",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "sum": 146460470,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 21909
+    },
+    "date": 1797763429452,
+    "duration": 185999,
+    "left": {
+      "bet_amount": 1652697,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 8,
+      "name": "Kyo brunestud",
+      "normal_bettors": 31,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 751859,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Victor von gerdenheim",
+      "normal_bettors": 10,
+      "win_streak": -1
+    },
+    "sum": 146465572,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 37590
+    },
+    "date": 1797763573656,
+    "duration": 84003,
+    "left": {
+      "bet_amount": 2576537,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 8,
+      "name": "Kaneda kusanagi",
+      "normal_bettors": 27,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 894406,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Arrange kohaku",
+      "normal_bettors": 17,
+      "win_streak": 3
+    },
+    "sum": 146475409,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
