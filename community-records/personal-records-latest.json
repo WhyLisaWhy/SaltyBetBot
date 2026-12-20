@@ -1103377,5 +1103377,113 @@
     "sum": 146357100,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 21199
+    },
+    "date": 1797765651249,
+    "duration": 174197,
+    "left": {
+      "bet_amount": 516484,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 1,
+      "name": "Saiki",
+      "normal_bettors": 10,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1966228,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 10,
+      "name": "Alien guts",
+      "normal_bettors": 31,
+      "win_streak": 5
+    },
+    "sum": 146357099,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 15917
+    },
+    "date": 1797765817451,
+    "duration": 110199,
+    "left": {
+      "bet_amount": 529648,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Leona",
+      "normal_bettors": 10,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3398548,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 14,
+      "name": "Soujiro",
+      "normal_bettors": 32,
+      "win_streak": 1
+    },
+    "sum": 146362609,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1003
+    },
+    "date": 1797765967468,
+    "duration": 90017,
+    "left": {
+      "bet_amount": 737218,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 3,
+      "name": "Deoxys",
+      "normal_bettors": 14,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1600551,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 8,
+      "name": "King lion",
+      "normal_bettors": 27,
+      "win_streak": -1
+    },
+    "sum": 146365079,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 16802
+    },
+    "date": 1797766113651,
+    "duration": 85999,
+    "left": {
+      "bet_amount": 528556,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Lou mvc",
+      "normal_bettors": 12,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 5127477,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 13,
+      "name": "Ikusan",
+      "normal_bettors": 32,
+      "win_streak": 3
+    },
+    "sum": 146364076,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
