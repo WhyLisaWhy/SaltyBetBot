@@ -1101946,5 +1101946,59 @@
     "sum": 2582,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 20641
+    },
+    "date": 1797756151849,
+    "duration": 154003,
+    "left": {
+      "bet_amount": 1027003,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 7,
+      "name": "Kuro op",
+      "normal_bettors": 23,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1479238,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 9,
+      "name": "Thomas the tanky engine",
+      "normal_bettors": 22,
+      "win_streak": -1
+    },
+    "sum": 146419566,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 27275
+    },
+    "date": 1797756322050,
+    "duration": 110002,
+    "left": {
+      "bet_amount": 867846,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Uminin",
+      "normal_bettors": 8,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1665303,
+      "ignored_bettors": 14,
+      "illuminati_bettors": 9,
+      "name": "Beatrice",
+      "normal_bettors": 36,
+      "win_streak": 2
+    },
+    "sum": 146448711,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
