@@ -1100326,5 +1100326,113 @@
     "sum": 146275836,
     "tier": "X",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 26102
+    },
+    "date": 1797739485449,
+    "duration": 114000,
+    "left": {
+      "bet_amount": 3552106,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 10,
+      "name": "Overcoat kars",
+      "normal_bettors": 27,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3059289,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Alvin the chipmunk",
+      "normal_bettors": 21,
+      "win_streak": -1
+    },
+    "sum": 146305151,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 25197
+    },
+    "date": 1797739711649,
+    "duration": 166200,
+    "left": {
+      "bet_amount": 1021696,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 7,
+      "name": "Dex-starr",
+      "normal_bettors": 32,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2278786,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 8,
+      "name": "Kurosaki ichigo",
+      "normal_bettors": 14,
+      "win_streak": -1
+    },
+    "sum": 146279049,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 10372
+    },
+    "date": 1797739953865,
+    "duration": 182214,
+    "left": {
+      "bet_amount": 1329885,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Agrias",
+      "normal_bettors": 19,
+      "win_streak": -14
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1940992,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 10,
+      "name": "Nightmare of ruin",
+      "normal_bettors": 35,
+      "win_streak": 1
+    },
+    "sum": 146333896,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 23186
+    },
+    "date": 1797740152050,
+    "duration": 146199,
+    "left": {
+      "bet_amount": 747486,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 2,
+      "name": "Moai",
+      "normal_bettors": 21,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1777542,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 11,
+      "name": "Rajaa miyako",
+      "normal_bettors": 28,
+      "win_streak": -1
+    },
+    "sum": 146340965,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
