@@ -1104592,5 +1104592,84 @@
     "sum": 146262509,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": "None",
+    "date": 1797773427651,
+    "duration": 98401,
+    "left": {
+      "bet_amount": 471132,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Robert 98",
+      "normal_bettors": 27,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 150031,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 8,
+      "name": "Burnov",
+      "normal_bettors": 13,
+      "win_streak": -2
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797773905849,
+    "duration": 210199,
+    "left": {
+      "bet_amount": 946814,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 9,
+      "name": "Bad box art megaman",
+      "normal_bettors": 29,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 298773,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Dorothy-albright",
+      "normal_bettors": 22,
+      "win_streak": -4
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 2039
+    },
+    "date": 1797774206056,
+    "duration": 240204,
+    "left": {
+      "bet_amount": 760480,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Jam(ac)",
+      "normal_bettors": 28,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 747219,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 8,
+      "name": "Cliff-tsunade-godaime",
+      "normal_bettors": 23,
+      "win_streak": -1
+    },
+    "sum": 2039,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
