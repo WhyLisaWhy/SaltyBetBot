@@ -1100839,5 +1100839,140 @@
     "sum": 146374000,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 39883
+    },
+    "date": 1797743076250,
+    "duration": 154198,
+    "left": {
+      "bet_amount": 1678811,
+      "ignored_bettors": 14,
+      "illuminati_bettors": 8,
+      "name": "Fl mugen",
+      "normal_bettors": 30,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 817565,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 8,
+      "name": "Rosie",
+      "normal_bettors": 11,
+      "win_streak": -2
+    },
+    "sum": 146377629,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 16043
+    },
+    "date": 1797743302451,
+    "duration": 166203,
+    "left": {
+      "bet_amount": 3171398,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 12,
+      "name": "Zhenhua lou",
+      "normal_bettors": 30,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1016417,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Bubbles DG",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "sum": 146396601,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 24340
+    },
+    "date": 1797743426457,
+    "duration": 64008,
+    "left": {
+      "bet_amount": 2496585,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 10,
+      "name": "Missingno.",
+      "normal_bettors": 37,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 647524,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 5,
+      "name": "Baikinman",
+      "normal_bettors": 10,
+      "win_streak": -1
+    },
+    "sum": 146401717,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 14640
+    },
+    "date": 1797743602647,
+    "duration": 116203,
+    "left": {
+      "bet_amount": 1901056,
+      "ignored_bettors": 15,
+      "illuminati_bettors": 6,
+      "name": "Zero izayoi",
+      "normal_bettors": 27,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3044523,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Fullmetal frank archer",
+      "normal_bettors": 22,
+      "win_streak": -1
+    },
+    "sum": 146377377,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 32025
+    },
+    "date": 1797743752655,
+    "duration": 90004,
+    "left": {
+      "bet_amount": 3411098,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 9,
+      "name": "Ikaruga satuki",
+      "normal_bettors": 26,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3210382,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Tia langray",
+      "normal_bettors": 18,
+      "win_streak": -3
+    },
+    "sum": 146400644,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
