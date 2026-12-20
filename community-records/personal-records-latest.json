@@ -1106345,5 +1106345,140 @@
     "sum": 146512125,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 16533
+    },
+    "date": 1797787130053,
+    "duration": 90002,
+    "left": {
+      "bet_amount": 6351160,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 12,
+      "name": "Kyo",
+      "normal_bettors": 35,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 685173,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Tylor",
+      "normal_bettors": 11,
+      "win_streak": 1
+    },
+    "sum": 146481613,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 12131
+    },
+    "date": 1797787342252,
+    "duration": 146000,
+    "left": {
+      "bet_amount": 611697,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Seravy",
+      "normal_bettors": 8,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 5908529,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 13,
+      "name": "Regular ass kyo",
+      "normal_bettors": 40,
+      "win_streak": 19
+    },
+    "sum": 146483392,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 35281
+    },
+    "date": 1797787562450,
+    "duration": 155981,
+    "left": {
+      "bet_amount": 795860,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Karis arteria",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1384090,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 8,
+      "name": "Charging chuck",
+      "normal_bettors": 29,
+      "win_streak": -1
+    },
+    "sum": 146471261,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 29743
+    },
+    "date": 1797787696652,
+    "duration": 80001,
+    "left": {
+      "bet_amount": 967933,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Theskiver",
+      "normal_bettors": 13,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2678208,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 14,
+      "name": "Subterranean rose",
+      "normal_bettors": 34,
+      "win_streak": 2
+    },
+    "sum": 146530015,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 442
+    },
+    "date": 1797787934853,
+    "duration": 178201,
+    "left": {
+      "bet_amount": 1576185,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 6,
+      "name": "Benimaru_xiii",
+      "normal_bettors": 21,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 635478,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 7,
+      "name": "Adom",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "sum": 146540647,
+    "tier": "P",
+    "winner": "Left"
   }
 ]
