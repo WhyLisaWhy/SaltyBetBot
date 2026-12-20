@@ -1104106,5 +1104106,140 @@
     "sum": 146178552,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 16023
+    },
+    "date": 1797770004649,
+    "duration": 119998,
+    "left": {
+      "bet_amount": 1354736,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Polon",
+      "normal_bettors": 13,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1137336,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 6,
+      "name": "Acalyha",
+      "normal_bettors": 27,
+      "win_streak": -1
+    },
+    "sum": 146181313,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 21492
+    },
+    "date": 1797770204854,
+    "duration": 140001,
+    "left": {
+      "bet_amount": 655831,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Shredder 2097",
+      "normal_bettors": 11,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1600405,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 9,
+      "name": "Qb",
+      "normal_bettors": 31,
+      "win_streak": 1
+    },
+    "sum": 146194608,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 22099
+    },
+    "date": 1797770505053,
+    "duration": 110000,
+    "left": {
+      "bet_amount": 908818,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Akagi shigeru",
+      "normal_bettors": 14,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2491922,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 11,
+      "name": "Toatus",
+      "normal_bettors": 32,
+      "win_streak": 3
+    },
+    "sum": 146203299,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 32883
+    },
+    "date": 1797770629250,
+    "duration": 63994,
+    "left": {
+      "bet_amount": 727333,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 8,
+      "name": "Reggie skatore",
+      "normal_bettors": 15,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1177441,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 5,
+      "name": "The mythical dacentrurian 2",
+      "normal_bettors": 21,
+      "win_streak": -1
+    },
+    "sum": 146211288,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 22801
+    },
+    "date": 1797770779251,
+    "duration": 90001,
+    "left": {
+      "bet_amount": 1020628,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Asuka EX2",
+      "normal_bettors": 13,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1323672,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 7,
+      "name": "Epyon",
+      "normal_bettors": 29,
+      "win_streak": 2
+    },
+    "sum": 146262218,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
