@@ -1105535,5 +1105535,140 @@
     "sum": 146268130,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 23551
+    },
+    "date": 1797781667853,
+    "duration": 116000,
+    "left": {
+      "bet_amount": 2379904,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 11,
+      "name": "Electra 2097",
+      "normal_bettors": 31,
+      "win_streak": 4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 665804,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Pyro",
+      "normal_bettors": 14,
+      "win_streak": -1
+    },
+    "sum": 146287930,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 26701
+    },
+    "date": 1797781858052,
+    "duration": 140198,
+    "left": {
+      "bet_amount": 1431070,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 7,
+      "name": "Ooze-o",
+      "normal_bettors": 29,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 740933,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Thwomp",
+      "normal_bettors": 13,
+      "win_streak": -3
+    },
+    "sum": 146294455,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 21565
+    },
+    "date": 1797782088250,
+    "duration": 170196,
+    "left": {
+      "bet_amount": 3055321,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 11,
+      "name": "The grandmapocalypse",
+      "normal_bettors": 35,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 664652,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Skullman",
+      "normal_bettors": 12,
+      "win_streak": -3
+    },
+    "sum": 146267754,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 32807
+    },
+    "date": 1797782358453,
+    "duration": 210201,
+    "left": {
+      "bet_amount": 1520316,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 6,
+      "name": "Aquarius camus",
+      "normal_bettors": 26,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 601248,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 6,
+      "name": "Reika",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "sum": 146246189,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 27105
+    },
+    "date": 1797782534449,
+    "duration": 115998,
+    "left": {
+      "bet_amount": 667684,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Aboras",
+      "normal_bettors": 10,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2419144,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 11,
+      "name": "Juggernaut f",
+      "normal_bettors": 35,
+      "win_streak": 3
+    },
+    "sum": 146324853,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
