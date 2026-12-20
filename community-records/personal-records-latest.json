@@ -1101811,5 +1101811,86 @@
     "sum": 67101,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 54428
+    },
+    "date": 1797750153452,
+    "duration": 342202,
+    "left": {
+      "bet_amount": 251586,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 11,
+      "name": "Grass mud horse",
+      "normal_bettors": 28,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 618146,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 11,
+      "name": "Mimizuku_professor",
+      "normal_bettors": 35,
+      "win_streak": 5
+    },
+    "sum": 74224,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 19796
+    },
+    "date": 1797750413648,
+    "duration": 206193,
+    "left": {
+      "bet_amount": 337866,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 11,
+      "name": "G lancer",
+      "normal_bettors": 24,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 722153,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 20,
+      "name": "Task force despero",
+      "normal_bettors": 38,
+      "win_streak": 1
+    },
+    "sum": 19796,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797750693850,
+    "duration": 226204,
+    "left": {
+      "bet_amount": 1034208,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 22,
+      "name": "A-unagi",
+      "normal_bettors": 44,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 139398,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 10,
+      "name": "Airou ver2.11",
+      "normal_bettors": 20,
+      "win_streak": 4
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
