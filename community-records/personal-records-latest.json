@@ -1102135,5 +1102135,140 @@
     "sum": 146539047,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1411
+    },
+    "date": 1797757294851,
+    "duration": 100200,
+    "left": {
+      "bet_amount": 11563134,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 10,
+      "name": "Hisame shizumaru",
+      "normal_bettors": 37,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 978935,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Bojack",
+      "normal_bettors": 14,
+      "win_streak": -2
+    },
+    "sum": 146522026,
+    "tier": "P",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 21557
+    },
+    "date": 1797757488847,
+    "duration": 133997,
+    "left": {
+      "bet_amount": 810625,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Anaroguma",
+      "normal_bettors": 16,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1319676,
+      "ignored_bettors": 18,
+      "illuminati_bettors": 9,
+      "name": "Raffleia",
+      "normal_bettors": 27,
+      "win_streak": -1
+    },
+    "sum": 146522146,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 31983
+    },
+    "date": 1797757645050,
+    "duration": 99987,
+    "left": {
+      "bet_amount": 1005294,
+      "ignored_bettors": 15,
+      "illuminati_bettors": 5,
+      "name": "Gyan",
+      "normal_bettors": 27,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 922330,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Tenjou-sin",
+      "normal_bettors": 12,
+      "win_streak": -4
+    },
+    "sum": 146500589,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 23272
+    },
+    "date": 1797757809249,
+    "duration": 104197,
+    "left": {
+      "bet_amount": 951623,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "God bizarro",
+      "normal_bettors": 13,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3729054,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 11,
+      "name": "Tabuu sumin",
+      "normal_bettors": 31,
+      "win_streak": -2
+    },
+    "sum": 146468606,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 22666
+    },
+    "date": 1797757989250,
+    "duration": 120004,
+    "left": {
+      "bet_amount": 545188,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Hyper neo-kamek",
+      "normal_bettors": 15,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2025851,
+      "ignored_bettors": 16,
+      "illuminati_bettors": 8,
+      "name": "S.sinclair EX",
+      "normal_bettors": 27,
+      "win_streak": -2
+    },
+    "sum": 146445334,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
