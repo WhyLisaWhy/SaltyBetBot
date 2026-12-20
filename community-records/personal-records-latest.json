@@ -1098706,5 +1098706,113 @@
     "sum": 1550,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 2896
+    },
+    "date": 1797724161854,
+    "duration": 195916,
+    "left": {
+      "bet_amount": 643820,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 10,
+      "name": "Hitomi karasuma",
+      "normal_bettors": 38,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 194107,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Kongkong",
+      "normal_bettors": 24,
+      "win_streak": 1
+    },
+    "sum": 2896,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 3766
+    },
+    "date": 1797724422052,
+    "duration": 200001,
+    "left": {
+      "bet_amount": 569093,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 9,
+      "name": "Claire redfield",
+      "normal_bettors": 43,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 193270,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 17,
+      "name": "Blackmore",
+      "normal_bettors": 21,
+      "win_streak": 4
+    },
+    "sum": 3766,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 5037
+    },
+    "date": 1797724792453,
+    "duration": 310201,
+    "left": {
+      "bet_amount": 684996,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 14,
+      "name": "Lenja",
+      "normal_bettors": 36,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 243176,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 12,
+      "name": "Ubu",
+      "normal_bettors": 33,
+      "win_streak": 3
+    },
+    "sum": 5037,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 6813
+    },
+    "date": 1797724948652,
+    "duration": 96202,
+    "left": {
+      "bet_amount": 220843,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Hitomi karasuma",
+      "normal_bettors": 19,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 755111,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 18,
+      "name": "Claire redfield",
+      "normal_bettors": 46,
+      "win_streak": 3
+    },
+    "sum": 6813,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
