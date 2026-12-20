@@ -1107774,5 +1107774,113 @@
     "sum": 1550,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 2227
+    },
+    "date": 1797798048849,
+    "duration": 166197,
+    "left": {
+      "bet_amount": 326038,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Byrne",
+      "normal_bettors": 24,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 592158,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 11,
+      "name": "Kill bill o-ren_ishii",
+      "normal_bettors": 33,
+      "win_streak": 3
+    },
+    "sum": 2227,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1797798272853,
+    "duration": 160002,
+    "left": {
+      "bet_amount": 336194,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 9,
+      "name": "Sakashita",
+      "normal_bettors": 30,
+      "win_streak": 10
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 735860,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Road runner",
+      "normal_bettors": 29,
+      "win_streak": 3
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1797798459053,
+    "duration": 126003,
+    "left": {
+      "bet_amount": 247600,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Simonkin2005",
+      "normal_bettors": 23,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 352371,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 11,
+      "name": "Super goku",
+      "normal_bettors": 39,
+      "win_streak": 3
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 2635
+    },
+    "date": 1797798665253,
+    "duration": 152185,
+    "left": {
+      "bet_amount": 641070,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 10,
+      "name": "Golden axe",
+      "normal_bettors": 40,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 147625,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Broly",
+      "normal_bettors": 22,
+      "win_streak": 2
+    },
+    "sum": 2635,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
