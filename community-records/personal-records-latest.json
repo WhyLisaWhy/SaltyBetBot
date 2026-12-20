@@ -1099381,5 +1099381,113 @@
     "sum": 146073179,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 29826
+    },
+    "date": 1797733126855,
+    "duration": 126205,
+    "left": {
+      "bet_amount": 527501,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Kakashi hatake",
+      "normal_bettors": 10,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1825564,
+      "ignored_bettors": 17,
+      "illuminati_bettors": 12,
+      "name": "Vile",
+      "normal_bettors": 30,
+      "win_streak": 1
+    },
+    "sum": 146076438,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 27240
+    },
+    "date": 1797733280863,
+    "duration": 100013,
+    "left": {
+      "bet_amount": 3578251,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 15,
+      "name": "Masaccio(morphed)",
+      "normal_bettors": 33,
+      "win_streak": 5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 333878,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 3,
+      "name": "Silver the hedgehog",
+      "normal_bettors": 10,
+      "win_streak": -3
+    },
+    "sum": 146084918,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 29494
+    },
+    "date": 1797733481049,
+    "duration": 129998,
+    "left": {
+      "bet_amount": 578841,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Sad claps",
+      "normal_bettors": 12,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3315149,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 14,
+      "name": "Ryona",
+      "normal_bettors": 35,
+      "win_streak": 1
+    },
+    "sum": 146087441,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 25213
+    },
+    "date": 1797733627253,
+    "duration": 86204,
+    "left": {
+      "bet_amount": 510884,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Ruputna",
+      "normal_bettors": 17,
+      "win_streak": -5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3055858,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 14,
+      "name": "Layban",
+      "normal_bettors": 31,
+      "win_streak": -1
+    },
+    "sum": 146092546,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
