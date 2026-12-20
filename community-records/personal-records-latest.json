@@ -1107882,5 +1107882,113 @@
     "sum": 2635,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 3240
+    },
+    "date": 1797798919450,
+    "duration": 194201,
+    "left": {
+      "bet_amount": 186773,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 0,
+      "name": "Sabo",
+      "normal_bettors": 16,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 607642,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 14,
+      "name": "Pokita",
+      "normal_bettors": 49,
+      "win_streak": 2
+    },
+    "sum": 3240,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 4231
+    },
+    "date": 1797799229646,
+    "duration": 254196,
+    "left": {
+      "bet_amount": 233081,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 10,
+      "name": "Byrne",
+      "normal_bettors": 18,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 640344,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 13,
+      "name": "Sakashita",
+      "normal_bettors": 41,
+      "win_streak": 11
+    },
+    "sum": 4231,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 5761
+    },
+    "date": 1797799395862,
+    "duration": 110213,
+    "left": {
+      "bet_amount": 200544,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Super goku",
+      "normal_bettors": 25,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 888794,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 15,
+      "name": "Golden axe",
+      "normal_bettors": 36,
+      "win_streak": 2
+    },
+    "sum": 5761,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 7053
+    },
+    "date": 1797799599851,
+    "duration": 143997,
+    "left": {
+      "bet_amount": 867494,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 17,
+      "name": "Pokita",
+      "normal_bettors": 32,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 189960,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Sakashita",
+      "normal_bettors": 28,
+      "win_streak": 12
+    },
+    "sum": 7053,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
