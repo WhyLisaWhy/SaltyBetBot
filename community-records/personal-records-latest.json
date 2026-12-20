@@ -1108638,5 +1108638,113 @@
     "sum": 146660789,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 36482
+    },
+    "date": 1797805020051,
+    "duration": 110000,
+    "left": {
+      "bet_amount": 1511027,
+      "ignored_bettors": 16,
+      "illuminati_bettors": 8,
+      "name": "Lu sama",
+      "normal_bettors": 37,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 853925,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Ginzu",
+      "normal_bettors": 18,
+      "win_streak": -2
+    },
+    "sum": 146662300,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 23467
+    },
+    "date": 1797805154264,
+    "duration": 74012,
+    "left": {
+      "bet_amount": 2589457,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Ichigo EX",
+      "normal_bettors": 13,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1370183,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 8,
+      "name": "God akuma",
+      "normal_bettors": 37,
+      "win_streak": 2
+    },
+    "sum": 146625818,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 19341
+    },
+    "date": 1797805364451,
+    "duration": 144200,
+    "left": {
+      "bet_amount": 794215,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Kurihan",
+      "normal_bettors": 14,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1175528,
+      "ignored_bettors": 18,
+      "illuminati_bettors": 6,
+      "name": "Homer simpson",
+      "normal_bettors": 34,
+      "win_streak": -1
+    },
+    "sum": 146669421,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 27140
+    },
+    "date": 1797805520452,
+    "duration": 96004,
+    "left": {
+      "bet_amount": 1611396,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 4,
+      "name": "Link tloz",
+      "normal_bettors": 21,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1618209,
+      "ignored_bettors": 14,
+      "illuminati_bettors": 10,
+      "name": "Elfin ix",
+      "normal_bettors": 24,
+      "win_streak": -3
+    },
+    "sum": 146682277,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
