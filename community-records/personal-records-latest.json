@@ -1107639,5 +1107639,140 @@
     "sum": 1550,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1797796901852,
+    "duration": 256203,
+    "left": {
+      "bet_amount": 154933,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Rocky balboa",
+      "normal_bettors": 26,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 949944,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 14,
+      "name": "Super goku",
+      "normal_bettors": 38,
+      "win_streak": 2
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1803
+    },
+    "date": 1797797162050,
+    "duration": 206203,
+    "left": {
+      "bet_amount": 67256,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 1,
+      "name": "Nash shadow",
+      "normal_bettors": 21,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 758439,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 15,
+      "name": "Golden axe",
+      "normal_bettors": 41,
+      "win_streak": -1
+    },
+    "sum": 1803,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1963
+    },
+    "date": 1797797398252,
+    "duration": 176201,
+    "left": {
+      "bet_amount": 751174,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 13,
+      "name": "Broly",
+      "normal_bettors": 43,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 391964,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "God gundam EX",
+      "normal_bettors": 20,
+      "win_streak": -3
+    },
+    "sum": 1963,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1797797642457,
+    "duration": 184205,
+    "left": {
+      "bet_amount": 135429,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Sabo",
+      "normal_bettors": 19,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 671501,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 8,
+      "name": "Snakeman",
+      "normal_bettors": 38,
+      "win_streak": -1
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797797822654,
+    "duration": 124204,
+    "left": {
+      "bet_amount": 637319,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 11,
+      "name": "Pokita",
+      "normal_bettors": 38,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 278812,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Morph",
+      "normal_bettors": 24,
+      "win_streak": 2
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
