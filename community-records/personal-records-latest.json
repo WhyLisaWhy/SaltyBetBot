@@ -1106480,5 +1106480,140 @@
     "sum": 146540647,
     "tier": "P",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 16940
+    },
+    "date": 1797788036851,
+    "duration": 49999,
+    "left": {
+      "bet_amount": 674135,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Hiziri",
+      "normal_bettors": 10,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1715198,
+      "ignored_bettors": 16,
+      "illuminati_bettors": 9,
+      "name": "Mizuchi",
+      "normal_bettors": 31,
+      "win_streak": 1
+    },
+    "sum": 146540826,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1797788167054,
+    "duration": 64132,
+    "left": {
+      "bet_amount": 1648331,
+      "ignored_bettors": 14,
+      "illuminati_bettors": 8,
+      "name": "Franco bash rb2",
+      "normal_bettors": 24,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1091540,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "God alosson",
+      "normal_bettors": 22,
+      "win_streak": -1
+    },
+    "sum": 146547419,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1797788273050,
+    "duration": 45998,
+    "left": {
+      "bet_amount": 1041721,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Golgo13",
+      "normal_bettors": 20,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2265795,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 10,
+      "name": "Yamcha",
+      "normal_bettors": 29,
+      "win_streak": -2
+    },
+    "sum": 146547418,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 18107
+    },
+    "date": 1797788513266,
+    "duration": 180214,
+    "left": {
+      "bet_amount": 539510,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 3,
+      "name": "Olof linderoth",
+      "normal_bettors": 18,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1814453,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 8,
+      "name": "Fire heart",
+      "normal_bettors": 25,
+      "win_streak": -2
+    },
+    "sum": 146547419,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 21091
+    },
+    "date": 1797788679468,
+    "duration": 110217,
+    "left": {
+      "bet_amount": 639910,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Elder toguro",
+      "normal_bettors": 9,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 8368010,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 14,
+      "name": "Flash byakuren",
+      "normal_bettors": 42,
+      "win_streak": 2
+    },
+    "sum": 146552750,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
