@@ -1104779,5 +1104779,113 @@
     "sum": 1550,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 2167
+    },
+    "date": 1797775403050,
+    "duration": 156197,
+    "left": {
+      "bet_amount": 436662,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 10,
+      "name": "Omnimon",
+      "normal_bettors": 38,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 203059,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Yuki yuna",
+      "normal_bettors": 17,
+      "win_streak": -1
+    },
+    "sum": 2167,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 3170
+    },
+    "date": 1797775583074,
+    "duration": 126022,
+    "left": {
+      "bet_amount": 400653,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 12,
+      "name": "Aulbath",
+      "normal_bettors": 40,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 236541,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Tongpoo",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "sum": 3170,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 5027
+    },
+    "date": 1797775867253,
+    "duration": 223974,
+    "left": {
+      "bet_amount": 238611,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Bad box art megaman",
+      "normal_bettors": 19,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 345422,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 12,
+      "name": "Cliff-tsunade-godaime",
+      "normal_bettors": 37,
+      "win_streak": 1
+    },
+    "sum": 5027,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 8450
+    },
+    "date": 1797776053458,
+    "duration": 120004,
+    "left": {
+      "bet_amount": 248224,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Master morrigan",
+      "normal_bettors": 16,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 494450,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 10,
+      "name": "Diabolic blackheart",
+      "normal_bettors": 42,
+      "win_streak": 8
+    },
+    "sum": 8450,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
