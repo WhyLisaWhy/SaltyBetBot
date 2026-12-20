@@ -1098814,5 +1098814,32 @@
     "sum": 6813,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1797725414452,
+    "duration": 405803,
+    "left": {
+      "bet_amount": 337923,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 13,
+      "name": "Lenja",
+      "normal_bettors": 30,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 405589,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 12,
+      "name": "Hitomi karasuma",
+      "normal_bettors": 31,
+      "win_streak": 2
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
