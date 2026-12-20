@@ -1098841,5 +1098841,113 @@
     "sum": 1550,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 25631
+    },
+    "date": 1797729620058,
+    "duration": 110010,
+    "left": {
+      "bet_amount": 3263545,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 14,
+      "name": "Guile svc chaos",
+      "normal_bettors": 25,
+      "win_streak": 5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 523889,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 5,
+      "name": "Shadow geist ex",
+      "normal_bettors": 10,
+      "win_streak": 2
+    },
+    "sum": 146262251,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 20065
+    },
+    "date": 1797729750050,
+    "duration": 74001,
+    "left": {
+      "bet_amount": 3547251,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 13,
+      "name": "Bikeman",
+      "normal_bettors": 32,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 631298,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 5,
+      "name": "Cheep-chomp",
+      "normal_bettors": 13,
+      "win_streak": -3
+    },
+    "sum": 146236620,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 23936
+    },
+    "date": 1797729926250,
+    "duration": 120001,
+    "left": {
+      "bet_amount": 1743284,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 8,
+      "name": "Scharlachrot",
+      "normal_bettors": 27,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 924588,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Regend",
+      "normal_bettors": 16,
+      "win_streak": -4
+    },
+    "sum": 146216555,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 35266
+    },
+    "date": 1797730060449,
+    "duration": 74201,
+    "left": {
+      "bet_amount": 1205324,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 9,
+      "name": "Napalmman usa",
+      "normal_bettors": 33,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1256550,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Houoh",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "sum": 146229079,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
