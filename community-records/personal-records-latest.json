@@ -1101730,5 +1101730,86 @@
     "sum": 35430,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1797749370850,
+    "duration": 250201,
+    "left": {
+      "bet_amount": 255467,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 10,
+      "name": "Task force despero",
+      "normal_bettors": 40,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 404752,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 11,
+      "name": "Thalia",
+      "normal_bettors": 27,
+      "win_streak": -1
+    },
+    "sum": 54200,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 54202
+    },
+    "date": 1797749571129,
+    "duration": 144279,
+    "left": {
+      "bet_amount": 163543,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Tigst the aggressive",
+      "normal_bettors": 17,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 633063,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 16,
+      "name": "A-unagi",
+      "normal_bettors": 49,
+      "win_streak": 1
+    },
+    "sum": 54202,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 58167
+    },
+    "date": 1797749747050,
+    "duration": 116001,
+    "left": {
+      "bet_amount": 93884,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Talonarten",
+      "normal_bettors": 22,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 708597,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 18,
+      "name": "Airou ver2.11",
+      "normal_bettors": 42,
+      "win_streak": 3
+    },
+    "sum": 67101,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
