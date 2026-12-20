@@ -1105022,5 +1105022,86 @@
     "sum": 22914,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 26516
+    },
+    "date": 1797778401253,
+    "duration": 104000,
+    "left": {
+      "bet_amount": 481198,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "God-o-mite",
+      "normal_bettors": 10,
+      "win_streak": -7
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1740049,
+      "ignored_bettors": 16,
+      "illuminati_bettors": 9,
+      "name": "Bristol weller",
+      "normal_bettors": 32,
+      "win_streak": -4
+    },
+    "sum": 146264060,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 16453
+    },
+    "date": 1797778567453,
+    "duration": 110000,
+    "left": {
+      "bet_amount": 3411103,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 14,
+      "name": "Legendary super saiyan",
+      "normal_bettors": 33,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 622701,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Kitana umk3",
+      "normal_bettors": 14,
+      "win_streak": 1
+    },
+    "sum": 146271283,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 26432
+    },
+    "date": 1797778767650,
+    "duration": 140197,
+    "left": {
+      "bet_amount": 1791174,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 9,
+      "name": "Miduma EX3",
+      "normal_bettors": 30,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 694613,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Jagi",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "sum": 146274273,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
