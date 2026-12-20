@@ -1108962,5 +1108962,86 @@
     "sum": 146627642,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 22703
+    },
+    "date": 1797807037649,
+    "duration": 89997,
+    "left": {
+      "bet_amount": 1227728,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Orochi k'",
+      "normal_bettors": 22,
+      "win_streak": -10
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 898242,
+      "ignored_bettors": 16,
+      "illuminati_bettors": 8,
+      "name": "Subaru",
+      "normal_bettors": 24,
+      "win_streak": 1
+    },
+    "sum": 146595187,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1023
+    },
+    "date": 1797807177650,
+    "duration": 75998,
+    "left": {
+      "bet_amount": 1974155,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Rin natsume",
+      "normal_bettors": 9,
+      "win_streak": -5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 11034345,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 15,
+      "name": "Akuma ssf2hd",
+      "normal_bettors": 38,
+      "win_streak": 1
+    },
+    "sum": 146625453,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 41631
+    },
+    "date": 1797807387852,
+    "duration": 150003,
+    "left": {
+      "bet_amount": 1519083,
+      "ignored_bettors": 14,
+      "illuminati_bettors": 11,
+      "name": "Miki sayaka",
+      "normal_bettors": 28,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1108352,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Adelheid xiii",
+      "normal_bettors": 17,
+      "win_streak": 3
+    },
+    "sum": 146625637,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
