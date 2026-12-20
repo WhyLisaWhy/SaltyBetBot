@@ -1108017,5 +1108017,59 @@
     "sum": 8585,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 33025
+    },
+    "date": 1797800993052,
+    "duration": 110199,
+    "left": {
+      "bet_amount": 200377,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 1,
+      "name": "Clark 98",
+      "normal_bettors": 9,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2399395,
+      "ignored_bettors": 16,
+      "illuminati_bettors": 12,
+      "name": "Pikachu sumin",
+      "normal_bettors": 39,
+      "win_streak": 3
+    },
+    "sum": 146586034,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 18034
+    },
+    "date": 1797801213245,
+    "duration": 160195,
+    "left": {
+      "bet_amount": 932384,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 6,
+      "name": "Demon butler ronove",
+      "normal_bettors": 22,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2004418,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Catherine kyohbashi mvc",
+      "normal_bettors": 26,
+      "win_streak": -1
+    },
+    "sum": 146588755,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
