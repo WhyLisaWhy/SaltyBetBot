@@ -1107290,5 +1107290,113 @@
     "sum": 146477620,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 23973
+    },
+    "date": 1797794438054,
+    "duration": 100193,
+    "left": {
+      "bet_amount": 582958,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Jazu",
+      "normal_bettors": 17,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4274701,
+      "ignored_bettors": 17,
+      "illuminati_bettors": 10,
+      "name": "Kamishiro_kunagi",
+      "normal_bettors": 27,
+      "win_streak": -5
+    },
+    "sum": 146483011,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 6522
+    },
+    "date": 1797794592113,
+    "duration": 94065,
+    "left": {
+      "bet_amount": 1937876,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 8,
+      "name": "Ss6 renfa",
+      "normal_bettors": 32,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2898478,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Ky-pw",
+      "normal_bettors": 20,
+      "win_streak": -2
+    },
+    "sum": 146486263,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 3415
+    },
+    "date": 1797794722250,
+    "duration": 74198,
+    "left": {
+      "bet_amount": 4726911,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 13,
+      "name": "Xtreme 2 zero",
+      "normal_bettors": 38,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2377231,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Godslayer shin meep140",
+      "normal_bettors": 12,
+      "win_streak": -6
+    },
+    "sum": 146479741,
+    "tier": "X",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 25618
+    },
+    "date": 1797794884250,
+    "duration": 101990,
+    "left": {
+      "bet_amount": 628431,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Geese ex xi",
+      "normal_bettors": 17,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4216825,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 11,
+      "name": "Model z",
+      "normal_bettors": 37,
+      "win_streak": -1
+    },
+    "sum": 146481458,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
