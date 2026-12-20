@@ -1104511,5 +1104511,86 @@
     "sum": 146252821,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 18241
+    },
+    "date": 1797772642851,
+    "duration": 154199,
+    "left": {
+      "bet_amount": 506053,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Toyotomi hideyoshi",
+      "normal_bettors": 9,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1278322,
+      "ignored_bettors": 15,
+      "illuminati_bettors": 8,
+      "name": "Lio convoy",
+      "normal_bettors": 27,
+      "win_streak": 1
+    },
+    "sum": 146246049,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 33842
+    },
+    "date": 1797773085052,
+    "duration": 156000,
+    "left": {
+      "bet_amount": 433836,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Shin akuma dd",
+      "normal_bettors": 17,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1756663,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 9,
+      "name": "Efreet",
+      "normal_bettors": 23,
+      "win_streak": -2
+    },
+    "sum": 146254309,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 33495
+    },
+    "date": 1797773269254,
+    "duration": 130002,
+    "left": {
+      "bet_amount": 890234,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 4,
+      "name": "Kabal umk3",
+      "normal_bettors": 22,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1940721,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 8,
+      "name": "Marvel Marrow",
+      "normal_bettors": 20,
+      "win_streak": -1
+    },
+    "sum": 146262509,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
