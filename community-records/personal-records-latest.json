@@ -1118273,5 +1118273,86 @@
     "sum": 147549604,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 12681
+    },
+    "date": 1797878972073,
+    "duration": 80210,
+    "left": {
+      "bet_amount": 526112,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "God gundam EX",
+      "normal_bettors": 14,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2314050,
+      "ignored_bettors": 15,
+      "illuminati_bettors": 12,
+      "name": "Bison",
+      "normal_bettors": 30,
+      "win_streak": -2
+    },
+    "sum": 147550926,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 20631
+    },
+    "date": 1797879236080,
+    "duration": 210227,
+    "left": {
+      "bet_amount": 2218585,
+      "ignored_bettors": 14,
+      "illuminati_bettors": 11,
+      "name": "Syuren kano",
+      "normal_bettors": 28,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 827388,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Dorniar ex",
+      "normal_bettors": 16,
+      "win_streak": -2
+    },
+    "sum": 147538245,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1797879502253,
+    "duration": 206003,
+    "left": {
+      "bet_amount": 1478578,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Klose rinz",
+      "normal_bettors": 13,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1696474,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 10,
+      "name": "Super-Mario",
+      "normal_bettors": 35,
+      "win_streak": 1
+    },
+    "sum": 147517614,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
