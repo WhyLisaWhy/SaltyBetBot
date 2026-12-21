@@ -1114225,5 +1114225,32 @@
     "sum": 2304,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 2889
+    },
+    "date": 1797845700650,
+    "duration": 186997,
+    "left": {
+      "bet_amount": 764376,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 29,
+      "name": "Serika_os",
+      "normal_bettors": 35,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 129448,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "God rugal-kofm",
+      "normal_bettors": 18,
+      "win_streak": 3
+    },
+    "sum": 2889,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
