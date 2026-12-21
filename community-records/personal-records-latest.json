@@ -1118894,5 +1118894,113 @@
     "sum": 147787742,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 22264
+    },
+    "date": 1797883539462,
+    "duration": 112208,
+    "left": {
+      "bet_amount": 531313,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Mr.mannequin",
+      "normal_bettors": 12,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2976068,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 17,
+      "name": "Gudako",
+      "normal_bettors": 37,
+      "win_streak": -1
+    },
+    "sum": 147787743,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 19927
+    },
+    "date": 1797883679451,
+    "duration": 80003,
+    "left": {
+      "bet_amount": 294724,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Mattrex",
+      "normal_bettors": 9,
+      "win_streak": -8
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 6667914,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 18,
+      "name": "Faust(ac)",
+      "normal_bettors": 44,
+      "win_streak": 5
+    },
+    "sum": 147765479,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 23531
+    },
+    "date": 1797883853650,
+    "duration": 109996,
+    "left": {
+      "bet_amount": 1019804,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Androide 17",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2978952,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 17,
+      "name": "Sheeva",
+      "normal_bettors": 38,
+      "win_streak": -3
+    },
+    "sum": 147766358,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 35611
+    },
+    "date": 1797884009851,
+    "duration": 96201,
+    "left": {
+      "bet_amount": 1688313,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 12,
+      "name": "Cool shrek",
+      "normal_bettors": 29,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1213445,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Satsuki",
+      "normal_bettors": 17,
+      "win_streak": 2
+    },
+    "sum": 147742827,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
