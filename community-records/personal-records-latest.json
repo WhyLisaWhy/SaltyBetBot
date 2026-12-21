@@ -1113793,5 +1113793,59 @@
     "sum": 147028621,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 22408
+    },
+    "date": 1797842072852,
+    "duration": 140203,
+    "left": {
+      "bet_amount": 5034078,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 14,
+      "name": "Android 16 ub22",
+      "normal_bettors": 34,
+      "win_streak": 27
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 466023,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Akatuki zetu",
+      "normal_bettors": 13,
+      "win_streak": 2
+    },
+    "sum": 147030691,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 31906
+    },
+    "date": 1797842268052,
+    "duration": 135166,
+    "left": {
+      "bet_amount": 1443243,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 7,
+      "name": "Yoko kurama",
+      "normal_bettors": 23,
+      "win_streak": -6
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1568108,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 9,
+      "name": "Shazam ex",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "sum": 147032757,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
