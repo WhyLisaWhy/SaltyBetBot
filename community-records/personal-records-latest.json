@@ -1116655,5 +1116655,86 @@
     "sum": 147466076,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 19393
+    },
+    "date": 1797865475452,
+    "duration": 90198,
+    "left": {
+      "bet_amount": 677568,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 3,
+      "name": "Erika wagner",
+      "normal_bettors": 13,
+      "win_streak": -11
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2483957,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 15,
+      "name": "Maxima 13",
+      "normal_bettors": 31,
+      "win_streak": -1
+    },
+    "sum": 147466076,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 32924
+    },
+    "date": 1797865695453,
+    "duration": 155996,
+    "left": {
+      "bet_amount": 1218291,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 8,
+      "name": "Hitosyura ex",
+      "normal_bettors": 19,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1462196,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 7,
+      "name": "Mg_snorlax",
+      "normal_bettors": 23,
+      "win_streak": 2
+    },
+    "sum": 147446683,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1797865929654,
+    "duration": 173990,
+    "left": {
+      "bet_amount": 1639977,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Satori komeiji",
+      "normal_bettors": 14,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2153318,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 11,
+      "name": "Razor claws",
+      "normal_bettors": 27,
+      "win_streak": 0
+    },
+    "sum": 147473511,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
