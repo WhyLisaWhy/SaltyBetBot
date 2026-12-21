@@ -1119461,5 +1119461,140 @@
     "sum": 147605892,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 13543
+    },
+    "date": 1797886994052,
+    "duration": 110000,
+    "left": {
+      "bet_amount": 4818280,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 18,
+      "name": "Gin ichimaru",
+      "normal_bettors": 39,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 554601,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Yuda",
+      "normal_bettors": 15,
+      "win_streak": 1
+    },
+    "sum": 147611861,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 35954
+    },
+    "date": 1797887144249,
+    "duration": 95399,
+    "left": {
+      "bet_amount": 2215760,
+      "ignored_bettors": 14,
+      "illuminati_bettors": 12,
+      "name": "Gaira",
+      "normal_bettors": 26,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1113018,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 5,
+      "name": "Nightmare buzz",
+      "normal_bettors": 18,
+      "win_streak": -6
+    },
+    "sum": 147611861,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 25465
+    },
+    "date": 1797887270252,
+    "duration": 65986,
+    "left": {
+      "bet_amount": 668082,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Master god ken",
+      "normal_bettors": 22,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3100936,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 13,
+      "name": "Kyo-boss",
+      "normal_bettors": 28,
+      "win_streak": -1
+    },
+    "sum": 147577462,
+    "tier": "X",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 36638
+    },
+    "date": 1797887474451,
+    "duration": 143997,
+    "left": {
+      "bet_amount": 1448435,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Yukari ice",
+      "normal_bettors": 14,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2196114,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 13,
+      "name": "Louise f.b.valliere",
+      "normal_bettors": 32,
+      "win_streak": 2
+    },
+    "sum": 147582904,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 34321
+    },
+    "date": 1797887644694,
+    "duration": 110241,
+    "left": {
+      "bet_amount": 901282,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Kurusugawa ayaka",
+      "normal_bettors": 14,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2040581,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 10,
+      "name": "Deathvoice-shogun",
+      "normal_bettors": 32,
+      "win_streak": -2
+    },
+    "sum": 147546266,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
