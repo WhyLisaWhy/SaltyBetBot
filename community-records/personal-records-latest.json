@@ -1112416,5 +1112416,113 @@
     "sum": 146781329,
     "tier": "P",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 3536
+    },
+    "date": 1797833103851,
+    "duration": 100000,
+    "left": {
+      "bet_amount": 1907745,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 12,
+      "name": "Yukina himeragi",
+      "normal_bettors": 27,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1836461,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 8,
+      "name": "Yoshiyuki takagi",
+      "normal_bettors": 28,
+      "win_streak": 4
+    },
+    "sum": 146781330,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 16014
+    },
+    "date": 1797833304050,
+    "duration": 146196,
+    "left": {
+      "bet_amount": 3486195,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 16,
+      "name": "Big the cat",
+      "normal_bettors": 38,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 836890,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Hiro-ex",
+      "normal_bettors": 14,
+      "win_streak": -6
+    },
+    "sum": 146777794,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 25991
+    },
+    "date": 1797833494248,
+    "duration": 130197,
+    "left": {
+      "bet_amount": 1510740,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 11,
+      "name": "The flash",
+      "normal_bettors": 34,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1356329,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Sigfried doble de alfa",
+      "normal_bettors": 15,
+      "win_streak": 2
+    },
+    "sum": 146761780,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 19323
+    },
+    "date": 1797833734482,
+    "duration": 180228,
+    "left": {
+      "bet_amount": 3362594,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 10,
+      "name": "Dr. fessenden",
+      "normal_bettors": 34,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1312088,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 9,
+      "name": "Kenshiro",
+      "normal_bettors": 15,
+      "win_streak": -7
+    },
+    "sum": 146735789,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
