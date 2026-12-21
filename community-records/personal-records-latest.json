@@ -1116898,5 +1116898,57 @@
     "sum": 147554791,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 38285
+    },
+    "date": 1797867272651,
+    "duration": 85999,
+    "left": {
+      "bet_amount": 2072734,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 11,
+      "name": "Fiorenza 2",
+      "normal_bettors": 32,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 787794,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Ssj vegeto",
+      "normal_bettors": 11,
+      "win_streak": 1
+    },
+    "sum": 147554872,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": "None",
+    "date": 1797867470254,
+    "duration": 141401,
+    "left": {
+      "bet_amount": 53389,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Opa-opa",
+      "normal_bettors": 19,
+      "win_streak": -4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 257332,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 7,
+      "name": "00 bigbear",
+      "normal_bettors": 24,
+      "win_streak": 3
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
