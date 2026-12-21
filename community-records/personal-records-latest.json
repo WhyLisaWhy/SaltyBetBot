@@ -1111012,5 +1111012,86 @@
     "sum": 1550,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1797821500879,
+    "duration": 210230,
+    "left": {
+      "bet_amount": 318179,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Seasell",
+      "normal_bettors": 25,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 328431,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 13,
+      "name": "Arisa",
+      "normal_bettors": 38,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 3045
+    },
+    "date": 1797821745053,
+    "duration": 184202,
+    "left": {
+      "bet_amount": 178183,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 12,
+      "name": "Alyssa searrs",
+      "normal_bettors": 29,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 445446,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 14,
+      "name": "W.krauser",
+      "normal_bettors": 46,
+      "win_streak": 2
+    },
+    "sum": 3045,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 4255
+    },
+    "date": 1797821971249,
+    "duration": 166198,
+    "left": {
+      "bet_amount": 580795,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 19,
+      "name": "Hogyoku aizen",
+      "normal_bettors": 45,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 284391,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 12,
+      "name": "Sasquatch",
+      "normal_bettors": 29,
+      "win_streak": 3
+    },
+    "sum": 4255,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
