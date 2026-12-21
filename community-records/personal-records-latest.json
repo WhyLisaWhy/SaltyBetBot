@@ -1120244,5 +1120244,86 @@
     "sum": 4623,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1797892468251,
+    "duration": 169999,
+    "left": {
+      "bet_amount": 542817,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Aioros de sagitario",
+      "normal_bettors": 27,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 235701,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 18,
+      "name": "Blizzard",
+      "normal_bettors": 30,
+      "win_streak": -2
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 5097
+    },
+    "date": 1797892638452,
+    "duration": 115993,
+    "left": {
+      "bet_amount": 344188,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 11,
+      "name": "Shintaro",
+      "normal_bettors": 34,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 226573,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 13,
+      "name": "M-monk ex",
+      "normal_bettors": 28,
+      "win_streak": 2
+    },
+    "sum": 5097,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797892972651,
+    "duration": 274202,
+    "left": {
+      "bet_amount": 462169,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 17,
+      "name": "Asuna.exe",
+      "normal_bettors": 44,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 185042,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Ultimate sula",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
