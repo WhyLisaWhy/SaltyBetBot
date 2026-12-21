@@ -1111147,5 +1111147,59 @@
     "sum": 1550,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1797824545051,
+    "duration": 195975,
+    "left": {
+      "bet_amount": 7426036,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 10,
+      "name": "Gohan ssj2",
+      "normal_bettors": 35,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 810761,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Robo-ky type-p",
+      "normal_bettors": 17,
+      "win_streak": -1
+    },
+    "sum": 146660321,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 20242
+    },
+    "date": 1797824721248,
+    "duration": 115998,
+    "left": {
+      "bet_amount": 1503073,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 8,
+      "name": "Karla",
+      "normal_bettors": 27,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1917583,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Neo geegus",
+      "normal_bettors": 24,
+      "win_streak": -2
+    },
+    "sum": 146660322,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
