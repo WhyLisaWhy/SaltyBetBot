@@ -1119191,5 +1119191,140 @@
     "sum": 147658067,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 8670
+    },
+    "date": 1797885230652,
+    "duration": 100003,
+    "left": {
+      "bet_amount": 3901071,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 17,
+      "name": "Nim woo",
+      "normal_bettors": 36,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 548415,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Super hornet",
+      "normal_bettors": 17,
+      "win_streak": -2
+    },
+    "sum": 147657697,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 18895
+    },
+    "date": 1797885416858,
+    "duration": 130009,
+    "left": {
+      "bet_amount": 754145,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Birdie EX3",
+      "normal_bettors": 17,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3023442,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 17,
+      "name": "Harman",
+      "normal_bettors": 32,
+      "win_streak": -2
+    },
+    "sum": 147658914,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 18060
+    },
+    "date": 1797885601055,
+    "duration": 124210,
+    "left": {
+      "bet_amount": 1308640,
+      "ignored_bettors": 14,
+      "illuminati_bettors": 7,
+      "name": "Surtur",
+      "normal_bettors": 23,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1287081,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 9,
+      "name": "Dee bee kaw EX3",
+      "normal_bettors": 24,
+      "win_streak": -1
+    },
+    "sum": 147640019,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 30459
+    },
+    "date": 1797885731056,
+    "duration": 74006,
+    "left": {
+      "bet_amount": 2071307,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 12,
+      "name": "Pepsiman",
+      "normal_bettors": 30,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 905555,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Insect",
+      "normal_bettors": 21,
+      "win_streak": 1
+    },
+    "sum": 147658128,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 393
+    },
+    "date": 1797885891252,
+    "duration": 104000,
+    "left": {
+      "bet_amount": 1663367,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 8,
+      "name": "Tetris",
+      "normal_bettors": 28,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3791172,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 9,
+      "name": "Juugo",
+      "normal_bettors": 23,
+      "win_streak": 1
+    },
+    "sum": 147627669,
+    "tier": "P",
+    "winner": "Right"
   }
 ]
