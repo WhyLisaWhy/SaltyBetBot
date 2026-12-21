@@ -1111093,5 +1111093,59 @@
     "sum": 4255,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 12817
+    },
+    "date": 1797822211456,
+    "duration": 184206,
+    "left": {
+      "bet_amount": 563994,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 17,
+      "name": "Arisa",
+      "normal_bettors": 49,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 432142,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 11,
+      "name": "W.krauser",
+      "normal_bettors": 25,
+      "win_streak": 3
+    },
+    "sum": 12817,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797822510848,
+    "duration": 239385,
+    "left": {
+      "bet_amount": 335761,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 12,
+      "name": "Sasquatch",
+      "normal_bettors": 38,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 807553,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 17,
+      "name": "W.krauser",
+      "normal_bettors": 34,
+      "win_streak": 3
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
