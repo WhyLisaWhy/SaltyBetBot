@@ -1117085,5 +1117085,113 @@
     "sum": 4675,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 11460
+    },
+    "date": 1797869076249,
+    "duration": 200194,
+    "left": {
+      "bet_amount": 56578,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Fulgore",
+      "normal_bettors": 12,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 1663270,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 13,
+      "name": "Foz",
+      "normal_bettors": 43,
+      "win_streak": 2
+    },
+    "sum": 11460,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797869270250,
+    "duration": 133998,
+    "left": {
+      "bet_amount": 405922,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 12,
+      "name": "Avgn",
+      "normal_bettors": 34,
+      "win_streak": -14
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 811387,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Black guardian",
+      "normal_bettors": 22,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1797869506450,
+    "duration": 176001,
+    "left": {
+      "bet_amount": 672098,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 8,
+      "name": "Remy",
+      "normal_bettors": 37,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 533103,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Sauron, god of hunger",
+      "normal_bettors": 20,
+      "win_streak": 2
+    },
+    "sum": 4637,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 4638
+    },
+    "date": 1797869832850,
+    "duration": 272196,
+    "left": {
+      "bet_amount": 718668,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Real bloo",
+      "normal_bettors": 19,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 495842,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 14,
+      "name": "Boss zeroko",
+      "normal_bettors": 37,
+      "win_streak": 2
+    },
+    "sum": 4638,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
