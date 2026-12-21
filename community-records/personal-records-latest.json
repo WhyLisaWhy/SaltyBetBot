@@ -1117193,5 +1117193,113 @@
     "sum": 4638,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 11298
+    },
+    "date": 1797870042887,
+    "duration": 150037,
+    "left": {
+      "bet_amount": 587624,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Houoh",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 637181,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 10,
+      "name": "Kanami",
+      "normal_bettors": 35,
+      "win_streak": 2
+    },
+    "sum": 11298,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 21536
+    },
+    "date": 1797870233052,
+    "duration": 129972,
+    "left": {
+      "bet_amount": 1289248,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 11,
+      "name": "G rugal",
+      "normal_bettors": 35,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 171188,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Fulgore",
+      "normal_bettors": 23,
+      "win_streak": 1
+    },
+    "sum": 21536,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 24349
+    },
+    "date": 1797870473262,
+    "duration": 180213,
+    "left": {
+      "bet_amount": 323172,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 13,
+      "name": "Avgn",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 1343512,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 11,
+      "name": "Remy",
+      "normal_bettors": 36,
+      "win_streak": 5
+    },
+    "sum": 24349,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 30102
+    },
+    "date": 1797870693453,
+    "duration": 160203,
+    "left": {
+      "bet_amount": 1653653,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 16,
+      "name": "Boss zeroko",
+      "normal_bettors": 35,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 146703,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Kanami",
+      "normal_bettors": 22,
+      "win_streak": 3
+    },
+    "sum": 30102,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
