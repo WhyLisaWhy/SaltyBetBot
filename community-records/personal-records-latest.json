@@ -1117301,5 +1117301,59 @@
     "sum": 30102,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 32725
+    },
+    "date": 1797870867453,
+    "duration": 120003,
+    "left": {
+      "bet_amount": 218261,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "G rugal",
+      "normal_bettors": 20,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 1603563,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 15,
+      "name": "Remy",
+      "normal_bettors": 37,
+      "win_streak": 6
+    },
+    "sum": 32725,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 37091
+    },
+    "date": 1797871270853,
+    "duration": 343204,
+    "left": {
+      "bet_amount": 468590,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Boss zeroko",
+      "normal_bettors": 19,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 1721586,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 28,
+      "name": "Remy",
+      "normal_bettors": 38,
+      "win_streak": 6
+    },
+    "sum": 37091,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
