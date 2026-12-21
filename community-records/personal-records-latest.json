@@ -1112794,5 +1112794,140 @@
     "sum": 146889361,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 36023
+    },
+    "date": 1797835587850,
+    "duration": 110201,
+    "left": {
+      "bet_amount": 584025,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 2,
+      "name": "Prier",
+      "normal_bettors": 14,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4256915,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 17,
+      "name": "Violator",
+      "normal_bettors": 34,
+      "win_streak": -1
+    },
+    "sum": 146884283,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1797835807850,
+    "duration": 160000,
+    "left": {
+      "bet_amount": 1251642,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Qt3.14 iroha",
+      "normal_bettors": 15,
+      "win_streak": -7
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 7187848,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 15,
+      "name": "Huriken",
+      "normal_bettors": 36,
+      "win_streak": -1
+    },
+    "sum": 146848260,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 19140
+    },
+    "date": 1797836018051,
+    "duration": 150003,
+    "left": {
+      "bet_amount": 1941470,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Turbo bonkers",
+      "normal_bettors": 16,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 7078408,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 17,
+      "name": "Miyako rockstyle",
+      "normal_bettors": 34,
+      "win_streak": 2
+    },
+    "sum": 146848261,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 18891
+    },
+    "date": 1797836168250,
+    "duration": 94200,
+    "left": {
+      "bet_amount": 1118034,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Ksitigarbha ikkyu",
+      "normal_bettors": 17,
+      "win_streak": -7
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2265631,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 11,
+      "name": "Hanzou hattori",
+      "normal_bettors": 31,
+      "win_streak": -2
+    },
+    "sum": 146853497,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 28343
+    },
+    "date": 1797836324251,
+    "duration": 99999,
+    "left": {
+      "bet_amount": 831661,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Chili n pepper",
+      "normal_bettors": 16,
+      "win_streak": -12
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4206416,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 18,
+      "name": "Durian",
+      "normal_bettors": 34,
+      "win_streak": 3
+    },
+    "sum": 146834606,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
