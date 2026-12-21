@@ -1112686,5 +1112686,113 @@
     "sum": 146855109,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 6902
+    },
+    "date": 1797834867251,
+    "duration": 110198,
+    "left": {
+      "bet_amount": 1209026,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Zankuro ex",
+      "normal_bettors": 23,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2974263,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 13,
+      "name": "Uzume",
+      "normal_bettors": 31,
+      "win_streak": 1
+    },
+    "sum": 146872722,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 11016
+    },
+    "date": 1797835087450,
+    "duration": 160201,
+    "left": {
+      "bet_amount": 1862037,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 12,
+      "name": "Lucy",
+      "normal_bettors": 32,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1860277,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Heracross",
+      "normal_bettors": 19,
+      "win_streak": -3
+    },
+    "sum": 146875522,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 8631
+    },
+    "date": 1797835261455,
+    "duration": 113804,
+    "left": {
+      "bet_amount": 3577096,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 11,
+      "name": "Ono kohaku",
+      "normal_bettors": 26,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1203855,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 10,
+      "name": "Reggie skatore",
+      "normal_bettors": 26,
+      "win_streak": 2
+    },
+    "sum": 146886463,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 5078
+    },
+    "date": 1797835417652,
+    "duration": 100000,
+    "left": {
+      "bet_amount": 768880,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Leo EX2",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4918811,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 18,
+      "name": "Chintao FF",
+      "normal_bettors": 32,
+      "win_streak": -2
+    },
+    "sum": 146889361,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
