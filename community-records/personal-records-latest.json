@@ -1117355,5 +1117355,86 @@
     "sum": 37091,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 47428
+    },
+    "date": 1797873031249,
+    "duration": 83996,
+    "left": {
+      "bet_amount": 1047845,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 1,
+      "name": "Boss archetype: earth",
+      "normal_bettors": 14,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3519217,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 17,
+      "name": "Sue sakamoto",
+      "normal_bettors": 35,
+      "win_streak": 9
+    },
+    "sum": 147601854,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 34237
+    },
+    "date": 1797873211458,
+    "duration": 110202,
+    "left": {
+      "bet_amount": 1267746,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Snipe lv2",
+      "normal_bettors": 18,
+      "win_streak": -13
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2572427,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 14,
+      "name": "Mariabell armitage",
+      "normal_bettors": 29,
+      "win_streak": -1
+    },
+    "sum": 147554426,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1797873381468,
+    "duration": 110016,
+    "left": {
+      "bet_amount": 2542097,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 9,
+      "name": "Chizuru98",
+      "normal_bettors": 25,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1623635,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 8,
+      "name": "Enegori",
+      "normal_bettors": 21,
+      "win_streak": -1
+    },
+    "sum": 147571078,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
