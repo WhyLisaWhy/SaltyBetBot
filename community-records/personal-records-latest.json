@@ -1120433,5 +1120433,32 @@
     "sum": 1550,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 3022
+    },
+    "date": 1797894108453,
+    "duration": 188997,
+    "left": {
+      "bet_amount": 219941,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 11,
+      "name": "Asuna.exe",
+      "normal_bettors": 22,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 789257,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 19,
+      "name": "Mc hisui",
+      "normal_bettors": 42,
+      "win_streak": 8
+    },
+    "sum": 3022,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
