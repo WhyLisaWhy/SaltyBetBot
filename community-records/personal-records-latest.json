@@ -1116950,5 +1116950,140 @@
     "sum": 1550,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797867969246,
+    "duration": 230197,
+    "left": {
+      "bet_amount": 868061,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Real bloo",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 532068,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 11,
+      "name": "Hobgoblin 2009",
+      "normal_bettors": 35,
+      "win_streak": -5
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 2499
+    },
+    "date": 1797868183452,
+    "duration": 153999,
+    "left": {
+      "bet_amount": 70304,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Link mythos",
+      "normal_bettors": 17,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 1149970,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 11,
+      "name": "Boss zeroko",
+      "normal_bettors": 38,
+      "win_streak": 1
+    },
+    "sum": 2499,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 2652
+    },
+    "date": 1797868399649,
+    "duration": 156191,
+    "left": {
+      "bet_amount": 1450062,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 10,
+      "name": "Houoh",
+      "normal_bettors": 23,
+      "win_streak": -3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 288772,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Carl clover",
+      "normal_bettors": 32,
+      "win_streak": 2
+    },
+    "sum": 2652,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 3180
+    },
+    "date": 1797868585852,
+    "duration": 132200,
+    "left": {
+      "bet_amount": 623002,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Simonkin2005",
+      "normal_bettors": 12,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 1322213,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 13,
+      "name": "Kanami",
+      "normal_bettors": 46,
+      "win_streak": 1
+    },
+    "sum": 3180,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 4675
+    },
+    "date": 1797868820049,
+    "duration": 174197,
+    "left": {
+      "bet_amount": 1168159,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Akari kamigishi",
+      "normal_bettors": 17,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 800270,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 13,
+      "name": "G rugal",
+      "normal_bettors": 36,
+      "win_streak": -1
+    },
+    "sum": 4675,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
