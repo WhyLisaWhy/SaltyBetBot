@@ -1112146,5 +1112146,113 @@
     "sum": 146798741,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 10328
+    },
+    "date": 1797831220453,
+    "duration": 104200,
+    "left": {
+      "bet_amount": 4309917,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 18,
+      "name": "Mr.karate EX2",
+      "normal_bettors": 33,
+      "win_streak": 4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 732973,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Agent nash",
+      "normal_bettors": 14,
+      "win_streak": -1
+    },
+    "sum": 146799266,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1797831410452,
+    "duration": 129998,
+    "left": {
+      "bet_amount": 1097611,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 5,
+      "name": "Geese EX3",
+      "normal_bettors": 16,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 8532027,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 13,
+      "name": "Gen kiba",
+      "normal_bettors": 32,
+      "win_streak": 4
+    },
+    "sum": 146801019,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 25473
+    },
+    "date": 1797831616650,
+    "duration": 146000,
+    "left": {
+      "bet_amount": 2520153,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Quietus-sakuraba neku",
+      "normal_bettors": 22,
+      "win_streak": -6
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2655084,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 14,
+      "name": "Kemular",
+      "normal_bettors": 27,
+      "win_streak": 4
+    },
+    "sum": 146801020,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 26037
+    },
+    "date": 1797831786855,
+    "duration": 110203,
+    "left": {
+      "bet_amount": 539678,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 2,
+      "name": "Shredder 2097",
+      "normal_bettors": 12,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3228103,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 15,
+      "name": "Three mischievous fairies",
+      "normal_bettors": 33,
+      "win_streak": 1
+    },
+    "sum": 146775547,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
