@@ -1116412,5 +1116412,86 @@
     "sum": 147495037,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 26694
+    },
+    "date": 1797863677853,
+    "duration": 80001,
+    "left": {
+      "bet_amount": 2936234,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 10,
+      "name": "Venomu",
+      "normal_bettors": 30,
+      "win_streak": 6
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2066457,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "K-ko",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "sum": 147513835,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 38769
+    },
+    "date": 1797863832066,
+    "duration": 94014,
+    "left": {
+      "bet_amount": 932986,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Tf2 - sniper",
+      "normal_bettors": 15,
+      "win_streak": -6
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3302554,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 11,
+      "name": "Fio germi",
+      "normal_bettors": 32,
+      "win_streak": 2
+    },
+    "sum": 147487141,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 41475
+    },
+    "date": 1797864248464,
+    "duration": 180213,
+    "left": {
+      "bet_amount": 1388393,
+      "ignored_bettors": 14,
+      "illuminati_bettors": 8,
+      "name": "Shiori misaka",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2683068,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Shun - andromeda",
+      "normal_bettors": 22,
+      "win_streak": -1
+    },
+    "sum": 147448372,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
