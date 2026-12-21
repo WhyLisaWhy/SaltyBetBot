@@ -1120325,5 +1120325,113 @@
     "sum": 1550,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 2169
+    },
+    "date": 1797893182859,
+    "duration": 150189,
+    "left": {
+      "bet_amount": 97707,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Wang-fu",
+      "normal_bettors": 14,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 640761,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 19,
+      "name": "Mc hisui",
+      "normal_bettors": 49,
+      "win_streak": 7
+    },
+    "sum": 2169,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 2499
+    },
+    "date": 1797893445048,
+    "duration": 201784,
+    "left": {
+      "bet_amount": 270931,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Thalia",
+      "normal_bettors": 25,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 498568,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 23,
+      "name": "Blizzard",
+      "normal_bettors": 36,
+      "win_streak": 1
+    },
+    "sum": 2499,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797893679250,
+    "duration": 174199,
+    "left": {
+      "bet_amount": 222385,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "M-monk ex",
+      "normal_bettors": 17,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 714058,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 23,
+      "name": "Asuna.exe",
+      "normal_bettors": 44,
+      "win_streak": 2
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797893859451,
+    "duration": 120201,
+    "left": {
+      "bet_amount": 513273,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 22,
+      "name": "Mc hisui",
+      "normal_bettors": 40,
+      "win_streak": 8
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 488877,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 10,
+      "name": "Thalia",
+      "normal_bettors": 21,
+      "win_streak": 2
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
