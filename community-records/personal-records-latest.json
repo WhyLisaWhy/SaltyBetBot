@@ -1109637,5 +1109637,140 @@
     "sum": 146674548,
     "tier": "X",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1134
+    },
+    "date": 1797811224853,
+    "duration": 120003,
+    "left": {
+      "bet_amount": 2053518,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 6,
+      "name": "Big dogoo",
+      "normal_bettors": 27,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2422727,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 11,
+      "name": "Dhalsim",
+      "normal_bettors": 20,
+      "win_streak": -1
+    },
+    "sum": 146679868,
+    "tier": "P",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 2323
+    },
+    "date": 1797811445050,
+    "duration": 146199,
+    "left": {
+      "bet_amount": 2196097,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 10,
+      "name": "Barrangas",
+      "normal_bettors": 22,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 670366,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 6,
+      "name": ">.<",
+      "normal_bettors": 12,
+      "win_streak": -1
+    },
+    "sum": 146678734,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 4962
+    },
+    "date": 1797811605049,
+    "duration": 100001,
+    "left": {
+      "bet_amount": 2511510,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 10,
+      "name": "Robo weiss",
+      "normal_bettors": 22,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 551436,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 7,
+      "name": "Tsu-",
+      "normal_bettors": 11,
+      "win_streak": -7
+    },
+    "sum": 146679443,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 30537
+    },
+    "date": 1797811765254,
+    "duration": 99999,
+    "left": {
+      "bet_amount": 3469759,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 18,
+      "name": "Kikyo_ex",
+      "normal_bettors": 27,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1855853,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 9,
+      "name": "Ermac",
+      "normal_bettors": 5,
+      "win_streak": 1
+    },
+    "sum": 146701841,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 874
+    },
+    "date": 1797811909251,
+    "duration": 84000,
+    "left": {
+      "bet_amount": 2327193,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "The freezing august",
+      "normal_bettors": 6,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4442579,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 15,
+      "name": "GodzillaEX",
+      "normal_bettors": 31,
+      "win_streak": 3
+    },
+    "sum": 146758010,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
