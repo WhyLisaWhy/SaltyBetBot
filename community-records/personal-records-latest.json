@@ -1118354,5 +1118354,113 @@
     "sum": 147517614,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 26655
+    },
+    "date": 1797879692450,
+    "duration": 130199,
+    "left": {
+      "bet_amount": 1116130,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Erdrick, the generic anime swordsman",
+      "normal_bettors": 23,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3695649,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 9,
+      "name": "Testament gg1",
+      "normal_bettors": 25,
+      "win_streak": 1
+    },
+    "sum": 147517613,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 22307
+    },
+    "date": 1797879908653,
+    "duration": 155940,
+    "left": {
+      "bet_amount": 1026017,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Mukai EX3",
+      "normal_bettors": 14,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1341692,
+      "ignored_bettors": 14,
+      "illuminati_bettors": 10,
+      "name": "Lord yamcha",
+      "normal_bettors": 24,
+      "win_streak": -1
+    },
+    "sum": 147603813,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 20872
+    },
+    "date": 1797880102850,
+    "duration": 134196,
+    "left": {
+      "bet_amount": 1156361,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Kagura mutsuki",
+      "normal_bettors": 11,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1466821,
+      "ignored_bettors": 16,
+      "illuminati_bettors": 11,
+      "name": "D4 alice margatroid",
+      "normal_bettors": 26,
+      "win_streak": 1
+    },
+    "sum": 147632363,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 23980
+    },
+    "date": 1797880353052,
+    "duration": 190201,
+    "left": {
+      "bet_amount": 966118,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Vise",
+      "normal_bettors": 14,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2017243,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 10,
+      "name": "Dj.captain.cat.kit",
+      "normal_bettors": 25,
+      "win_streak": 3
+    },
+    "sum": 147648587,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
