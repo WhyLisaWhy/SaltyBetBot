@@ -1117706,5 +1117706,86 @@
     "sum": 147664278,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 27493
+    },
+    "date": 1797875425693,
+    "duration": 130643,
+    "left": {
+      "bet_amount": 905143,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 7,
+      "name": "Youhei 1p",
+      "normal_bettors": 17,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1347157,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 6,
+      "name": "Rozwel j",
+      "normal_bettors": 23,
+      "win_streak": -2
+    },
+    "sum": 147655729,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 31885
+    },
+    "date": 1797875531251,
+    "duration": 50000,
+    "left": {
+      "bet_amount": 969765,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "The savage pumpkin",
+      "normal_bettors": 12,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2510505,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 11,
+      "name": "Scarlet devil",
+      "normal_bettors": 35,
+      "win_streak": -2
+    },
+    "sum": 147628236,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 5651
+    },
+    "date": 1797875781452,
+    "duration": 190201,
+    "left": {
+      "bet_amount": 1032452,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Zekamasi",
+      "normal_bettors": 21,
+      "win_streak": -7
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2223022,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 10,
+      "name": "Nightmare of ruin",
+      "normal_bettors": 27,
+      "win_streak": 2
+    },
+    "sum": 147596351,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
