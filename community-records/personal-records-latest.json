@@ -1111363,5 +1111363,113 @@
     "sum": 146662836,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 24209
+    },
+    "date": 1797825872255,
+    "duration": 84203,
+    "left": {
+      "bet_amount": 3628563,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 14,
+      "name": "Nanashi",
+      "normal_bettors": 37,
+      "win_streak": 6
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 812367,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Layban",
+      "normal_bettors": 11,
+      "win_streak": -2
+    },
+    "sum": 146645240,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 15228
+    },
+    "date": 1797826022251,
+    "duration": 90000,
+    "left": {
+      "bet_amount": 6921714,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 14,
+      "name": "Majin vegeta",
+      "normal_bettors": 37,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 844748,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Hydron",
+      "normal_bettors": 17,
+      "win_streak": -9
+    },
+    "sum": 146650625,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1872
+    },
+    "date": 1797826222448,
+    "duration": 143998,
+    "left": {
+      "bet_amount": 4840457,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 9,
+      "name": "Kongkong",
+      "normal_bettors": 29,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 650647,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 4,
+      "name": "Mr2.bon kure",
+      "normal_bettors": 14,
+      "win_streak": -1
+    },
+    "sum": 146652480,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1797826382651,
+    "duration": 94184,
+    "left": {
+      "bet_amount": 5354845,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 11,
+      "name": "Lilica_felchenerow",
+      "normal_bettors": 37,
+      "win_streak": 7
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1185874,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Rugal gb",
+      "normal_bettors": 18,
+      "win_streak": 4
+    },
+    "sum": 146652732,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
