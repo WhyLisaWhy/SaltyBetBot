@@ -1111741,5 +1111741,113 @@
     "sum": 146682507,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 24819
+    },
+    "date": 1797828696511,
+    "duration": 120259,
+    "left": {
+      "bet_amount": 695011,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Tf2 - sniper",
+      "normal_bettors": 13,
+      "win_streak": -5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 5330530,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 13,
+      "name": "Kraken",
+      "normal_bettors": 34,
+      "win_streak": -4
+    },
+    "sum": 146663624,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 27538
+    },
+    "date": 1797828876654,
+    "duration": 120201,
+    "left": {
+      "bet_amount": 1413934,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 8,
+      "name": "Shadow kirby mythos",
+      "normal_bettors": 30,
+      "win_streak": 6
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2787352,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 10,
+      "name": "Kongkong",
+      "normal_bettors": 17,
+      "win_streak": 1
+    },
+    "sum": 146638805,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 26147
+    },
+    "date": 1797829032650,
+    "duration": 96002,
+    "left": {
+      "bet_amount": 6323637,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 15,
+      "name": "Kongou-s",
+      "normal_bettors": 33,
+      "win_streak": 4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 871075,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Evil ryu sf3",
+      "normal_bettors": 14,
+      "win_streak": -3
+    },
+    "sum": 146692055,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 28844
+    },
+    "date": 1797829176853,
+    "duration": 84202,
+    "left": {
+      "bet_amount": 2979296,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 13,
+      "name": "Edit",
+      "normal_bettors": 29,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1051364,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Zankuro EX2",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "sum": 146665908,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
