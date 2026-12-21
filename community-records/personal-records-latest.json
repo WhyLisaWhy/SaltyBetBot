@@ -1112011,5 +1112011,140 @@
     "sum": 146744524,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1797830269654,
+    "duration": 70003,
+    "left": {
+      "bet_amount": 7445065,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 13,
+      "name": "Cleric",
+      "normal_bettors": 32,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 999598,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Cc iron ryuji",
+      "normal_bettors": 15,
+      "win_streak": 2
+    },
+    "sum": 146777706,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 15777
+    },
+    "date": 1797830469861,
+    "duration": 130208,
+    "left": {
+      "bet_amount": 9612918,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 15,
+      "name": "Awaken satsuki",
+      "normal_bettors": 34,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 931068,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Jumbo ozaki",
+      "normal_bettors": 20,
+      "win_streak": -4
+    },
+    "sum": 146777707,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 49084
+    },
+    "date": 1797830644270,
+    "duration": 114418,
+    "left": {
+      "bet_amount": 1621959,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 8,
+      "name": "Fa-",
+      "normal_bettors": 22,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1481297,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 9,
+      "name": "Alty garnet",
+      "normal_bettors": 26,
+      "win_streak": 1
+    },
+    "sum": 146779233,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 24003
+    },
+    "date": 1797830856051,
+    "duration": 145996,
+    "left": {
+      "bet_amount": 1805564,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 10,
+      "name": "Keicho nijimura",
+      "normal_bettors": 21,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1464641,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 9,
+      "name": "Custom ssfiv abel",
+      "normal_bettors": 25,
+      "win_streak": 3
+    },
+    "sum": 146822744,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 3771
+    },
+    "date": 1797831056252,
+    "duration": 146204,
+    "left": {
+      "bet_amount": 676674,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Anchovy",
+      "normal_bettors": 16,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4863843,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 15,
+      "name": "Kaisensei ken",
+      "normal_bettors": 37,
+      "win_streak": 5
+    },
+    "sum": 146798741,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
