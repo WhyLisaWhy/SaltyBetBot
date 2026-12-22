@@ -1121270,5 +1121270,140 @@
     "sum": 147547395,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 25408
+    },
+    "date": 1797904105459,
+    "duration": 150207,
+    "left": {
+      "bet_amount": 616833,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Black rugal",
+      "normal_bettors": 18,
+      "win_streak": -5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2543570,
+      "ignored_bettors": 14,
+      "illuminati_bettors": 13,
+      "name": "Majin-etna",
+      "normal_bettors": 29,
+      "win_streak": 1
+    },
+    "sum": 147518969,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1797904295452,
+    "duration": 134001,
+    "left": {
+      "bet_amount": 547635,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Wally West",
+      "normal_bettors": 14,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3334270,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 18,
+      "name": "Kim kap hwan",
+      "normal_bettors": 31,
+      "win_streak": 1
+    },
+    "sum": 147493561,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 21512
+    },
+    "date": 1797904481651,
+    "duration": 130000,
+    "left": {
+      "bet_amount": 747326,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Kageryu",
+      "normal_bettors": 10,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1713586,
+      "ignored_bettors": 17,
+      "illuminati_bettors": 10,
+      "name": "Balrog EX4",
+      "normal_bettors": 31,
+      "win_streak": -2
+    },
+    "sum": 147493562,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 21430
+    },
+    "date": 1797904707851,
+    "duration": 172195,
+    "left": {
+      "bet_amount": 2707288,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Tyrant EX",
+      "normal_bettors": 13,
+      "win_streak": 5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1749098,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 8,
+      "name": "Cir-el",
+      "normal_bettors": 31,
+      "win_streak": 5
+    },
+    "sum": 147541508,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 38317
+    },
+    "date": 1797904902051,
+    "duration": 134200,
+    "left": {
+      "bet_amount": 2827752,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 7,
+      "name": "Moogle",
+      "normal_bettors": 23,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1039228,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 9,
+      "name": "Yuudachi kai ni",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "sum": 147520078,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
