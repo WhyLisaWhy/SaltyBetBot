@@ -1126423,5 +1126423,140 @@
     "sum": 1550,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1923
+    },
+    "date": 1797944564860,
+    "duration": 266207,
+    "left": {
+      "bet_amount": 188886,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Pyro",
+      "normal_bettors": 14,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 334439,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 14,
+      "name": "Hercule z2",
+      "normal_bettors": 36,
+      "win_streak": -1
+    },
+    "sum": 1923,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797944765051,
+    "duration": 140200,
+    "left": {
+      "bet_amount": 455708,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 14,
+      "name": "Kaioh-retsu",
+      "normal_bettors": 29,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 104220,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Bloodtide",
+      "normal_bettors": 20,
+      "win_streak": -3
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1904
+    },
+    "date": 1797944981251,
+    "duration": 156196,
+    "left": {
+      "bet_amount": 250218,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 14,
+      "name": "Clone koa",
+      "normal_bettors": 29,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 86036,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Azrael",
+      "normal_bettors": 22,
+      "win_streak": 1
+    },
+    "sum": 1904,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1797945161252,
+    "duration": 126000,
+    "left": {
+      "bet_amount": 68667,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Yuri mkv",
+      "normal_bettors": 12,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 491963,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 15,
+      "name": "Well",
+      "normal_bettors": 41,
+      "win_streak": 3
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1766
+    },
+    "date": 1797945435465,
+    "duration": 210214,
+    "left": {
+      "bet_amount": 185032,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Don patch",
+      "normal_bettors": 16,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 266778,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 14,
+      "name": "Dann of thursday",
+      "normal_bettors": 38,
+      "win_streak": 2
+    },
+    "sum": 1766,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
