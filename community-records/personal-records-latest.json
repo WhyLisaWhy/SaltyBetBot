@@ -1124454,5 +1124454,113 @@
     "sum": 147652883,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 22348
+    },
+    "date": 1797931038977,
+    "duration": 124925,
+    "left": {
+      "bet_amount": 1161478,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 8,
+      "name": "Sephiroth AK",
+      "normal_bettors": 27,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1560905,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Werleck EX3",
+      "normal_bettors": 14,
+      "win_streak": 1
+    },
+    "sum": 147614522,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 31665
+    },
+    "date": 1797931184252,
+    "duration": 89981,
+    "left": {
+      "bet_amount": 1436159,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Shimakaze atm",
+      "normal_bettors": 12,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1067881,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 9,
+      "name": "Skolldir",
+      "normal_bettors": 29,
+      "win_streak": -2
+    },
+    "sum": 147643989,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 35612
+    },
+    "date": 1797931354452,
+    "duration": 109997,
+    "left": {
+      "bet_amount": 1081260,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 9,
+      "name": "Kusanagi xiii",
+      "normal_bettors": 26,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1049212,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 6,
+      "name": "Xaphan",
+      "normal_bettors": 12,
+      "win_streak": -2
+    },
+    "sum": 147667027,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 15103
+    },
+    "date": 1797931624652,
+    "duration": 210197,
+    "left": {
+      "bet_amount": 2294646,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Mamiya EX",
+      "normal_bettors": 14,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1888217,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 11,
+      "name": "Electro recharged",
+      "normal_bettors": 27,
+      "win_streak": 1
+    },
+    "sum": 147702523,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
