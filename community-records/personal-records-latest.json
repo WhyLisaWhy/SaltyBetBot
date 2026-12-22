@@ -1123106,5 +1123106,111 @@
     "sum": 147434839,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 21227
+    },
+    "date": 1797916801251,
+    "duration": 96000,
+    "left": {
+      "bet_amount": 1137980,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Tyrant EX",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2580807,
+      "ignored_bettors": 19,
+      "illuminati_bettors": 12,
+      "name": "Celestial mukai",
+      "normal_bettors": 31,
+      "win_streak": 1
+    },
+    "sum": 147436801,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": "None",
+    "date": 1797916934852,
+    "duration": 69607,
+    "left": {
+      "bet_amount": 320184,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 21,
+      "name": "Leonardo 0d",
+      "normal_bettors": 37,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 47087,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 3,
+      "name": "Tin's fernandeath",
+      "normal_bettors": 14,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797917397650,
+    "duration": 190199,
+    "left": {
+      "bet_amount": 792485,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 22,
+      "name": "Kyo clone-10 ex",
+      "normal_bettors": 40,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 348916,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Thouther 2",
+      "normal_bettors": 17,
+      "win_streak": -1
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1797917587850,
+    "duration": 126198,
+    "left": {
+      "bet_amount": 105528,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Oyashirorika",
+      "normal_bettors": 20,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 468269,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 18,
+      "name": "Winggod kanna",
+      "normal_bettors": 40,
+      "win_streak": 2
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
