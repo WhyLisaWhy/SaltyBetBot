@@ -1123563,5 +1123563,59 @@
     "sum": 1788,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1797925323848,
+    "duration": 174194,
+    "left": {
+      "bet_amount": 1104562,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 7,
+      "name": "Sora com",
+      "normal_bettors": 31,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 6161636,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Sapphire",
+      "normal_bettors": 16,
+      "win_streak": -2
+    },
+    "sum": 147438812,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 607
+    },
+    "date": 1797925479851,
+    "duration": 95997,
+    "left": {
+      "bet_amount": 564195,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Galacta knight",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2516923,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 12,
+      "name": "Golden axe",
+      "normal_bettors": 28,
+      "win_streak": 4
+    },
+    "sum": 147438811,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
