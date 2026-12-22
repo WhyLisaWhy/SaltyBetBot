@@ -1125129,5 +1125129,140 @@
     "sum": 147669426,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 2354
+    },
+    "date": 1797935505653,
+    "duration": 145995,
+    "left": {
+      "bet_amount": 7553983,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 16,
+      "name": "Emerald",
+      "normal_bettors": 33,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 643976,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Vinsmoke sanji",
+      "normal_bettors": 14,
+      "win_streak": -1
+    },
+    "sum": 147652083,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1797935639851,
+    "duration": 80184,
+    "left": {
+      "bet_amount": 821700,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 5,
+      "name": "Gowcaizer",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 5355590,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 9,
+      "name": "Menat",
+      "normal_bettors": 26,
+      "win_streak": 0
+    },
+    "sum": 147652284,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 38578
+    },
+    "date": 1797935866061,
+    "duration": 154210,
+    "left": {
+      "bet_amount": 1178269,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 6,
+      "name": "Haruka_amami",
+      "normal_bettors": 22,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 808099,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 7,
+      "name": "Orochi ball",
+      "normal_bettors": 18,
+      "win_streak": -2
+    },
+    "sum": 147652285,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 14054
+    },
+    "date": 1797936046053,
+    "duration": 120000,
+    "left": {
+      "bet_amount": 1748285,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 10,
+      "name": "Shadowcat ex",
+      "normal_bettors": 32,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 577220,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Chris wayne",
+      "normal_bettors": 11,
+      "win_streak": -8
+    },
+    "sum": 147613707,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 22849
+    },
+    "date": 1797936212249,
+    "duration": 99999,
+    "left": {
+      "bet_amount": 1165229,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Chin taimei",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1223271,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 9,
+      "name": "Gato z2",
+      "normal_bettors": 29,
+      "win_streak": -3
+    },
+    "sum": 147618311,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
