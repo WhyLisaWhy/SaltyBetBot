@@ -1126612,5 +1126612,86 @@
     "sum": 4901,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 6036
+    },
+    "date": 1797946242253,
+    "duration": 134200,
+    "left": {
+      "bet_amount": 396385,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 19,
+      "name": "Well",
+      "normal_bettors": 33,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 103272,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Don patch",
+      "normal_bettors": 21,
+      "win_streak": 3
+    },
+    "sum": 6036,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 7585
+    },
+    "date": 1797946482253,
+    "duration": 179507,
+    "left": {
+      "bet_amount": 511997,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 20,
+      "name": "Rider",
+      "normal_bettors": 36,
+      "win_streak": 7
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 77184,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Kaioh-retsu",
+      "normal_bettors": 19,
+      "win_streak": 2
+    },
+    "sum": 7585,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 8712
+    },
+    "date": 1797946719256,
+    "duration": 176804,
+    "left": {
+      "bet_amount": 163298,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 11,
+      "name": "Well",
+      "normal_bettors": 18,
+      "win_streak": 5
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 387798,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 15,
+      "name": "Rider",
+      "normal_bettors": 33,
+      "win_streak": 7
+    },
+    "sum": 8712,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
