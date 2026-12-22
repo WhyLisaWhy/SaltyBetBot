@@ -1121810,5 +1121810,113 @@
     "sum": 147455699,
     "tier": "P",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 28268
+    },
+    "date": 1797907792254,
+    "duration": 115992,
+    "left": {
+      "bet_amount": 890465,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Cheep-chomp",
+      "normal_bettors": 16,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4681860,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 20,
+      "name": "Acalyha",
+      "normal_bettors": 33,
+      "win_streak": -2
+    },
+    "sum": 147455700,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 30948
+    },
+    "date": 1797907982446,
+    "duration": 130196,
+    "left": {
+      "bet_amount": 1730960,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 6,
+      "name": "Chinnen EX5",
+      "normal_bettors": 19,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1859734,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 10,
+      "name": "Person-lichkeit",
+      "normal_bettors": 28,
+      "win_streak": 1
+    },
+    "sum": 147427432,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 2508
+    },
+    "date": 1797908142451,
+    "duration": 105997,
+    "left": {
+      "bet_amount": 4159596,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 13,
+      "name": "Steven seagal",
+      "normal_bettors": 31,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 798365,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "John crawley",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "sum": 147396484,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 23051
+    },
+    "date": 1797908296652,
+    "duration": 99999,
+    "left": {
+      "bet_amount": 2224233,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 14,
+      "name": "Gelonimon",
+      "normal_bettors": 26,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1350389,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Akebi",
+      "normal_bettors": 22,
+      "win_streak": 8
+    },
+    "sum": 147396966,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
