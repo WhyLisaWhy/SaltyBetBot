@@ -1129582,5 +1129582,86 @@
     "sum": 1804,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797968041454,
+    "duration": 244205,
+    "left": {
+      "bet_amount": 279025,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 12,
+      "name": "G-dialga",
+      "normal_bettors": 40,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 375831,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 14,
+      "name": "Clonekyo xi",
+      "normal_bettors": 21,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 3627
+    },
+    "date": 1797968311850,
+    "duration": 210190,
+    "left": {
+      "bet_amount": 160961,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Neko re",
+      "normal_bettors": 16,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 517284,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 21,
+      "name": "Ultraman jack",
+      "normal_bettors": 44,
+      "win_streak": 6
+    },
+    "sum": 3627,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 4748
+    },
+    "date": 1797968507852,
+    "duration": 136001,
+    "left": {
+      "bet_amount": 316854,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Jhons lee EX3",
+      "normal_bettors": 21,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 454626,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 21,
+      "name": "G-dialga",
+      "normal_bettors": 41,
+      "win_streak": 4
+    },
+    "sum": 4748,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
