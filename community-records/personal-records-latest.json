@@ -1123212,5 +1123212,59 @@
     "sum": 1550,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1899
+    },
+    "date": 1797917852053,
+    "duration": 204203,
+    "left": {
+      "bet_amount": 190032,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Real zeroko",
+      "normal_bettors": 19,
+      "win_streak": -7
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 403701,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 19,
+      "name": "Gardevoir dx",
+      "normal_bettors": 41,
+      "win_streak": -5
+    },
+    "sum": 1899,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 2789
+    },
+    "date": 1797917988046,
+    "duration": 89993,
+    "left": {
+      "bet_amount": 511428,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 21,
+      "name": "Yuna",
+      "normal_bettors": 37,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 266652,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Kfm_k",
+      "normal_bettors": 22,
+      "win_streak": -1
+    },
+    "sum": 2789,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
