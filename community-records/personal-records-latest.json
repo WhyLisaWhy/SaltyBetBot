@@ -1127449,5 +1127449,113 @@
     "sum": 147525500,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 38784
+    },
+    "date": 1797952937463,
+    "duration": 164211,
+    "left": {
+      "bet_amount": 821234,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 3,
+      "name": "Professor x",
+      "normal_bettors": 15,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2398474,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 11,
+      "name": "Iceman cota",
+      "normal_bettors": 27,
+      "win_streak": -1
+    },
+    "sum": 147491671,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 7153
+    },
+    "date": 1797953077449,
+    "duration": 83997,
+    "left": {
+      "bet_amount": 1105896,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Feilong sfa",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2718774,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 12,
+      "name": "Chintao FF",
+      "normal_bettors": 25,
+      "win_streak": 2
+    },
+    "sum": 147599835,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 44335
+    },
+    "date": 1797953207650,
+    "duration": 69996,
+    "left": {
+      "bet_amount": 1329960,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 9,
+      "name": "Konata EX",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1673272,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 7,
+      "name": "Regend",
+      "normal_bettors": 28,
+      "win_streak": -5
+    },
+    "sum": 147592682,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 17348
+    },
+    "date": 1797953403850,
+    "duration": 136198,
+    "left": {
+      "bet_amount": 879227,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Blubberman",
+      "normal_bettors": 14,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1739168,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 10,
+      "name": "Kudo",
+      "normal_bettors": 30,
+      "win_streak": -1
+    },
+    "sum": 147548347,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
