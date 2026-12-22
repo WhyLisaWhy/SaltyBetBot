@@ -1123536,5 +1123536,32 @@
     "sum": 1550,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1788
+    },
+    "date": 1797920431849,
+    "duration": 159997,
+    "left": {
+      "bet_amount": 1679128,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 35,
+      "name": "Winggod kanna",
+      "normal_bettors": 39,
+      "win_streak": 5
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 212548,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Ssf2x ken",
+      "normal_bettors": 24,
+      "win_streak": 5
+    },
+    "sum": 1788,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
