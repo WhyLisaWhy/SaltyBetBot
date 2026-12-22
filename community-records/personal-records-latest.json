@@ -1121162,5 +1121162,113 @@
     "sum": 147544736,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 24493
+    },
+    "date": 1797903420864,
+    "duration": 146191,
+    "left": {
+      "bet_amount": 1815035,
+      "ignored_bettors": 16,
+      "illuminati_bettors": 11,
+      "name": "Dmtenko",
+      "normal_bettors": 27,
+      "win_streak": 5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1681977,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Houraisan kaguya",
+      "normal_bettors": 19,
+      "win_streak": 2
+    },
+    "sum": 147559495,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 13432
+    },
+    "date": 1797903580849,
+    "duration": 99990,
+    "left": {
+      "bet_amount": 1890126,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 12,
+      "name": "Tetsuo k9999",
+      "normal_bettors": 29,
+      "win_streak": 7
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1678749,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Tora-san",
+      "normal_bettors": 18,
+      "win_streak": -2
+    },
+    "sum": 147535002,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 18476
+    },
+    "date": 1797903745053,
+    "duration": 103972,
+    "left": {
+      "bet_amount": 341758,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Claus",
+      "normal_bettors": 9,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 11527681,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 19,
+      "name": "Maoh",
+      "normal_bettors": 43,
+      "win_streak": -1
+    },
+    "sum": 147546848,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 28426
+    },
+    "date": 1797903895252,
+    "duration": 90202,
+    "left": {
+      "bet_amount": 1586431,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "A-shura",
+      "normal_bettors": 17,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 5272010,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 19,
+      "name": "Boss black battler",
+      "normal_bettors": 35,
+      "win_streak": 2
+    },
+    "sum": 147547395,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
