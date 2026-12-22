@@ -1129069,5 +1129069,113 @@
     "sum": 148031161,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 24023
+    },
+    "date": 1797963660055,
+    "duration": 140173,
+    "left": {
+      "bet_amount": 1393432,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 9,
+      "name": "Dlanor a. knox",
+      "normal_bettors": 19,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1121107,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 9,
+      "name": "Xaphan",
+      "normal_bettors": 21,
+      "win_streak": 1
+    },
+    "sum": 148065018,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 32574
+    },
+    "date": 1797963800047,
+    "duration": 79995,
+    "left": {
+      "bet_amount": 4249650,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 17,
+      "name": "Mvc2 jedah",
+      "normal_bettors": 37,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 589846,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Yamazaki rb",
+      "normal_bettors": 13,
+      "win_streak": -11
+    },
+    "sum": 148040995,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 34088
+    },
+    "date": 1797964050252,
+    "duration": 90002,
+    "left": {
+      "bet_amount": 572148,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 3,
+      "name": "Asuka cvs",
+      "normal_bettors": 17,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1744008,
+      "ignored_bettors": 14,
+      "illuminati_bettors": 12,
+      "name": "Wonderman",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "sum": 148045482,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 5881
+    },
+    "date": 1797964200451,
+    "duration": 94000,
+    "left": {
+      "bet_amount": 702504,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Sion_wrestling",
+      "normal_bettors": 18,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2353956,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 10,
+      "name": "Shin godzillen",
+      "normal_bettors": 25,
+      "win_streak": 1
+    },
+    "sum": 148143546,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
