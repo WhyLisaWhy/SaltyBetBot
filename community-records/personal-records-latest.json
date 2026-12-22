@@ -1129663,5 +1129663,32 @@
     "sum": 4748,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 8023
+    },
+    "date": 1797968800851,
+    "duration": 232801,
+    "left": {
+      "bet_amount": 727325,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 18,
+      "name": "Ultraman jack",
+      "normal_bettors": 41,
+      "win_streak": 7
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 142416,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "G-dialga",
+      "normal_bettors": 20,
+      "win_streak": 4
+    },
+    "sum": 8023,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
