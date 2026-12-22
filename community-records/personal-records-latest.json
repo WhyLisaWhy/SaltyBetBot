@@ -1126315,5 +1126315,113 @@
     "sum": 1550,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797943628087,
+    "duration": 90034,
+    "left": {
+      "bet_amount": 233435,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 16,
+      "name": "Well",
+      "normal_bettors": 38,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 88854,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 3,
+      "name": "Aqua",
+      "normal_bettors": 16,
+      "win_streak": -3
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 2137
+    },
+    "date": 1797943854253,
+    "duration": 166199,
+    "left": {
+      "bet_amount": 304613,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 19,
+      "name": "Don patch",
+      "normal_bettors": 36,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 55538,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 2,
+      "name": "Shining gundam EX2",
+      "normal_bettors": 14,
+      "win_streak": -4
+    },
+    "sum": 2137,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 2524
+    },
+    "date": 1797944058470,
+    "duration": 144220,
+    "left": {
+      "bet_amount": 243203,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 11,
+      "name": "Mienshao",
+      "normal_bettors": 27,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 141032,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 9,
+      "name": "Dann of thursday",
+      "normal_bettors": 22,
+      "win_streak": 1
+    },
+    "sum": 2524,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1797944238580,
+    "duration": 120127,
+    "left": {
+      "bet_amount": 94025,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Ryoko ex EX3",
+      "normal_bettors": 13,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 390121,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 16,
+      "name": "Rider",
+      "normal_bettors": 38,
+      "win_streak": 5
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
