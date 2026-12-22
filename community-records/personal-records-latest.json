@@ -1120595,5 +1120595,86 @@
     "sum": 147615236,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 14998
+    },
+    "date": 1797899613888,
+    "duration": 100031,
+    "left": {
+      "bet_amount": 3127043,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 17,
+      "name": "Twin syllin",
+      "normal_bettors": 32,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 794981,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Reika murasame EX",
+      "normal_bettors": 15,
+      "win_streak": 2
+    },
+    "sum": 147617806,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 10565
+    },
+    "date": 1797899894048,
+    "duration": 220197,
+    "left": {
+      "bet_amount": 1221454,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Vinsmoke sanji",
+      "normal_bettors": 22,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2342812,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 15,
+      "name": "Piccolo mvc",
+      "normal_bettors": 26,
+      "win_streak": 3
+    },
+    "sum": 147621601,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1797900104250,
+    "duration": 154196,
+    "left": {
+      "bet_amount": 4292928,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 12,
+      "name": "Mako",
+      "normal_bettors": 32,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 676508,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 4,
+      "name": "Robo-kyii",
+      "normal_bettors": 13,
+      "win_streak": -1
+    },
+    "sum": 147627085,
+    "tier": "P",
+    "winner": "Left"
   }
 ]
