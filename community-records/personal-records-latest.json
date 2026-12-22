@@ -1128367,5 +1128367,113 @@
     "sum": 147832730,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 29490
+    },
+    "date": 1797959092453,
+    "duration": 180202,
+    "left": {
+      "bet_amount": 2265749,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Queen the spade",
+      "normal_bettors": 19,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2857647,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 14,
+      "name": "Yosuke hanamura",
+      "normal_bettors": 29,
+      "win_streak": 1
+    },
+    "sum": 147823343,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 23446
+    },
+    "date": 1797959242460,
+    "duration": 93976,
+    "left": {
+      "bet_amount": 1381536,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 11,
+      "name": "Duo maxwell",
+      "normal_bettors": 29,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1004042,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Haiyoru_konton",
+      "normal_bettors": 12,
+      "win_streak": -1
+    },
+    "sum": 147846486,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1797959522649,
+    "duration": 214160,
+    "left": {
+      "bet_amount": 1865896,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 13,
+      "name": "Goku iadora",
+      "normal_bettors": 19,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 958581,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Ik borodin",
+      "normal_bettors": 21,
+      "win_streak": 2
+    },
+    "sum": 147863242,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 35235
+    },
+    "date": 1797959678850,
+    "duration": 100199,
+    "left": {
+      "bet_amount": 784236,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Ruby rose",
+      "normal_bettors": 10,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2946439,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 18,
+      "name": "Rainbow edition ryu",
+      "normal_bettors": 34,
+      "win_streak": -2
+    },
+    "sum": 147863243,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
