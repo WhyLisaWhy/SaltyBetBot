@@ -1122458,5 +1122458,113 @@
     "sum": 147389473,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 195
+    },
+    "date": 1797912299651,
+    "duration": 189939,
+    "left": {
+      "bet_amount": 2976367,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 12,
+      "name": "Raiden CVS",
+      "normal_bettors": 29,
+      "win_streak": 0
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2341040,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Gogeta ssj4",
+      "normal_bettors": 17,
+      "win_streak": 0
+    },
+    "sum": 147391988,
+    "tier": "P",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 20644
+    },
+    "date": 1797912493851,
+    "duration": 134002,
+    "left": {
+      "bet_amount": 874159,
+      "ignored_bettors": 17,
+      "illuminati_bettors": 7,
+      "name": "Ecila",
+      "normal_bettors": 26,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1457384,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Deluxe chipp",
+      "normal_bettors": 18,
+      "win_streak": -2
+    },
+    "sum": 147391793,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 2953
+    },
+    "date": 1797912650056,
+    "duration": 90204,
+    "left": {
+      "bet_amount": 1206177,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Mecha-gorilla",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 9059957,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 15,
+      "name": "Lafiras",
+      "normal_bettors": 32,
+      "win_streak": 1
+    },
+    "sum": 147425417,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 43029
+    },
+    "date": 1797912794051,
+    "duration": 84000,
+    "left": {
+      "bet_amount": 529339,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 1,
+      "name": "Heavy rob",
+      "normal_bettors": 13,
+      "win_streak": -11
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4091116,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 16,
+      "name": "Ghetto Warmachine 420",
+      "normal_bettors": 33,
+      "win_streak": -3
+    },
+    "sum": 147425811,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
