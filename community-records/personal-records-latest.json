@@ -1126828,5 +1126828,86 @@
     "sum": 147725682,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 22151
+    },
+    "date": 1797948239655,
+    "duration": 83993,
+    "left": {
+      "bet_amount": 947834,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Zou",
+      "normal_bettors": 12,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2629792,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 13,
+      "name": "Stroheim",
+      "normal_bettors": 31,
+      "win_streak": 2
+    },
+    "sum": 147733139,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 41492
+    },
+    "date": 1797948441853,
+    "duration": 142200,
+    "left": {
+      "bet_amount": 2196924,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 8,
+      "name": "Extrahighfairy",
+      "normal_bettors": 25,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2065998,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Eagle-sabu",
+      "normal_bettors": 18,
+      "win_streak": 3
+    },
+    "sum": 147710988,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 2420
+    },
+    "date": 1797948696052,
+    "duration": 194199,
+    "left": {
+      "bet_amount": 7781216,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 15,
+      "name": "Singlove-drg",
+      "normal_bettors": 32,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 550504,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Assiette",
+      "normal_bettors": 13,
+      "win_streak": -4
+    },
+    "sum": 147669496,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
