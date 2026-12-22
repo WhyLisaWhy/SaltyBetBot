@@ -1125723,5 +1125723,113 @@
     "sum": 147696879,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 15326
+    },
+    "date": 1797939276649,
+    "duration": 89994,
+    "left": {
+      "bet_amount": 3274956,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 13,
+      "name": "Mecha sonic",
+      "normal_bettors": 31,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 530755,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Carol stanzack",
+      "normal_bettors": 13,
+      "win_streak": -1
+    },
+    "sum": 147694679,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 27180
+    },
+    "date": 1797939426702,
+    "duration": 86037,
+    "left": {
+      "bet_amount": 1947070,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 11,
+      "name": "Scarlet devil",
+      "normal_bettors": 26,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 684621,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Nightmare geese",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "sum": 147697152,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 21935
+    },
+    "date": 1797939642852,
+    "duration": 149966,
+    "left": {
+      "bet_amount": 686975,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Hellboy ex",
+      "normal_bettors": 11,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2960857,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 15,
+      "name": "Konata",
+      "normal_bettors": 34,
+      "win_streak": 2
+    },
+    "sum": 147669972,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 4589
+    },
+    "date": 1797939833051,
+    "duration": 129999,
+    "left": {
+      "bet_amount": 2219737,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 8,
+      "name": "Dorothy-albright",
+      "normal_bettors": 24,
+      "win_streak": -5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 779649,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 6,
+      "name": "Nay",
+      "normal_bettors": 19,
+      "win_streak": -5
+    },
+    "sum": 147675024,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
