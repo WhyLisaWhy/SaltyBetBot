@@ -1129474,5 +1129474,113 @@
     "sum": 3450,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1797966960655,
+    "duration": 96004,
+    "left": {
+      "bet_amount": 449542,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Clonekyo xi",
+      "normal_bettors": 24,
+      "win_streak": -4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 320965,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 14,
+      "name": "Meld-ac",
+      "normal_bettors": 35,
+      "win_streak": 4
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1797967244853,
+    "duration": 224202,
+    "left": {
+      "bet_amount": 257903,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 13,
+      "name": "Neko re",
+      "normal_bettors": 33,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 181280,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Yui hirasawa",
+      "normal_bettors": 25,
+      "win_streak": 2
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797967545048,
+    "duration": 244196,
+    "left": {
+      "bet_amount": 404305,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 15,
+      "name": "Ultraman jack",
+      "normal_bettors": 41,
+      "win_streak": 5
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 66305,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Hawk",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1804
+    },
+    "date": 1797967731450,
+    "duration": 126196,
+    "left": {
+      "bet_amount": 367494,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 15,
+      "name": "Reimi",
+      "normal_bettors": 31,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 147828,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Jhons lee EX3",
+      "normal_bettors": 26,
+      "win_streak": 2
+    },
+    "sum": 1804,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
