@@ -1132766,5 +1132766,32 @@
     "sum": 2375,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 4412
+    },
+    "date": 1797993210451,
+    "duration": 219163,
+    "left": {
+      "bet_amount": 685250,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 24,
+      "name": "Justice",
+      "normal_bettors": 47,
+      "win_streak": 5
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 135081,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Dies irae",
+      "normal_bettors": 18,
+      "win_streak": 3
+    },
+    "sum": 4412,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
