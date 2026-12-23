@@ -1135682,5 +1135682,86 @@
     "sum": 7834,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 9672
+    },
+    "date": 1798017615059,
+    "duration": 216209,
+    "left": {
+      "bet_amount": 405919,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 13,
+      "name": "Aladdin EX3",
+      "normal_bettors": 36,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 45930,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Kaptain k.rool",
+      "normal_bettors": 17,
+      "win_streak": -6
+    },
+    "sum": 9672,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 10741
+    },
+    "date": 1798017965450,
+    "duration": 290389,
+    "left": {
+      "bet_amount": 85343,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Yang",
+      "normal_bettors": 14,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 350373,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 10,
+      "name": "Shogun EX3",
+      "normal_bettors": 37,
+      "win_streak": 1
+    },
+    "sum": 10741,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1798018331683,
+    "duration": 300205,
+    "left": {
+      "bet_amount": 233691,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 9,
+      "name": "Fenice",
+      "normal_bettors": 22,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 160215,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Felix the cat",
+      "normal_bettors": 32,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
