@@ -1135871,5 +1135871,32 @@
     "sum": 1550,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 2031
+    },
+    "date": 1798019984652,
+    "duration": 271801,
+    "left": {
+      "bet_amount": 120862,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Felix the cat",
+      "normal_bettors": 17,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 863644,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 20,
+      "name": "Aussie kano",
+      "normal_bettors": 33,
+      "win_streak": 7
+    },
+    "sum": 2031,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
