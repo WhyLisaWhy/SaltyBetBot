@@ -1135493,5 +1135493,113 @@
     "sum": 147853486,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1798015821655,
+    "duration": 234204,
+    "left": {
+      "bet_amount": 78529,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 8,
+      "name": "Yang",
+      "normal_bettors": 22,
+      "win_streak": -5
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 85142,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Fujin",
+      "normal_bettors": 30,
+      "win_streak": -4
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 3198
+    },
+    "date": 1798016077851,
+    "duration": 196199,
+    "left": {
+      "bet_amount": 181291,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 11,
+      "name": "Shogun EX3",
+      "normal_bettors": 37,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 49769,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Poulet",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "sum": 3198,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 4061
+    },
+    "date": 1798016348049,
+    "duration": 206200,
+    "left": {
+      "bet_amount": 214487,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 11,
+      "name": "Fenice",
+      "normal_bettors": 34,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 67819,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Deidara",
+      "normal_bettors": 18,
+      "win_streak": -5
+    },
+    "sum": 4061,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 5322
+    },
+    "date": 1798016588257,
+    "duration": 180208,
+    "left": {
+      "bet_amount": 192076,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 8,
+      "name": "Felix the cat",
+      "normal_bettors": 27,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 132241,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 8,
+      "name": "The noid",
+      "normal_bettors": 25,
+      "win_streak": -3
+    },
+    "sum": 5322,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
