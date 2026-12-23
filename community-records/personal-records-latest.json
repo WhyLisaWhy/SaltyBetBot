@@ -1138895,5 +1138895,86 @@
     "sum": 1725,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 9863
+    },
+    "date": 1798040908768,
+    "duration": 131315,
+    "left": {
+      "bet_amount": 233532,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Emperor mateus",
+      "normal_bettors": 16,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 521029,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 19,
+      "name": "Haohmaru",
+      "normal_bettors": 40,
+      "win_streak": 2
+    },
+    "sum": 9863,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1798041067652,
+    "duration": 105998,
+    "left": {
+      "bet_amount": 161601,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Voorhees jason",
+      "normal_bettors": 17,
+      "win_streak": 9
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 643816,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 14,
+      "name": "King ghidorah",
+      "normal_bettors": 38,
+      "win_streak": 2
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1939
+    },
+    "date": 1798041297854,
+    "duration": 175996,
+    "left": {
+      "bet_amount": 338471,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Warakia",
+      "normal_bettors": 25,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 843084,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 15,
+      "name": "Emperor mateus",
+      "normal_bettors": 34,
+      "win_streak": 5
+    },
+    "sum": 1939,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
