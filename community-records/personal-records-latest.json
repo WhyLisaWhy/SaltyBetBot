@@ -1131418,5 +1131418,113 @@
     "sum": 147693550,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 9920
+    },
+    "date": 1797983531853,
+    "duration": 110170,
+    "left": {
+      "bet_amount": 576100,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Crazy mukuro",
+      "normal_bettors": 15,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4183090,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 18,
+      "name": "Ryugen",
+      "normal_bettors": 37,
+      "win_streak": 11
+    },
+    "sum": 147700275,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 3989
+    },
+    "date": 1797983665852,
+    "duration": 74002,
+    "left": {
+      "bet_amount": 733314,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Cless-f",
+      "normal_bettors": 13,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4891843,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 17,
+      "name": "Imit ultraman",
+      "normal_bettors": 39,
+      "win_streak": 1
+    },
+    "sum": 147701638,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 36705
+    },
+    "date": 1797983852051,
+    "duration": 126000,
+    "left": {
+      "bet_amount": 1559653,
+      "ignored_bettors": 14,
+      "illuminati_bettors": 10,
+      "name": "Yashiro EX6",
+      "normal_bettors": 25,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1033589,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 5,
+      "name": "Yagumo og",
+      "normal_bettors": 18,
+      "win_streak": -1
+    },
+    "sum": 147702236,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 28658
+    },
+    "date": 1797984062250,
+    "duration": 156192,
+    "left": {
+      "bet_amount": 1420424,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Arrange kohaku",
+      "normal_bettors": 17,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2222024,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 14,
+      "name": "Ikumi tatikawa",
+      "normal_bettors": 30,
+      "win_streak": 1
+    },
+    "sum": 147665531,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
