@@ -1132120,5 +1132120,113 @@
     "sum": 147702026,
     "tier": "X",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 529
+    },
+    "date": 1797987977256,
+    "duration": 84007,
+    "left": {
+      "bet_amount": 3227641,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 14,
+      "name": "J.max",
+      "normal_bettors": 34,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 752349,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 8,
+      "name": "The penguin",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "sum": 147702249,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 584
+    },
+    "date": 1797988133451,
+    "duration": 95999,
+    "left": {
+      "bet_amount": 938358,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 8,
+      "name": "Kuro op",
+      "normal_bettors": 17,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 6601644,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 16,
+      "name": "Shadowman cfas",
+      "normal_bettors": 35,
+      "win_streak": 2
+    },
+    "sum": 147701720,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 8618
+    },
+    "date": 1797988323656,
+    "duration": 134203,
+    "left": {
+      "bet_amount": 4146481,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 17,
+      "name": "Copy dizzy",
+      "normal_bettors": 36,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 674350,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Athena X2",
+      "normal_bettors": 15,
+      "win_streak": -5
+    },
+    "sum": 147701804,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 17248
+    },
+    "date": 1797988613853,
+    "duration": 224207,
+    "left": {
+      "bet_amount": 854866,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 5,
+      "name": "Rizot",
+      "normal_bettors": 23,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1551263,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 14,
+      "name": "Anime chiffon",
+      "normal_bettors": 22,
+      "win_streak": -1
+    },
+    "sum": 147703203,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
