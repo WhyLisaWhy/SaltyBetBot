@@ -1133846,5 +1133846,113 @@
     "sum": 147972704,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 32406
+    },
+    "date": 1798005125051,
+    "duration": 180164,
+    "left": {
+      "bet_amount": 1141765,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Tatsuo",
+      "normal_bettors": 17,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1060165,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 8,
+      "name": "The unbeatable madara uchiha",
+      "normal_bettors": 24,
+      "win_streak": 1
+    },
+    "sum": 147974116,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 21854
+    },
+    "date": 1798005251054,
+    "duration": 69992,
+    "left": {
+      "bet_amount": 732617,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Kill bill uma-ex",
+      "normal_bettors": 13,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2505318,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 13,
+      "name": "Haohmaru-kofm",
+      "normal_bettors": 31,
+      "win_streak": 1
+    },
+    "sum": 148007982,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 20745
+    },
+    "date": 1798005401252,
+    "duration": 89983,
+    "left": {
+      "bet_amount": 9983534,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 18,
+      "name": "Joon deluxe",
+      "normal_bettors": 37,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 452897,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Holy strider",
+      "normal_bettors": 11,
+      "win_streak": -6
+    },
+    "sum": 147986128,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 9746
+    },
+    "date": 1798005531256,
+    "duration": 76005,
+    "left": {
+      "bet_amount": 3981980,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 11,
+      "name": "Lelouch lamperouge",
+      "normal_bettors": 33,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 560655,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Takaragiko",
+      "normal_bettors": 12,
+      "win_streak": -2
+    },
+    "sum": 147987068,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
