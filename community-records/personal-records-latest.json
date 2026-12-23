@@ -1138976,5 +1138976,32 @@
     "sum": 1939,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1798041607451,
+    "duration": 255398,
+    "left": {
+      "bet_amount": 246723,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 13,
+      "name": "King ghidorah",
+      "normal_bettors": 31,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 336615,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 10,
+      "name": "Warakia",
+      "normal_bettors": 26,
+      "win_streak": 3
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
