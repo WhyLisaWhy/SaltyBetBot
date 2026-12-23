@@ -1140299,5 +1140299,113 @@
     "sum": 147389669,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 38432
+    },
+    "date": 1798055239065,
+    "duration": 160214,
+    "left": {
+      "bet_amount": 921906,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Mizuka nagamori",
+      "normal_bettors": 20,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1074485,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 7,
+      "name": "Kodama",
+      "normal_bettors": 18,
+      "win_streak": -1
+    },
+    "sum": 147367950,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 34648
+    },
+    "date": 1798055409058,
+    "duration": 109199,
+    "left": {
+      "bet_amount": 645357,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 8,
+      "name": "Burnov",
+      "normal_bettors": 16,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 979410,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 5,
+      "name": "Neo Sonic",
+      "normal_bettors": 17,
+      "win_streak": 1
+    },
+    "sum": 147329518,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 26987
+    },
+    "date": 1798055639253,
+    "duration": 164192,
+    "left": {
+      "bet_amount": 3192280,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 11,
+      "name": "Blue colonel",
+      "normal_bettors": 28,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 475250,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Kiyohime",
+      "normal_bettors": 13,
+      "win_streak": 1
+    },
+    "sum": 147294870,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 24572
+    },
+    "date": 1798055819468,
+    "duration": 114196,
+    "left": {
+      "bet_amount": 1499557,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 11,
+      "name": "Arrange_ayu",
+      "normal_bettors": 27,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 753372,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Hellbat schilt",
+      "normal_bettors": 18,
+      "win_streak": -4
+    },
+    "sum": 147267883,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
