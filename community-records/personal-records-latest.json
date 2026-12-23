@@ -1141568,5 +1141568,113 @@
     "sum": 147382593,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1666
+    },
+    "date": 1798063451747,
+    "duration": 70296,
+    "left": {
+      "bet_amount": 8881902,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 13,
+      "name": "Akaneko EX6",
+      "normal_bettors": 44,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 503176,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 3,
+      "name": "Yoh",
+      "normal_bettors": 10,
+      "win_streak": -2
+    },
+    "sum": 147373831,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 11020
+    },
+    "date": 1798063597664,
+    "duration": 90217,
+    "left": {
+      "bet_amount": 1562776,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 9,
+      "name": "Legendary veku",
+      "normal_bettors": 35,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1354109,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "M_utsuho",
+      "normal_bettors": 20,
+      "win_streak": 2
+    },
+    "sum": 147373926,
+    "tier": "X",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 21858
+    },
+    "date": 1798063857854,
+    "duration": 200199,
+    "left": {
+      "bet_amount": 1659587,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 11,
+      "name": "Wind-se",
+      "normal_bettors": 31,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 739577,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Alchemy man",
+      "normal_bettors": 21,
+      "win_streak": -1
+    },
+    "sum": 147383408,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 29671
+    },
+    "date": 1798064057849,
+    "duration": 139999,
+    "left": {
+      "bet_amount": 1633720,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 5,
+      "name": "Yami_miko EX",
+      "normal_bettors": 31,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2180765,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 10,
+      "name": "Abyss form 1",
+      "normal_bettors": 25,
+      "win_streak": 4
+    },
+    "sum": 147393023,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
