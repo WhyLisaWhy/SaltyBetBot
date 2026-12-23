@@ -1135385,5 +1135385,113 @@
     "sum": 147908606,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 36226
+    },
+    "date": 1798014804852,
+    "duration": 134200,
+    "left": {
+      "bet_amount": 1751151,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 7,
+      "name": "Bike myson sr.",
+      "normal_bettors": 31,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 726213,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Rockman x",
+      "normal_bettors": 12,
+      "win_streak": -3
+    },
+    "sum": 147910977,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 27411
+    },
+    "date": 1798014964853,
+    "duration": 102127,
+    "left": {
+      "bet_amount": 1373601,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "C3reimu",
+      "normal_bettors": 18,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1347591,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 7,
+      "name": "Ultimate astro",
+      "normal_bettors": 23,
+      "win_streak": -2
+    },
+    "sum": 147874751,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 14789
+    },
+    "date": 1798015141063,
+    "duration": 120002,
+    "left": {
+      "bet_amount": 763069,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 3,
+      "name": "Eri_hasumi",
+      "normal_bettors": 13,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1821417,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 12,
+      "name": "Axearmor",
+      "normal_bettors": 26,
+      "win_streak": 2
+    },
+    "sum": 147847340,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 21729
+    },
+    "date": 1798015313851,
+    "duration": 112788,
+    "left": {
+      "bet_amount": 754330,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Chris wayne",
+      "normal_bettors": 14,
+      "win_streak": -9
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2842693,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 12,
+      "name": "Sirius",
+      "normal_bettors": 32,
+      "win_streak": 1
+    },
+    "sum": 147853486,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
