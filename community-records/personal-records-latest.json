@@ -1142027,5 +1142027,86 @@
     "sum": 1550,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 3673
+    },
+    "date": 1798067008258,
+    "duration": 150009,
+    "left": {
+      "bet_amount": 491453,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 19,
+      "name": "Powered ciel",
+      "normal_bettors": 41,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 207344,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Adelheid 2003",
+      "normal_bettors": 24,
+      "win_streak": 6
+    },
+    "sum": 3673,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 5212
+    },
+    "date": 1798067298452,
+    "duration": 235987,
+    "left": {
+      "bet_amount": 483066,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 18,
+      "name": "S.geist",
+      "normal_bettors": 40,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 182285,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Amato",
+      "normal_bettors": 26,
+      "win_streak": 3
+    },
+    "sum": 5212,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 7158
+    },
+    "date": 1798067531453,
+    "duration": 172800,
+    "left": {
+      "bet_amount": 619207,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 18,
+      "name": "Powered ciel",
+      "normal_bettors": 46,
+      "win_streak": 5
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 527759,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "S.geist",
+      "normal_bettors": 22,
+      "win_streak": 4
+    },
+    "sum": 7158,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
