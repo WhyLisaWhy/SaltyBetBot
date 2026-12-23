@@ -1137734,5 +1137734,113 @@
     "sum": 147561825,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 25235
+    },
+    "date": 1798033013457,
+    "duration": 104200,
+    "left": {
+      "bet_amount": 1777433,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 10,
+      "name": "Yosuke hanamura",
+      "normal_bettors": 29,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 665579,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Moriah the thief",
+      "normal_bettors": 17,
+      "win_streak": 1
+    },
+    "sum": 147534772,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 27235
+    },
+    "date": 1798033209452,
+    "duration": 135999,
+    "left": {
+      "bet_amount": 831682,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Ichigo EX",
+      "normal_bettors": 15,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1571169,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 9,
+      "name": "Darkmatter",
+      "normal_bettors": 32,
+      "win_streak": 1
+    },
+    "sum": 147544090,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 22054
+    },
+    "date": 1798033349674,
+    "duration": 80005,
+    "left": {
+      "bet_amount": 3158905,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 10,
+      "name": "Ryder ssj4",
+      "normal_bettors": 35,
+      "win_streak": 4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 412430,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Don",
+      "normal_bettors": 11,
+      "win_streak": -3
+    },
+    "sum": 147558261,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 7073
+    },
+    "date": 1798033509851,
+    "duration": 100200,
+    "left": {
+      "bet_amount": 1100576,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 6,
+      "name": "White len k",
+      "normal_bettors": 18,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1156742,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 8,
+      "name": "Rugal gb",
+      "normal_bettors": 27,
+      "win_streak": -1
+    },
+    "sum": 147561121,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
