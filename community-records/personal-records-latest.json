@@ -1136681,5 +1136681,140 @@
     "sum": 147777261,
     "tier": "P",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 3924
+    },
+    "date": 1798026488249,
+    "duration": 160198,
+    "left": {
+      "bet_amount": 895260,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 5,
+      "name": "Arcueid",
+      "normal_bettors": 20,
+      "win_streak": -5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1428588,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Mitsuji tanimati",
+      "normal_bettors": 19,
+      "win_streak": -2
+    },
+    "sum": 147774497,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 28381
+    },
+    "date": 1798026644266,
+    "duration": 100016,
+    "left": {
+      "bet_amount": 1187318,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 9,
+      "name": "Axel stone pots",
+      "normal_bettors": 26,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 780931,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Sokaku mochiduki",
+      "normal_bettors": 13,
+      "win_streak": 2
+    },
+    "sum": 147780732,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 23289
+    },
+    "date": 1798026794452,
+    "duration": 90199,
+    "left": {
+      "bet_amount": 848183,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 5,
+      "name": "Rainbow meiling",
+      "normal_bettors": 14,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1583262,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 9,
+      "name": "Master kojiroh",
+      "normal_bettors": 28,
+      "win_streak": 2
+    },
+    "sum": 147798964,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 12559
+    },
+    "date": 1798026974671,
+    "duration": 120218,
+    "left": {
+      "bet_amount": 1100184,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 7,
+      "name": "Houoh",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 737443,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 7,
+      "name": "Solid snake EX",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "sum": 147775675,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1798027110650,
+    "duration": 80002,
+    "left": {
+      "bet_amount": 7727668,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 10,
+      "name": "Blue blood",
+      "normal_bettors": 34,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 406199,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Meirin",
+      "normal_bettors": 10,
+      "win_streak": -2
+    },
+    "sum": 147763116,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
