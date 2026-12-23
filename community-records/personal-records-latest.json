@@ -1139111,5 +1139111,113 @@
     "sum": 147509249,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 27194
+    },
+    "date": 1798047306662,
+    "duration": 144010,
+    "left": {
+      "bet_amount": 666173,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Shin gouki sfz2",
+      "normal_bettors": 13,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1762408,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 10,
+      "name": "Precure",
+      "normal_bettors": 28,
+      "win_streak": 4
+    },
+    "sum": 147517797,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 12216
+    },
+    "date": 1798047486852,
+    "duration": 114198,
+    "left": {
+      "bet_amount": 470782,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Megafurashi",
+      "normal_bettors": 11,
+      "win_streak": 4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 7785018,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 16,
+      "name": "Sion eltnam atlasia EX",
+      "normal_bettors": 38,
+      "win_streak": 1
+    },
+    "sum": 147586920,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 26660
+    },
+    "date": 1798047626853,
+    "duration": 80000,
+    "left": {
+      "bet_amount": 1714026,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 10,
+      "name": "Helion z",
+      "normal_bettors": 30,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 611675,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "O.tenho",
+      "normal_bettors": 13,
+      "win_streak": -1
+    },
+    "sum": 147587658,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 3503
+    },
+    "date": 1798047813091,
+    "duration": 126040,
+    "left": {
+      "bet_amount": 1864546,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 9,
+      "name": "Umvc_sentinel",
+      "normal_bettors": 30,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 965054,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Yue hizoku",
+      "normal_bettors": 15,
+      "win_streak": -6
+    },
+    "sum": 147597027,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
