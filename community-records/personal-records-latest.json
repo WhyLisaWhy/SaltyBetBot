@@ -1136303,5 +1136303,59 @@
     "sum": 147806572,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1798024020253,
+    "duration": 105050,
+    "left": {
+      "bet_amount": 514678,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Legion",
+      "normal_bettors": 11,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4677723,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 12,
+      "name": "Dark ash-kofm",
+      "normal_bettors": 32,
+      "win_streak": 2
+    },
+    "sum": 147812312,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 20408
+    },
+    "date": 1798024166250,
+    "duration": 85998,
+    "left": {
+      "bet_amount": 1243129,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Dragon edition-zangief",
+      "normal_bettors": 21,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1046999,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 5,
+      "name": "Deluxe cassandra",
+      "normal_bettors": 20,
+      "win_streak": -1
+    },
+    "sum": 147812313,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
