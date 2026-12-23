@@ -1134143,5 +1134143,113 @@
     "sum": 147980562,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 17329
+    },
+    "date": 1798006809295,
+    "duration": 97042,
+    "left": {
+      "bet_amount": 469544,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Mimi(mimic)",
+      "normal_bettors": 14,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3466769,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 16,
+      "name": "Butthead sagat",
+      "normal_bettors": 31,
+      "win_streak": -1
+    },
+    "sum": 147949962,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 18535
+    },
+    "date": 1798007032460,
+    "duration": 164007,
+    "left": {
+      "bet_amount": 1047334,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Gameralen",
+      "normal_bettors": 17,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1945820,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 10,
+      "name": "Diofield",
+      "normal_bettors": 33,
+      "win_streak": 7
+    },
+    "sum": 147932633,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 37679
+    },
+    "date": 1798007188700,
+    "duration": 96027,
+    "left": {
+      "bet_amount": 1702080,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 10,
+      "name": "Kangaru",
+      "normal_bettors": 30,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1141979,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Legendary super saiyan",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "sum": 147914098,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 32109
+    },
+    "date": 1798007338650,
+    "duration": 89999,
+    "left": {
+      "bet_amount": 2140159,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Zorf giudecca",
+      "normal_bettors": 12,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4528755,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 12,
+      "name": "God orochi",
+      "normal_bettors": 36,
+      "win_streak": 2
+    },
+    "sum": 147938831,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
