@@ -1135601,5 +1135601,86 @@
     "sum": 5322,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 5322
+    },
+    "date": 1798016788459,
+    "duration": 139266,
+    "left": {
+      "bet_amount": 242237,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 12,
+      "name": "Rolf",
+      "normal_bettors": 30,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 48577,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 2,
+      "name": "Zangief cfj",
+      "normal_bettors": 20,
+      "win_streak": -6
+    },
+    "sum": 5322,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 6367
+    },
+    "date": 1798017078650,
+    "duration": 224197,
+    "left": {
+      "bet_amount": 286927,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 12,
+      "name": "Pocket Dan",
+      "normal_bettors": 35,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 67548,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Kyoko",
+      "normal_bettors": 19,
+      "win_streak": -3
+    },
+    "sum": 6367,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 7834
+    },
+    "date": 1798017328851,
+    "duration": 190200,
+    "left": {
+      "bet_amount": 75910,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Chester cheetah",
+      "normal_bettors": 18,
+      "win_streak": -4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 315828,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 10,
+      "name": "Aussie kano",
+      "normal_bettors": 32,
+      "win_streak": 5
+    },
+    "sum": 7834,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
