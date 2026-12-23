@@ -1132415,5 +1132415,113 @@
     "sum": 1550,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1945
+    },
+    "date": 1797990411267,
+    "duration": 210210,
+    "left": {
+      "bet_amount": 205815,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 18,
+      "name": "Jam(ac)",
+      "normal_bettors": 46,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 60520,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Chikyuu dai sinka",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "sum": 1945,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 2512
+    },
+    "date": 1797990633451,
+    "duration": 166200,
+    "left": {
+      "bet_amount": 236541,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 16,
+      "name": "Justice",
+      "normal_bettors": 45,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 93340,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Nightmare madotsuki",
+      "normal_bettors": 22,
+      "win_streak": 1
+    },
+    "sum": 2512,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 3493
+    },
+    "date": 1797990767472,
+    "duration": 74022,
+    "left": {
+      "bet_amount": 82255,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Vampire hunter hsien-ko",
+      "normal_bettors": 21,
+      "win_streak": -3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 312149,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 21,
+      "name": "Sakura svc chaos",
+      "normal_bettors": 45,
+      "win_streak": -1
+    },
+    "sum": 3493,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 4404
+    },
+    "date": 1797991133855,
+    "duration": 306205,
+    "left": {
+      "bet_amount": 257993,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 14,
+      "name": "Alyssa ex",
+      "normal_bettors": 30,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 172348,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 10,
+      "name": "Cielo",
+      "normal_bettors": 28,
+      "win_streak": 3
+    },
+    "sum": 4404,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
