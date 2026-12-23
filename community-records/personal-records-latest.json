@@ -1132336,5 +1132336,84 @@
     "sum": 147829976,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1717
+    },
+    "date": 1797989540652,
+    "duration": 140197,
+    "left": {
+      "bet_amount": 1723274,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 11,
+      "name": "Cinnamon",
+      "normal_bettors": 28,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2210719,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 11,
+      "name": "Diablo_skeleton",
+      "normal_bettors": 25,
+      "win_streak": 3
+    },
+    "sum": 147813653,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": "None",
+    "date": 1797989695651,
+    "duration": 94999,
+    "left": {
+      "bet_amount": 11952,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 2,
+      "name": "Berserker f/sn",
+      "normal_bettors": 3,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 28776,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 4,
+      "name": "God bizarro",
+      "normal_bettors": 28,
+      "win_streak": 1
+    },
+    "sum": 147814991,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1797990137084,
+    "duration": 176226,
+    "left": {
+      "bet_amount": 51004,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Dragon_warrior(dnf) +q",
+      "normal_bettors": 21,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 198811,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 23,
+      "name": "Lilica_felchenerow",
+      "normal_bettors": 48,
+      "win_streak": 8
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
