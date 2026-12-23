@@ -1135898,5 +1135898,86 @@
     "sum": 2031,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 22182
+    },
+    "date": 1798021440051,
+    "duration": 133997,
+    "left": {
+      "bet_amount": 1034103,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 6,
+      "name": "Mr.satan EX3",
+      "normal_bettors": 16,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1015050,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 9,
+      "name": "Dancing banana",
+      "normal_bettors": 24,
+      "win_streak": -1
+    },
+    "sum": 147861525,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 17497
+    },
+    "date": 1798021582250,
+    "duration": 86000,
+    "left": {
+      "bet_amount": 2007623,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 9,
+      "name": "Huryou hatune",
+      "normal_bettors": 30,
+      "win_streak": 7
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 556749,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "The root pack",
+      "normal_bettors": 12,
+      "win_streak": 2
+    },
+    "sum": 147882842,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 31478
+    },
+    "date": 1798021766451,
+    "duration": 124198,
+    "left": {
+      "bet_amount": 640896,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Oyashirorika",
+      "normal_bettors": 12,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2657437,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 11,
+      "name": "Ash of blueblood",
+      "normal_bettors": 30,
+      "win_streak": 6
+    },
+    "sum": 147865345,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
