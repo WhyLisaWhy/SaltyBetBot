@@ -1132658,5 +1132658,113 @@
     "sum": 3579,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 5056
+    },
+    "date": 1797992280858,
+    "duration": 110207,
+    "left": {
+      "bet_amount": 397494,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 15,
+      "name": "Cielo",
+      "normal_bettors": 39,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 227735,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Mario smrpg",
+      "normal_bettors": 30,
+      "win_streak": 1
+    },
+    "sum": 5056,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1797992551056,
+    "duration": 210182,
+    "left": {
+      "bet_amount": 583014,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 18,
+      "name": "Dies irae",
+      "normal_bettors": 53,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 139700,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 11,
+      "name": "Mashiro",
+      "normal_bettors": 15,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1921
+    },
+    "date": 1797992745051,
+    "duration": 134000,
+    "left": {
+      "bet_amount": 143923,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 10,
+      "name": "Lilica_felchenerow",
+      "normal_bettors": 16,
+      "win_streak": 10
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 608343,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 19,
+      "name": "Justice",
+      "normal_bettors": 49,
+      "win_streak": 4
+    },
+    "sum": 1921,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 2375
+    },
+    "date": 1797992931248,
+    "duration": 125988,
+    "left": {
+      "bet_amount": 390147,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Mario smrpg",
+      "normal_bettors": 20,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 452554,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 21,
+      "name": "Dies irae",
+      "normal_bettors": 39,
+      "win_streak": 3
+    },
+    "sum": 2375,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
