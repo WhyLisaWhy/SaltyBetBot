@@ -1134845,5 +1134845,140 @@
     "sum": 147912588,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 2676
+    },
+    "date": 1798011225855,
+    "duration": 76002,
+    "left": {
+      "bet_amount": 695175,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Shadow2",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2379345,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 10,
+      "name": "Night_gaunt",
+      "normal_bettors": 24,
+      "win_streak": -1
+    },
+    "sum": 147917925,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 17261
+    },
+    "date": 1798011400057,
+    "duration": 114207,
+    "left": {
+      "bet_amount": 3273402,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 12,
+      "name": "3rd alsiel",
+      "normal_bettors": 35,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 484797,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Kousonsyou",
+      "normal_bettors": 11,
+      "win_streak": 1
+    },
+    "sum": 147915249,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 25515
+    },
+    "date": 1798011576255,
+    "duration": 116202,
+    "left": {
+      "bet_amount": 1619933,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 10,
+      "name": "Wakasagi-hime",
+      "normal_bettors": 15,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1282810,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 5,
+      "name": "Remilya scarlet",
+      "normal_bettors": 30,
+      "win_streak": 1
+    },
+    "sum": 147917792,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 5933
+    },
+    "date": 1798011770252,
+    "duration": 140000,
+    "left": {
+      "bet_amount": 703807,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Blaze agent",
+      "normal_bettors": 8,
+      "win_streak": -8
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3826697,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 11,
+      "name": "Ohaou",
+      "normal_bettors": 38,
+      "win_streak": 1
+    },
+    "sum": 147892277,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 23482
+    },
+    "date": 1798011920451,
+    "duration": 90000,
+    "left": {
+      "bet_amount": 450478,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Ooze-o",
+      "normal_bettors": 11,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4056064,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 14,
+      "name": "Spin youmu EX",
+      "normal_bettors": 37,
+      "win_streak": 3
+    },
+    "sum": 147886344,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
