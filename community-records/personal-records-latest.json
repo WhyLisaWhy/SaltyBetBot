@@ -1142108,5 +1142108,59 @@
     "sum": 7158,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 18388
+    },
+    "date": 1798072116451,
+    "duration": 110198,
+    "left": {
+      "bet_amount": 2366213,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Precureallsters",
+      "normal_bettors": 10,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4038242,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 11,
+      "name": "A-haoumaru",
+      "normal_bettors": 23,
+      "win_streak": -1
+    },
+    "sum": 147410478,
+    "tier": "X",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 43675
+    },
+    "date": 1798072266453,
+    "duration": 90001,
+    "left": {
+      "bet_amount": 1039681,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 8,
+      "name": "Kageryu",
+      "normal_bettors": 10,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 960629,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 5,
+      "name": "Mithra classic knight",
+      "normal_bettors": 16,
+      "win_streak": -3
+    },
+    "sum": 147421204,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
