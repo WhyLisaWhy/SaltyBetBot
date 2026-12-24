@@ -1145834,5 +1145834,113 @@
     "sum": 147332969,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 10660
+    },
+    "date": 1798102088255,
+    "duration": 206198,
+    "left": {
+      "bet_amount": 906319,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Dr. weil",
+      "normal_bettors": 11,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1493143,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 9,
+      "name": "Vanilla h",
+      "normal_bettors": 17,
+      "win_streak": -3
+    },
+    "sum": 147333115,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 24607
+    },
+    "date": 1798102294454,
+    "duration": 146201,
+    "left": {
+      "bet_amount": 1261248,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 8,
+      "name": "Kasumi todo",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 872038,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Kanna kamui",
+      "normal_bettors": 10,
+      "win_streak": -5
+    },
+    "sum": 147339540,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 23691
+    },
+    "date": 1798102504451,
+    "duration": 149972,
+    "left": {
+      "bet_amount": 327850,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Stoneaxe",
+      "normal_bettors": 4,
+      "win_streak": -9
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2056954,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 11,
+      "name": "Mono freaks_n",
+      "normal_bettors": 21,
+      "win_streak": -2
+    },
+    "sum": 147356228,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 17017
+    },
+    "date": 1798102684652,
+    "duration": 119978,
+    "left": {
+      "bet_amount": 1316212,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 6,
+      "name": "Crocodile",
+      "normal_bettors": 16,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 756714,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Kotetsu",
+      "normal_bettors": 12,
+      "win_streak": -2
+    },
+    "sum": 147332537,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
