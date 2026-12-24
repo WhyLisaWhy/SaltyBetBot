@@ -1144862,5 +1144862,113 @@
     "sum": 1550,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1798090344849,
+    "duration": 190004,
+    "left": {
+      "bet_amount": 220723,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 12,
+      "name": "General grievous",
+      "normal_bettors": 30,
+      "win_streak": -5
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 223535,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Vixen",
+      "normal_bettors": 11,
+      "win_streak": -2
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1798090521048,
+    "duration": 116197,
+    "left": {
+      "bet_amount": 85528,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Anubis",
+      "normal_bettors": 9,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 313651,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 15,
+      "name": "Shadow knight",
+      "normal_bettors": 32,
+      "win_streak": 2
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1971
+    },
+    "date": 1798090765248,
+    "duration": 184198,
+    "left": {
+      "bet_amount": 185676,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "E Ryu",
+      "normal_bettors": 12,
+      "win_streak": -3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 278054,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 13,
+      "name": "Hisano ogami",
+      "normal_bettors": 29,
+      "win_streak": 8
+    },
+    "sum": 1971,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 3278
+    },
+    "date": 1798091021450,
+    "duration": 196202,
+    "left": {
+      "bet_amount": 257817,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 9,
+      "name": "Histoire",
+      "normal_bettors": 21,
+      "win_streak": -4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 243189,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 10,
+      "name": "Shun",
+      "normal_bettors": 22,
+      "win_streak": -9
+    },
+    "sum": 3278,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
