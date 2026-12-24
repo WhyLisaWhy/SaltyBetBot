@@ -1144538,5 +1144538,113 @@
     "sum": 147412428,
     "tier": "P",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 27371
+    },
+    "date": 1798087640855,
+    "duration": 96192,
+    "left": {
+      "bet_amount": 2153597,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 11,
+      "name": "Mc hisui",
+      "normal_bettors": 24,
+      "win_streak": 10
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1204316,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Prometheus",
+      "normal_bettors": 14,
+      "win_streak": -1
+    },
+    "sum": 147412427,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1649
+    },
+    "date": 1798087794850,
+    "duration": 93999,
+    "left": {
+      "bet_amount": 744043,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Mai maino",
+      "normal_bettors": 8,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1186116,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 8,
+      "name": "Cheap hibiki",
+      "normal_bettors": 25,
+      "win_streak": 7
+    },
+    "sum": 147427542,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 7018
+    },
+    "date": 1798087997051,
+    "duration": 142203,
+    "left": {
+      "bet_amount": 739715,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "2b",
+      "normal_bettors": 12,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2338600,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 13,
+      "name": "Zantetsu ex",
+      "normal_bettors": 24,
+      "win_streak": -2
+    },
+    "sum": 147425893,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1070
+    },
+    "date": 1798088177267,
+    "duration": 126215,
+    "left": {
+      "bet_amount": 873233,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 6,
+      "name": "E-102r",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1890994,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 9,
+      "name": "Yoshitaka",
+      "normal_bettors": 14,
+      "win_streak": 0
+    },
+    "sum": 147418875,
+    "tier": "P",
+    "winner": "Left"
   }
 ]
