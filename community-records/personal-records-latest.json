@@ -1150503,5 +1150503,113 @@
     "sum": 148070386,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 18902
+    },
+    "date": 1798140158452,
+    "duration": 144598,
+    "left": {
+      "bet_amount": 2906815,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 10,
+      "name": "Mami EX",
+      "normal_bettors": 25,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 459874,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Borer",
+      "normal_bettors": 8,
+      "win_streak": -5
+    },
+    "sum": 148096945,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 42963
+    },
+    "date": 1798140308518,
+    "duration": 90066,
+    "left": {
+      "bet_amount": 1651003,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 7,
+      "name": "Tyrant t-002",
+      "normal_bettors": 23,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 715955,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Double_sword",
+      "normal_bettors": 10,
+      "win_streak": -1
+    },
+    "sum": 148078043,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 9353
+    },
+    "date": 1798140524653,
+    "duration": 156201,
+    "left": {
+      "bet_amount": 1967263,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 9,
+      "name": "Yumeko",
+      "normal_bettors": 22,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 840560,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Hata no kokoro",
+      "normal_bettors": 9,
+      "win_streak": -6
+    },
+    "sum": 148035080,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1798140698856,
+    "duration": 120202,
+    "left": {
+      "bet_amount": 968391,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Happo",
+      "normal_bettors": 8,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2296422,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 11,
+      "name": "Astrojoe",
+      "normal_bettors": 21,
+      "win_streak": 2
+    },
+    "sum": 148039058,
+    "tier": "P",
+    "winner": "Right"
   }
 ]
