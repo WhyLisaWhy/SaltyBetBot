@@ -1151097,5 +1151097,86 @@
     "sum": 1779,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 2009
+    },
+    "date": 1798144529857,
+    "duration": 294180,
+    "left": {
+      "bet_amount": 222177,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 12,
+      "name": "Virginia mkv",
+      "normal_bettors": 27,
+      "win_streak": -3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 83823,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Nana diclonius",
+      "normal_bettors": 15,
+      "win_streak": 1
+    },
+    "sum": 2009,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 2761
+    },
+    "date": 1798144780048,
+    "duration": 190197,
+    "left": {
+      "bet_amount": 265483,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 13,
+      "name": "Oyashiro_chie",
+      "normal_bettors": 29,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 93216,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Salty surfer",
+      "normal_bettors": 17,
+      "win_streak": 5
+    },
+    "sum": 2761,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1798144986270,
+    "duration": 150201,
+    "left": {
+      "bet_amount": 257135,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 15,
+      "name": "Nico robin mvc",
+      "normal_bettors": 36,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 87264,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Lou mvc",
+      "normal_bettors": 10,
+      "win_streak": -4
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
