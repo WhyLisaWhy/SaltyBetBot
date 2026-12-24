@@ -1142594,5 +1142594,140 @@
     "sum": 147291504,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 23904
+    },
+    "date": 1798075230865,
+    "duration": 109992,
+    "left": {
+      "bet_amount": 1007178,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 5,
+      "name": "Ettoman",
+      "normal_bettors": 15,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1143062,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 8,
+      "name": "Skeletor dx",
+      "normal_bettors": 15,
+      "win_streak": 1
+    },
+    "sum": 147291503,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 11113
+    },
+    "date": 1798075387050,
+    "duration": 100197,
+    "left": {
+      "bet_amount": 1076583,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 8,
+      "name": "Kurorim-c",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 681858,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 7,
+      "name": "Ironfist ryu",
+      "normal_bettors": 13,
+      "win_streak": 2
+    },
+    "sum": 147267599,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 9963
+    },
+    "date": 1798075653253,
+    "duration": 206202,
+    "left": {
+      "bet_amount": 2069290,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 10,
+      "name": "Ginyu mvc",
+      "normal_bettors": 21,
+      "win_streak": -14
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1183903,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Jolyne cujoh",
+      "normal_bettors": 14,
+      "win_streak": 1
+    },
+    "sum": 147274566,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 24663
+    },
+    "date": 1798075781452,
+    "duration": 70199,
+    "left": {
+      "bet_amount": 1031820,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "W arcueid",
+      "normal_bettors": 13,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1197098,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 7,
+      "name": "Karai EX2",
+      "normal_bettors": 18,
+      "win_streak": -4
+    },
+    "sum": 147291835,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 23648
+    },
+    "date": 1798075987454,
+    "duration": 146004,
+    "left": {
+      "bet_amount": 2083666,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 10,
+      "name": "Akane inuwaka ex",
+      "normal_bettors": 22,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 788334,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Yang xiao long",
+      "normal_bettors": 12,
+      "win_streak": -1
+    },
+    "sum": 147267172,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
