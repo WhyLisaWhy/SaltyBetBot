@@ -1144781,5 +1144781,86 @@
     "sum": 147483830,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1798089494252,
+    "duration": 176188,
+    "left": {
+      "bet_amount": 112826,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 12,
+      "name": "Jack cf2",
+      "normal_bettors": 27,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 69805,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 9,
+      "name": "Kracko",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1798089750449,
+    "duration": 202197,
+    "left": {
+      "bet_amount": 164286,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 15,
+      "name": "Zeroko",
+      "normal_bettors": 30,
+      "win_streak": -14
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 108237,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Tabasa",
+      "normal_bettors": 14,
+      "win_streak": -6
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1798090094673,
+    "duration": 290225,
+    "left": {
+      "bet_amount": 93905,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Sachiel",
+      "normal_bettors": 10,
+      "win_streak": -3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 293564,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 16,
+      "name": "Saki mitonoya",
+      "normal_bettors": 30,
+      "win_streak": 4
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
