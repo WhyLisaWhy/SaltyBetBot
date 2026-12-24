@@ -1146239,5 +1146239,140 @@
     "sum": 147266569,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 18024
+    },
+    "date": 1798104938451,
+    "duration": 165998,
+    "left": {
+      "bet_amount": 1517536,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 7,
+      "name": "Rockbomb",
+      "normal_bettors": 20,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 668784,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Mark sein",
+      "normal_bettors": 7,
+      "win_streak": -6
+    },
+    "sum": 147255458,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1798105138649,
+    "duration": 136193,
+    "left": {
+      "bet_amount": 1782032,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 8,
+      "name": "Gajet",
+      "normal_bettors": 21,
+      "win_streak": 4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1309274,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Seinosuke",
+      "normal_bettors": 10,
+      "win_streak": 1
+    },
+    "sum": 147295283,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 14360
+    },
+    "date": 1798105332860,
+    "duration": 140200,
+    "left": {
+      "bet_amount": 436703,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Grappler shiki",
+      "normal_bettors": 7,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1865749,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 9,
+      "name": "Seth-kofm",
+      "normal_bettors": 22,
+      "win_streak": -1
+    },
+    "sum": 147295282,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 400
+    },
+    "date": 1798105488876,
+    "duration": 96024,
+    "left": {
+      "bet_amount": 1783102,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 6,
+      "name": "Lumina",
+      "normal_bettors": 17,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1507311,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Rain mk2",
+      "normal_bettors": 12,
+      "win_streak": -10
+    },
+    "sum": 147298618,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 29326
+    },
+    "date": 1798105649051,
+    "duration": 99997,
+    "left": {
+      "bet_amount": 1044529,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 8,
+      "name": "Lee & ryoko",
+      "normal_bettors": 14,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 574819,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Alter wind",
+      "normal_bettors": 12,
+      "win_streak": 1
+    },
+    "sum": 147298218,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
