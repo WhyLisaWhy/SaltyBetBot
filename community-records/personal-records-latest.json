@@ -1142729,5 +1142729,113 @@
     "sum": 147267172,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 19004
+    },
+    "date": 1798076171663,
+    "duration": 124009,
+    "left": {
+      "bet_amount": 345157,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Sentro EX7",
+      "normal_bettors": 9,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2991789,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 12,
+      "name": "Ciel EX3",
+      "normal_bettors": 27,
+      "win_streak": 2
+    },
+    "sum": 147243524,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 26813
+    },
+    "date": 1798076331853,
+    "duration": 104202,
+    "left": {
+      "bet_amount": 1111208,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Granzon",
+      "normal_bettors": 13,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 705325,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 7,
+      "name": "Umvc onix",
+      "normal_bettors": 12,
+      "win_streak": 2
+    },
+    "sum": 147245703,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 18622
+    },
+    "date": 1798076483852,
+    "duration": 89986,
+    "left": {
+      "bet_amount": 1809004,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 8,
+      "name": "Dianus",
+      "normal_bettors": 17,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 550104,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 6,
+      "name": "Kawashima-san EX3",
+      "normal_bettors": 14,
+      "win_streak": -1
+    },
+    "sum": 147286399,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 19191
+    },
+    "date": 1798076668049,
+    "duration": 130199,
+    "left": {
+      "bet_amount": 730588,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 8,
+      "name": "Feilong sfa",
+      "normal_bettors": 14,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1418386,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Reiji arisu",
+      "normal_bettors": 12,
+      "win_streak": -2
+    },
+    "sum": 147345632,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
