@@ -1145591,5 +1145591,140 @@
     "sum": 147382352,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1798100284663,
+    "duration": 120010,
+    "left": {
+      "bet_amount": 451628,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Beavis EX2",
+      "normal_bettors": 8,
+      "win_streak": -10
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3428745,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 11,
+      "name": "Top man",
+      "normal_bettors": 23,
+      "win_streak": 6
+    },
+    "sum": 147383862,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 2745
+    },
+    "date": 1798100534862,
+    "duration": 190010,
+    "left": {
+      "bet_amount": 1570289,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 8,
+      "name": "Nazo the hedgehog",
+      "normal_bettors": 20,
+      "win_streak": 5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 604078,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Gutsman",
+      "normal_bettors": 6,
+      "win_streak": 1
+    },
+    "sum": 147383863,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 19565
+    },
+    "date": 1798100711046,
+    "duration": 115886,
+    "left": {
+      "bet_amount": 2387735,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 10,
+      "name": "Acalyha",
+      "normal_bettors": 23,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 531901,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Gecko moriah",
+      "normal_bettors": 5,
+      "win_streak": -1
+    },
+    "sum": 147381118,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 5198
+    },
+    "date": 1798100891250,
+    "duration": 120178,
+    "left": {
+      "bet_amount": 1004940,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 8,
+      "name": "Copy x",
+      "normal_bettors": 11,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1019694,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Ultraman tarou",
+      "normal_bettors": 16,
+      "win_streak": 3
+    },
+    "sum": 147361553,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 22909
+    },
+    "date": 1798101071453,
+    "duration": 124204,
+    "left": {
+      "bet_amount": 2104177,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 9,
+      "name": "Yunalesca",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 633191,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Insect",
+      "normal_bettors": 10,
+      "win_streak": 2
+    },
+    "sum": 147366801,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
