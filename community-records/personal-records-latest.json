@@ -1145186,5 +1145186,113 @@
     "sum": 1550,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 31795
+    },
+    "date": 1798097856851,
+    "duration": 140198,
+    "left": {
+      "bet_amount": 612506,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Asuka tmnt remix",
+      "normal_bettors": 8,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1100266,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 7,
+      "name": "Leo-o",
+      "normal_bettors": 17,
+      "win_streak": 4
+    },
+    "sum": 147469737,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 35170
+    },
+    "date": 1798098083052,
+    "duration": 166203,
+    "left": {
+      "bet_amount": 810739,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Gato ex",
+      "normal_bettors": 11,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2146497,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 11,
+      "name": "Yoriko yasuzumi",
+      "normal_bettors": 22,
+      "win_streak": 8
+    },
+    "sum": 147486940,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1798098227051,
+    "duration": 84001,
+    "left": {
+      "bet_amount": 7531317,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 11,
+      "name": "Joachim",
+      "normal_bettors": 24,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 317878,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Remy Etienne LeBeau",
+      "normal_bettors": 6,
+      "win_streak": -2
+    },
+    "sum": 147500010,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 25852
+    },
+    "date": 1798098373250,
+    "duration": 90198,
+    "left": {
+      "bet_amount": 1569882,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 10,
+      "name": "Carlos tfa",
+      "normal_bettors": 21,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 650080,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Ed-209",
+      "normal_bettors": 10,
+      "win_streak": -5
+    },
+    "sum": 147500011,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
