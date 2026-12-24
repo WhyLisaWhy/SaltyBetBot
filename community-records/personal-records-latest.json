@@ -1142837,5 +1142837,140 @@
     "sum": 147345632,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 2294
+    },
+    "date": 1798076814266,
+    "duration": 86214,
+    "left": {
+      "bet_amount": 658878,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "E. honda",
+      "normal_bettors": 12,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1470290,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 9,
+      "name": "Gochack bigbomb",
+      "normal_bettors": 13,
+      "win_streak": 4
+    },
+    "sum": 147381937,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 19150
+    },
+    "date": 1798077004252,
+    "duration": 125999,
+    "left": {
+      "bet_amount": 1800702,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Maximum maxime",
+      "normal_bettors": 19,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 445364,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 5,
+      "name": "Battler ushiromiya",
+      "normal_bettors": 14,
+      "win_streak": -2
+    },
+    "sum": 147382964,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 20740
+    },
+    "date": 1798077244450,
+    "duration": 175995,
+    "left": {
+      "bet_amount": 502761,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Galmyer_corps",
+      "normal_bettors": 8,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3242134,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 10,
+      "name": "Dark ash-drg",
+      "normal_bettors": 23,
+      "win_streak": -1
+    },
+    "sum": 147363814,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 4846
+    },
+    "date": 1798077424664,
+    "duration": 120212,
+    "left": {
+      "bet_amount": 1954010,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 11,
+      "name": "Lipsyncher",
+      "normal_bettors": 17,
+      "win_streak": 0
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 618130,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 3,
+      "name": "Spark boy",
+      "normal_bettors": 14,
+      "win_streak": 0
+    },
+    "sum": 147367010,
+    "tier": "P",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 23393
+    },
+    "date": 1798077604859,
+    "duration": 120207,
+    "left": {
+      "bet_amount": 638534,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Final dio",
+      "normal_bettors": 10,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2110878,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 10,
+      "name": "Arietta",
+      "normal_bettors": 22,
+      "win_streak": 3
+    },
+    "sum": 147368540,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
