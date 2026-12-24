@@ -1145942,5 +1145942,140 @@
     "sum": 147332537,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1257
+    },
+    "date": 1798102864888,
+    "duration": 120034,
+    "left": {
+      "bet_amount": 6389302,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 11,
+      "name": "Ikumi amasawa",
+      "normal_bettors": 24,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 339663,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Bulleta pots",
+      "normal_bettors": 4,
+      "win_streak": -2
+    },
+    "sum": 147315520,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 23075
+    },
+    "date": 1798103079051,
+    "duration": 154129,
+    "left": {
+      "bet_amount": 1223849,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 7,
+      "name": "Arrange kohaku",
+      "normal_bettors": 21,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 975327,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Vanguard zero",
+      "normal_bettors": 8,
+      "win_streak": -3
+    },
+    "sum": 147315587,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 11161
+    },
+    "date": 1798103281062,
+    "duration": 146008,
+    "left": {
+      "bet_amount": 529159,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Warewarenocolibri",
+      "normal_bettors": 8,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2288877,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 8,
+      "name": "Iroha",
+      "normal_bettors": 16,
+      "win_streak": 2
+    },
+    "sum": 147333636,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 9715
+    },
+    "date": 1798103425250,
+    "duration": 90000,
+    "left": {
+      "bet_amount": 6759127,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 11,
+      "name": "Spawn djhr",
+      "normal_bettors": 21,
+      "win_streak": 5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 331957,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Scorpion mythos",
+      "normal_bettors": 8,
+      "win_streak": -1
+    },
+    "sum": 147336204,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 20190
+    },
+    "date": 1798103625448,
+    "duration": 140200,
+    "left": {
+      "bet_amount": 1441908,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 5,
+      "name": "Kamakura-kun-san",
+      "normal_bettors": 12,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1883434,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 11,
+      "name": "Deluxe lin",
+      "normal_bettors": 10,
+      "win_streak": -1
+    },
+    "sum": 147336681,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
