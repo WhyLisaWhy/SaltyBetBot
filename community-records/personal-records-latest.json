@@ -1148289,5 +1148289,86 @@
     "sum": 646701,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 31109
+    },
+    "date": 1798125654857,
+    "duration": 140004,
+    "left": {
+      "bet_amount": 502527,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Kotaro kazama",
+      "normal_bettors": 9,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2200270,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 10,
+      "name": "Mvc amy rose",
+      "normal_bettors": 18,
+      "win_streak": 3
+    },
+    "sum": 148144335,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 37138
+    },
+    "date": 1798125815061,
+    "duration": 100010,
+    "left": {
+      "bet_amount": 510811,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Neco-misaka",
+      "normal_bettors": 9,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1765277,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 11,
+      "name": "Yae",
+      "normal_bettors": 19,
+      "win_streak": 2
+    },
+    "sum": 148113226,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 14094
+    },
+    "date": 1798125971250,
+    "duration": 96199,
+    "left": {
+      "bet_amount": 2010555,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 9,
+      "name": "Akatuki zetu",
+      "normal_bettors": 20,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 498088,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Rayquaza",
+      "normal_bettors": 11,
+      "win_streak": -7
+    },
+    "sum": 148076088,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
