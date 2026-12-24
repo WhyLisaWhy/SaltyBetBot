@@ -1149261,5 +1149261,113 @@
     "sum": 147877038,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 36173
+    },
+    "date": 1798131800973,
+    "duration": 121319,
+    "left": {
+      "bet_amount": 1468047,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Injya 1p",
+      "normal_bettors": 12,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 990136,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 6,
+      "name": "Megamari",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "sum": 147877429,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 18383
+    },
+    "date": 1798131955853,
+    "duration": 96000,
+    "left": {
+      "bet_amount": 1089355,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 7,
+      "name": "Bison",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 693693,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Lyzer spinel",
+      "normal_bettors": 7,
+      "win_streak": 3
+    },
+    "sum": 147929172,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 26342
+    },
+    "date": 1798132140053,
+    "duration": 123994,
+    "left": {
+      "bet_amount": 578863,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Hong krizalid",
+      "normal_bettors": 4,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2399204,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 10,
+      "name": "Konoha mvc",
+      "normal_bettors": 23,
+      "win_streak": 1
+    },
+    "sum": 147940684,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 36858
+    },
+    "date": 1798132426261,
+    "duration": 226208,
+    "left": {
+      "bet_amount": 806456,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Shirai_kuroko",
+      "normal_bettors": 10,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 950312,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 8,
+      "name": "Pokey the penguin",
+      "normal_bettors": 12,
+      "win_streak": 2
+    },
+    "sum": 147914342,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
