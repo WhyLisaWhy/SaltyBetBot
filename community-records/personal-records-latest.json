@@ -1147778,5 +1147778,86 @@
     "sum": 147390430,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 32111
+    },
+    "date": 1798115595065,
+    "duration": 150212,
+    "left": {
+      "bet_amount": 1889887,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 12,
+      "name": "Silhouette",
+      "normal_bettors": 19,
+      "win_streak": 6
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3611897,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Elias patrick v1.55",
+      "normal_bettors": 8,
+      "win_streak": -4
+    },
+    "sum": 147400604,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 972
+    },
+    "date": 1798115785054,
+    "duration": 136004,
+    "left": {
+      "bet_amount": 1299266,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 8,
+      "name": "Yuusuke",
+      "normal_bettors": 12,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1607769,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 8,
+      "name": "Meu(you-ki)",
+      "normal_bettors": 16,
+      "win_streak": 2
+    },
+    "sum": 147460949,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 2731
+    },
+    "date": 1798116009261,
+    "duration": 154008,
+    "left": {
+      "bet_amount": 416254,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Hopper",
+      "normal_bettors": 6,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3062338,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 10,
+      "name": "Nazo the hedgehog",
+      "normal_bettors": 22,
+      "win_streak": 6
+    },
+    "sum": 147459977,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
