@@ -1150611,5 +1150611,113 @@
     "sum": 148039058,
     "tier": "P",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 39407
+    },
+    "date": 1798140879975,
+    "duration": 121110,
+    "left": {
+      "bet_amount": 2451437,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 9,
+      "name": "D4 kirby",
+      "normal_bettors": 26,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 528810,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Tomboy becky",
+      "normal_bettors": 8,
+      "win_streak": 6
+    },
+    "sum": 148039059,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 20939
+    },
+    "date": 1798141039051,
+    "duration": 99995,
+    "left": {
+      "bet_amount": 697976,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Oni inomura",
+      "normal_bettors": 10,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1582974,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 10,
+      "name": "S-len",
+      "normal_bettors": 19,
+      "win_streak": -2
+    },
+    "sum": 147999652,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 22088
+    },
+    "date": 1798141239251,
+    "duration": 140198,
+    "left": {
+      "bet_amount": 1978198,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 10,
+      "name": "Risotto nero",
+      "normal_bettors": 27,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 513040,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Eiji shirow",
+      "normal_bettors": 7,
+      "win_streak": -1
+    },
+    "sum": 148008765,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 31437
+    },
+    "date": 1798141441456,
+    "duration": 146204,
+    "left": {
+      "bet_amount": 1635794,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 9,
+      "name": "Lieselotte_achenbach",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 725556,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Psycho weapon",
+      "normal_bettors": 11,
+      "win_streak": -1
+    },
+    "sum": 148014431,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
