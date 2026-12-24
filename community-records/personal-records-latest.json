@@ -1145159,5 +1145159,32 @@
     "sum": 1550,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1798093327650,
+    "duration": 352793,
+    "left": {
+      "bet_amount": 335503,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 16,
+      "name": "Sachiel",
+      "normal_bettors": 25,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 388239,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Centaur man",
+      "normal_bettors": 15,
+      "win_streak": 4
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
