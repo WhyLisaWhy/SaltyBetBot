@@ -1144268,5 +1144268,113 @@
     "sum": 147416331,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 23296
+    },
+    "date": 1798085913454,
+    "duration": 96203,
+    "left": {
+      "bet_amount": 754028,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Bubbles jp",
+      "normal_bettors": 9,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1389784,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 9,
+      "name": "Dakki",
+      "normal_bettors": 18,
+      "win_streak": 5
+    },
+    "sum": 147380280,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 17795
+    },
+    "date": 1798086077652,
+    "duration": 103834,
+    "left": {
+      "bet_amount": 869150,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 7,
+      "name": "Sakura 98",
+      "normal_bettors": 14,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1556276,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 7,
+      "name": "Ganjou dan",
+      "normal_bettors": 13,
+      "win_streak": 1
+    },
+    "sum": 147356984,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 15387
+    },
+    "date": 1798086233651,
+    "duration": 95999,
+    "left": {
+      "bet_amount": 643997,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Okuyasu nijimura",
+      "normal_bettors": 11,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2521367,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 12,
+      "name": "Normal vegeta z2",
+      "normal_bettors": 21,
+      "win_streak": -14
+    },
+    "sum": 147339189,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 31460
+    },
+    "date": 1798086397908,
+    "duration": 110258,
+    "left": {
+      "bet_amount": 687112,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Saiyajin",
+      "normal_bettors": 9,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1796931,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 10,
+      "name": "Kusanagi EX3",
+      "normal_bettors": 21,
+      "win_streak": -1
+    },
+    "sum": 147343096,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
