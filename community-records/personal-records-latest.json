@@ -1147292,5 +1147292,86 @@
     "sum": 147358430,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 717
+    },
+    "date": 1798112108452,
+    "duration": 104402,
+    "left": {
+      "bet_amount": 2675107,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 6,
+      "name": "Perfectakishimai",
+      "normal_bettors": 14,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 564119,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 6,
+      "name": "Vritra",
+      "normal_bettors": 11,
+      "win_streak": -1
+    },
+    "sum": 147337683,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 16026
+    },
+    "date": 1798112270253,
+    "duration": 96009,
+    "left": {
+      "bet_amount": 402876,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Kula & eddie",
+      "normal_bettors": 7,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1615741,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 11,
+      "name": "Terraria warrior",
+      "normal_bettors": 17,
+      "win_streak": -1
+    },
+    "sum": 147336966,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 24541
+    },
+    "date": 1798112470453,
+    "duration": 146002,
+    "left": {
+      "bet_amount": 768865,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Giant Ultraman",
+      "normal_bettors": 6,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1335533,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 8,
+      "name": "Pasity",
+      "normal_bettors": 19,
+      "win_streak": -2
+    },
+    "sum": 147340923,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
