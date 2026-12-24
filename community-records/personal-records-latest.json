@@ -1148181,5 +1148181,86 @@
     "sum": 77388,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 161093
+    },
+    "date": 1798119325855,
+    "duration": 170003,
+    "left": {
+      "bet_amount": 436740,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 9,
+      "name": "Death ogre",
+      "normal_bettors": 20,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 348529,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 15,
+      "name": "Hamakaze",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "sum": 644370,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 184572
+    },
+    "date": 1798119560052,
+    "duration": 173999,
+    "left": {
+      "bet_amount": 284952,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 10,
+      "name": "Menat",
+      "normal_bettors": 16,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 463513,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 13,
+      "name": "Lucifeller_ex",
+      "normal_bettors": 23,
+      "win_streak": 3
+    },
+    "sum": 738286,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 138429
+    },
+    "date": 1798119740248,
+    "duration": 120197,
+    "left": {
+      "bet_amount": 352796,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 12,
+      "name": "Bad rorschach",
+      "normal_bettors": 17,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 386780,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 12,
+      "name": "Death ogre",
+      "normal_bettors": 20,
+      "win_streak": 3
+    },
+    "sum": 553714,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
