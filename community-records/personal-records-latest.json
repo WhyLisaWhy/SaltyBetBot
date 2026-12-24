@@ -1150854,5 +1150854,140 @@
     "sum": 148015669,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 11311
+    },
+    "date": 1798142522249,
+    "duration": 105991,
+    "left": {
+      "bet_amount": 494454,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Khameleon mk2",
+      "normal_bettors": 9,
+      "win_streak": -6
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3495633,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 10,
+      "name": "Ryder ssj4",
+      "normal_bettors": 28,
+      "win_streak": 5
+    },
+    "sum": 148017361,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1631
+    },
+    "date": 1798142692459,
+    "duration": 110206,
+    "left": {
+      "bet_amount": 675097,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Mizuki",
+      "normal_bettors": 16,
+      "win_streak": 6
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1750189,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 9,
+      "name": "Yue CC",
+      "normal_bettors": 20,
+      "win_streak": 6
+    },
+    "sum": 148018956,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 4670
+    },
+    "date": 1798142878494,
+    "duration": 126043,
+    "left": {
+      "bet_amount": 1614366,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 11,
+      "name": "Rubber soul",
+      "normal_bettors": 21,
+      "win_streak": 4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1411670,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Mukai-kofm",
+      "normal_bettors": 14,
+      "win_streak": 1
+    },
+    "sum": 148019585,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 17508
+    },
+    "date": 1798143038650,
+    "duration": 99992,
+    "left": {
+      "bet_amount": 2547052,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 9,
+      "name": "Johann EX3",
+      "normal_bettors": 19,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 749049,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Scharlachrot-a",
+      "normal_bettors": 17,
+      "win_streak": 5
+    },
+    "sum": 148023657,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1798143173700,
+    "duration": 75048,
+    "left": {
+      "bet_amount": 3412500,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 13,
+      "name": "Manifest yuki",
+      "normal_bettors": 27,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 341860,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Tatsumaki",
+      "normal_bettors": 6,
+      "win_streak": -1
+    },
+    "sum": 148006149,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
