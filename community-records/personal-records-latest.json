@@ -1148262,5 +1148262,32 @@
     "sum": 553714,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 161675
+    },
+    "date": 1798120103652,
+    "duration": 303367,
+    "left": {
+      "bet_amount": 766854,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 22,
+      "name": "Menat",
+      "normal_bettors": 29,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 216216,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 10,
+      "name": "Death ogre",
+      "normal_bettors": 9,
+      "win_streak": 3
+    },
+    "sum": 646701,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
