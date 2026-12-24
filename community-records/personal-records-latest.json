@@ -1147859,5 +1147859,111 @@
     "sum": 147459977,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": "None",
+    "date": 1798116142252,
+    "duration": 71003,
+    "left": {
+      "bet_amount": 612598,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 13,
+      "name": "Shiranui mai",
+      "normal_bettors": 22,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 46496,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 2,
+      "name": "The blob",
+      "normal_bettors": 8,
+      "win_streak": -1
+    },
+    "sum": 20961,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 20961
+    },
+    "date": 1798116651854,
+    "duration": 240201,
+    "left": {
+      "bet_amount": 797879,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Card gunner",
+      "normal_bettors": 10,
+      "win_streak": -6
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 688970,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 10,
+      "name": "Menat",
+      "normal_bettors": 27,
+      "win_streak": 1
+    },
+    "sum": 20961,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 44519
+    },
+    "date": 1798116966054,
+    "duration": 254204,
+    "left": {
+      "bet_amount": 967601,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 12,
+      "name": "Botan",
+      "normal_bettors": 11,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 1456956,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 13,
+      "name": "Kaun jashin",
+      "normal_bettors": 25,
+      "win_streak": 2
+    },
+    "sum": 44519,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 55077
+    },
+    "date": 1798117206251,
+    "duration": 174198,
+    "left": {
+      "bet_amount": 1225504,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 10,
+      "name": "O.zero-prominence",
+      "normal_bettors": 26,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 104601,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Lf2 - deep",
+      "normal_bettors": 11,
+      "win_streak": -1
+    },
+    "sum": 73209,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
