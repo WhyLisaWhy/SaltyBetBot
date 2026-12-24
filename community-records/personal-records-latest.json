@@ -1144970,5 +1144970,113 @@
     "sum": 3278,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 6332
+    },
+    "date": 1798091263664,
+    "duration": 188186,
+    "left": {
+      "bet_amount": 122090,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Mo-mo-",
+      "normal_bettors": 21,
+      "win_streak": -14
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 359310,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 19,
+      "name": "Centaur man",
+      "normal_bettors": 21,
+      "win_streak": 2
+    },
+    "sum": 6332,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 8447
+    },
+    "date": 1798091525848,
+    "duration": 204199,
+    "left": {
+      "bet_amount": 400762,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 17,
+      "name": "Kracko",
+      "normal_bettors": 28,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 56819,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Tabasa",
+      "normal_bettors": 12,
+      "win_streak": 1
+    },
+    "sum": 8447,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 9620
+    },
+    "date": 1798091788057,
+    "duration": 206196,
+    "left": {
+      "bet_amount": 351434,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 14,
+      "name": "Sachiel",
+      "normal_bettors": 27,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 57738,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "General grievous",
+      "normal_bettors": 13,
+      "win_streak": 1
+    },
+    "sum": 9620,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 11159
+    },
+    "date": 1798092002250,
+    "duration": 154200,
+    "left": {
+      "bet_amount": 78896,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Shadow knight",
+      "normal_bettors": 13,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 403141,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 20,
+      "name": "Hisano ogami",
+      "normal_bettors": 27,
+      "win_streak": 9
+    },
+    "sum": 11159,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
