@@ -1143269,5 +1143269,113 @@
     "sum": 147413164,
     "tier": "P",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 3677
+    },
+    "date": 1798079612618,
+    "duration": 80360,
+    "left": {
+      "bet_amount": 2098686,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Mushroom dad",
+      "normal_bettors": 8,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 73241010,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 12,
+      "name": "Ice dragon",
+      "normal_bettors": 24,
+      "win_streak": -1
+    },
+    "sum": 147416148,
+    "tier": "X",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1798079788455,
+    "duration": 110003,
+    "left": {
+      "bet_amount": 2285103,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 9,
+      "name": "G-dialga",
+      "normal_bettors": 24,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 651504,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Miu kurosaki",
+      "normal_bettors": 7,
+      "win_streak": 1
+    },
+    "sum": 147416254,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 21557
+    },
+    "date": 1798079942652,
+    "duration": 99996,
+    "left": {
+      "bet_amount": 1156735,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 7,
+      "name": "Laguna",
+      "normal_bettors": 18,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 796991,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Sik scorpion",
+      "normal_bettors": 11,
+      "win_streak": -6
+    },
+    "sum": 147416253,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 4209
+    },
+    "date": 1798080194850,
+    "duration": 192205,
+    "left": {
+      "bet_amount": 660013,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Lian",
+      "normal_bettors": 13,
+      "win_streak": -12
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1908886,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 10,
+      "name": "Jackie Drunken Fist",
+      "normal_bettors": 18,
+      "win_streak": 2
+    },
+    "sum": 147394696,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
