@@ -1145078,5 +1145078,86 @@
     "sum": 11159,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 13285
+    },
+    "date": 1798092292450,
+    "duration": 234203,
+    "left": {
+      "bet_amount": 72671,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Histoire",
+      "normal_bettors": 9,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 538145,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 24,
+      "name": "Centaur man",
+      "normal_bettors": 31,
+      "win_streak": 3
+    },
+    "sum": 13285,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 15036
+    },
+    "date": 1798092622649,
+    "duration": 270200,
+    "left": {
+      "bet_amount": 497947,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 21,
+      "name": "Kracko",
+      "normal_bettors": 28,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 95142,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Sachiel",
+      "normal_bettors": 12,
+      "win_streak": 2
+    },
+    "sum": 15036,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1798092912848,
+    "duration": 230198,
+    "left": {
+      "bet_amount": 312117,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 15,
+      "name": "Hisano ogami",
+      "normal_bettors": 27,
+      "win_streak": 10
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 327795,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 9,
+      "name": "Centaur man",
+      "normal_bettors": 15,
+      "win_streak": 4
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
