@@ -1151394,5 +1151394,59 @@
     "sum": 1550,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1182
+    },
+    "date": 1798148791048,
+    "duration": 89984,
+    "left": {
+      "bet_amount": 3424541,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 13,
+      "name": "Caramelman no.2",
+      "normal_bettors": 22,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 331223,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Baseballman",
+      "normal_bettors": 8,
+      "win_streak": -8
+    },
+    "sum": 148010135,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 4422
+    },
+    "date": 1798148927251,
+    "duration": 76204,
+    "left": {
+      "bet_amount": 1785882,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 12,
+      "name": "Regin",
+      "normal_bettors": 22,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 493199,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Fernandeath",
+      "normal_bettors": 6,
+      "win_streak": -1
+    },
+    "sum": 148010250,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
