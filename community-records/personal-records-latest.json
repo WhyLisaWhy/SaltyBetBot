@@ -1155442,5 +1155442,113 @@
     "sum": 148229217,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 18653
+    },
+    "date": 1798177708620,
+    "duration": 130563,
+    "left": {
+      "bet_amount": 1479111,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Duester",
+      "normal_bettors": 11,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 578404,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 5,
+      "name": "Serika EX2",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "sum": 148236502,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 17295
+    },
+    "date": 1798177848251,
+    "duration": 80202,
+    "left": {
+      "bet_amount": 1733698,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 7,
+      "name": "Tokinomiya kamui EX3",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 660686,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Axl",
+      "normal_bettors": 9,
+      "win_streak": -1
+    },
+    "sum": 148217849,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 17793
+    },
+    "date": 1798178052252,
+    "duration": 143997,
+    "left": {
+      "bet_amount": 893067,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 4,
+      "name": "Orochi-takashi",
+      "normal_bettors": 13,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 890739,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 8,
+      "name": "Yamame",
+      "normal_bettors": 8,
+      "win_streak": 1
+    },
+    "sum": 148224375,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 18655
+    },
+    "date": 1798178254451,
+    "duration": 141788,
+    "left": {
+      "bet_amount": 731434,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Eva-05",
+      "normal_bettors": 9,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1282669,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 7,
+      "name": "Cvs yun",
+      "normal_bettors": 15,
+      "win_streak": -2
+    },
+    "sum": 148241866,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
