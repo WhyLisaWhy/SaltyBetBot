@@ -1155037,5 +1155037,113 @@
     "sum": 148141500,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 42270
+    },
+    "date": 1798175128055,
+    "duration": 174202,
+    "left": {
+      "bet_amount": 1143388,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 11,
+      "name": "Kaeru(chrono)",
+      "normal_bettors": 13,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1131269,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 5,
+      "name": "Steed",
+      "normal_bettors": 12,
+      "win_streak": -3
+    },
+    "sum": 148143241,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 12504
+    },
+    "date": 1798175304053,
+    "duration": 109978,
+    "left": {
+      "bet_amount": 3598975,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 11,
+      "name": "Bloodbane",
+      "normal_bettors": 23,
+      "win_streak": 4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 276420,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Neco chaos black g666",
+      "normal_bettors": 10,
+      "win_streak": 1
+    },
+    "sum": 148183572,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 17261
+    },
+    "date": 1798175484275,
+    "duration": 126019,
+    "left": {
+      "bet_amount": 492547,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Hanny bbb",
+      "normal_bettors": 6,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2051736,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 10,
+      "name": "Albert roseman",
+      "normal_bettors": 21,
+      "win_streak": 9
+    },
+    "sum": 148184530,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 28178
+    },
+    "date": 1798175710452,
+    "duration": 166202,
+    "left": {
+      "bet_amount": 1017919,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 5,
+      "name": "Momo-kirby",
+      "normal_bettors": 15,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1398972,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Kano EX",
+      "normal_bettors": 8,
+      "win_streak": 1
+    },
+    "sum": 148188640,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
