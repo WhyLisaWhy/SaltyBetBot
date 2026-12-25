@@ -1160651,5 +1160651,59 @@
     "sum": 2027,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 2705
+    },
+    "date": 1798215587658,
+    "duration": 395759,
+    "left": {
+      "bet_amount": 152794,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Gogeta mvc",
+      "normal_bettors": 6,
+      "win_streak": 7
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 549237,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 17,
+      "name": "Sion tatari EX2",
+      "normal_bettors": 26,
+      "win_streak": 7
+    },
+    "sum": 2705,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 10016
+    },
+    "date": 1798216302863,
+    "duration": 90216,
+    "left": {
+      "bet_amount": 1608819,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 9,
+      "name": "Spacemouse deluxe",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 178178,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Shun'ei",
+      "normal_bettors": 6,
+      "win_streak": -4
+    },
+    "sum": 148553326,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
