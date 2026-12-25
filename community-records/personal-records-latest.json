@@ -1163729,5 +1163729,32 @@
     "sum": 1550,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 2193
+    },
+    "date": 1798237179054,
+    "duration": 207802,
+    "left": {
+      "bet_amount": 176962,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 10,
+      "name": "Pocket batman",
+      "normal_bettors": 8,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 485207,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 16,
+      "name": "Juggy",
+      "normal_bettors": 26,
+      "win_streak": 5
+    },
+    "sum": 2193,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
