@@ -1154767,5 +1154767,113 @@
     "sum": 148100200,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 19495
+    },
+    "date": 1798173136556,
+    "duration": 102299,
+    "left": {
+      "bet_amount": 926105,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 7,
+      "name": "Gulcasa",
+      "normal_bettors": 14,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 909957,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Maggyo IX",
+      "normal_bettors": 13,
+      "win_streak": -3
+    },
+    "sum": 148084335,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 38551
+    },
+    "date": 1798173280453,
+    "duration": 84003,
+    "left": {
+      "bet_amount": 2443454,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 9,
+      "name": "Serious yuri sakazaki",
+      "normal_bettors": 23,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 472733,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Cola",
+      "normal_bettors": 7,
+      "win_streak": -2
+    },
+    "sum": 148064840,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 19275
+    },
+    "date": 1798173520652,
+    "duration": 184000,
+    "left": {
+      "bet_amount": 695063,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Ark EX8",
+      "normal_bettors": 10,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2119955,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 11,
+      "name": "Jage",
+      "normal_bettors": 18,
+      "win_streak": 2
+    },
+    "sum": 148026289,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 28014
+    },
+    "date": 1798173766849,
+    "duration": 185996,
+    "left": {
+      "bet_amount": 1683875,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 8,
+      "name": "Ryu Master",
+      "normal_bettors": 18,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 813955,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 8,
+      "name": "Momomeno",
+      "normal_bettors": 11,
+      "win_streak": -1
+    },
+    "sum": 148032552,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
