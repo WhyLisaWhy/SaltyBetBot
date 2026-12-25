@@ -1158707,5 +1158707,113 @@
     "sum": 148599676,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 34967
+    },
+    "date": 1798201374849,
+    "duration": 158837,
+    "left": {
+      "bet_amount": 879378,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 6,
+      "name": "Kirara",
+      "normal_bettors": 12,
+      "win_streak": 4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 956278,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Jam(ac)",
+      "normal_bettors": 12,
+      "win_streak": -1
+    },
+    "sum": 148623023,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 12052
+    },
+    "date": 1798201555055,
+    "duration": 124002,
+    "left": {
+      "bet_amount": 358570,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Swamp thing",
+      "normal_bettors": 4,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1661340,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 10,
+      "name": "Tannhauser",
+      "normal_bettors": 21,
+      "win_streak": -3
+    },
+    "sum": 148659594,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 8763
+    },
+    "date": 1798201731252,
+    "duration": 116195,
+    "left": {
+      "bet_amount": 610986,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Gaira EX2",
+      "normal_bettors": 11,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1202826,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 10,
+      "name": "Chuu",
+      "normal_bettors": 12,
+      "win_streak": 3
+    },
+    "sum": 148662177,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 10251
+    },
+    "date": 1798201885250,
+    "duration": 94000,
+    "left": {
+      "bet_amount": 315213,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Kyoko_typey",
+      "normal_bettors": 6,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3548172,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 11,
+      "name": "Mahvel ken",
+      "normal_bettors": 20,
+      "win_streak": 8
+    },
+    "sum": 148653414,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
