@@ -1157627,5 +1157627,113 @@
     "sum": 2194,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 30738
+    },
+    "date": 1798194163249,
+    "duration": 90202,
+    "left": {
+      "bet_amount": 389793,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Family dog",
+      "normal_bettors": 4,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3017848,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 10,
+      "name": "Lf2 - rudolf",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "sum": 148667914,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 31825
+    },
+    "date": 1798194329249,
+    "duration": 105995,
+    "left": {
+      "bet_amount": 867919,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Kaen",
+      "normal_bettors": 10,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1036180,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 6,
+      "name": "Belmod",
+      "normal_bettors": 10,
+      "win_streak": -3
+    },
+    "sum": 148637176,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 24398
+    },
+    "date": 1798194509451,
+    "duration": 119998,
+    "left": {
+      "bet_amount": 670249,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Jecht EX",
+      "normal_bettors": 4,
+      "win_streak": -5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1779201,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 11,
+      "name": "Ingram prisken",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "sum": 148605351,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 33049
+    },
+    "date": 1798194689655,
+    "duration": 120203,
+    "left": {
+      "bet_amount": 699064,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Ironfist chinmi",
+      "normal_bettors": 10,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1157113,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 8,
+      "name": "Gutsman",
+      "normal_bettors": 13,
+      "win_streak": -1
+    },
+    "sum": 148614418,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
