@@ -1162973,5 +1162973,140 @@
     "sum": 148555788,
     "tier": "P",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 27261
+    },
+    "date": 1798230842453,
+    "duration": 89875,
+    "left": {
+      "bet_amount": 1943604,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 8,
+      "name": "New kakyoin",
+      "normal_bettors": 18,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 593965,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Kasumi EX3",
+      "normal_bettors": 9,
+      "win_streak": -2
+    },
+    "sum": 148556216,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 39008
+    },
+    "date": 1798231032452,
+    "duration": 130003,
+    "left": {
+      "bet_amount": 536768,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Cci kasumi",
+      "normal_bettors": 8,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1699048,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 10,
+      "name": "Fire",
+      "normal_bettors": 23,
+      "win_streak": 3
+    },
+    "sum": 148564432,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 12619
+    },
+    "date": 1798231216653,
+    "duration": 124001,
+    "left": {
+      "bet_amount": 489898,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Kaku seiga",
+      "normal_bettors": 7,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2173357,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 9,
+      "name": "Slamdunk",
+      "normal_bettors": 23,
+      "win_streak": 2
+    },
+    "sum": 148576479,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 32387
+    },
+    "date": 1798231426853,
+    "duration": 149997,
+    "left": {
+      "bet_amount": 1250194,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 7,
+      "name": "Smoke?",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 608138,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Yu-by",
+      "normal_bettors": 10,
+      "win_streak": 1
+    },
+    "sum": 148579308,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 36523
+    },
+    "date": 1798231547058,
+    "duration": 64206,
+    "left": {
+      "bet_amount": 1628688,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Amingo MVC2",
+      "normal_bettors": 11,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1210855,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 6,
+      "name": "Thud",
+      "normal_bettors": 16,
+      "win_streak": 2
+    },
+    "sum": 148546921,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
