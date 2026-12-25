@@ -1160084,5 +1160084,86 @@
     "sum": 148542688,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 29293
+    },
+    "date": 1798210534259,
+    "duration": 124207,
+    "left": {
+      "bet_amount": 931558,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Sekibanki",
+      "normal_bettors": 8,
+      "win_streak": 5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1019356,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 7,
+      "name": "Sim young gradation",
+      "normal_bettors": 12,
+      "win_streak": 2
+    },
+    "sum": 148542059,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 30774
+    },
+    "date": 1798210704249,
+    "duration": 113984,
+    "left": {
+      "bet_amount": 1217014,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 8,
+      "name": "The noid",
+      "normal_bettors": 10,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2004872,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Kouma kishima",
+      "normal_bettors": 11,
+      "win_streak": -6
+    },
+    "sum": 148568082,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 20230
+    },
+    "date": 1798210914453,
+    "duration": 149995,
+    "left": {
+      "bet_amount": 1453889,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 11,
+      "name": "Captain_heart",
+      "normal_bettors": 14,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 640097,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 2,
+      "name": "Layla",
+      "normal_bettors": 7,
+      "win_streak": 2
+    },
+    "sum": 148537308,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
