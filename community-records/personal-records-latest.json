@@ -1156684,5 +1156684,113 @@
     "sum": 148501976,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 25387
+    },
+    "date": 1798185890453,
+    "duration": 80000,
+    "left": {
+      "bet_amount": 1028229,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 8,
+      "name": "Omega svc",
+      "normal_bettors": 16,
+      "win_streak": 10
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 858101,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Helmet",
+      "normal_bettors": 10,
+      "win_streak": -1
+    },
+    "sum": 148507190,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 4333
+    },
+    "date": 1798186080654,
+    "duration": 133521,
+    "left": {
+      "bet_amount": 1960638,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 13,
+      "name": "Commander yammark",
+      "normal_bettors": 17,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1052615,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Gene",
+      "normal_bettors": 12,
+      "win_streak": -4
+    },
+    "sum": 148481803,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 32504
+    },
+    "date": 1798186206852,
+    "duration": 70199,
+    "left": {
+      "bet_amount": 381372,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Igniz",
+      "normal_bettors": 7,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3041593,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 15,
+      "name": "Z-ukyo",
+      "normal_bettors": 20,
+      "win_streak": 2
+    },
+    "sum": 148484125,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 33641
+    },
+    "date": 1798186380869,
+    "duration": 114018,
+    "left": {
+      "bet_amount": 1662271,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 10,
+      "name": "Orochi earth yashiro",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 559815,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Shiori misaka",
+      "normal_bettors": 8,
+      "win_streak": -2
+    },
+    "sum": 148488158,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
