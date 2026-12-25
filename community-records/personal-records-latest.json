@@ -1163243,5 +1163243,113 @@
     "sum": 148533844,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1016
+    },
+    "date": 1798232579854,
+    "duration": 60204,
+    "left": {
+      "bet_amount": 2184028,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Rid hershel",
+      "normal_bettors": 19,
+      "win_streak": 5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 622158,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Old school mario",
+      "normal_bettors": 5,
+      "win_streak": -1
+    },
+    "sum": 148501958,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 21973
+    },
+    "date": 1798232763850,
+    "duration": 123997,
+    "left": {
+      "bet_amount": 1383668,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 8,
+      "name": "Dead vega",
+      "normal_bettors": 13,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 610792,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Goku z2 EX3",
+      "normal_bettors": 10,
+      "win_streak": -3
+    },
+    "sum": 148502248,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 7396
+    },
+    "date": 1798232914050,
+    "duration": 89977,
+    "left": {
+      "bet_amount": 1143106,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 7,
+      "name": "Riru",
+      "normal_bettors": 19,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1323477,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 9,
+      "name": "Gi gi",
+      "normal_bettors": 8,
+      "win_streak": -1
+    },
+    "sum": 148511796,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 18770
+    },
+    "date": 1798233048648,
+    "duration": 78593,
+    "left": {
+      "bet_amount": 1490911,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 7,
+      "name": "Erisnomia",
+      "normal_bettors": 12,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 785132,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 8,
+      "name": "Cci xiangfei",
+      "normal_bettors": 12,
+      "win_streak": 2
+    },
+    "sum": 148504400,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
