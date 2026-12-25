@@ -1163756,5 +1163756,113 @@
     "sum": 2193,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 11372
+    },
+    "date": 1798238218261,
+    "duration": 146007,
+    "left": {
+      "bet_amount": 1018813,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Misty",
+      "normal_bettors": 9,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1209437,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 8,
+      "name": "Lf2 - john",
+      "normal_bettors": 14,
+      "win_streak": -3
+    },
+    "sum": 148488619,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 33722
+    },
+    "date": 1798238378451,
+    "duration": 96198,
+    "left": {
+      "bet_amount": 877219,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Another igniz",
+      "normal_bettors": 8,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1387474,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 7,
+      "name": "Alien borg",
+      "normal_bettors": 17,
+      "win_streak": 6
+    },
+    "sum": 148498110,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 19074
+    },
+    "date": 1798238564677,
+    "duration": 126229,
+    "left": {
+      "bet_amount": 1977173,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "The grandmapocalypse",
+      "normal_bettors": 10,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 947465,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 6,
+      "name": "God rugal",
+      "normal_bettors": 14,
+      "win_streak": 2
+    },
+    "sum": 148549473,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 19543
+    },
+    "date": 1798238764652,
+    "duration": 145982,
+    "left": {
+      "bet_amount": 1227234,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 7,
+      "name": "Kirikou EX3",
+      "normal_bettors": 12,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 929795,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Homer yagami",
+      "normal_bettors": 10,
+      "win_streak": 2
+    },
+    "sum": 148530399,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
