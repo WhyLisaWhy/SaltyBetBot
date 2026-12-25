@@ -1153311,5 +1153311,113 @@
     "sum": 148078607,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 32011
+    },
+    "date": 1798161377051,
+    "duration": 95993,
+    "left": {
+      "bet_amount": 2691913,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 10,
+      "name": "Alakazam",
+      "normal_bettors": 23,
+      "win_streak": 5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 591791,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Rajaa riesbyfe",
+      "normal_bettors": 6,
+      "win_streak": -3
+    },
+    "sum": 148059650,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 32844
+    },
+    "date": 1798161621256,
+    "duration": 189060,
+    "left": {
+      "bet_amount": 1233543,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Grappler shiki",
+      "normal_bettors": 9,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1081092,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 9,
+      "name": "Lucifer EX3",
+      "normal_bettors": 15,
+      "win_streak": 4
+    },
+    "sum": 148066605,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 37311
+    },
+    "date": 1798161877453,
+    "duration": 183993,
+    "left": {
+      "bet_amount": 1003198,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Umvc_hulk",
+      "normal_bettors": 9,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1115084,
+      "ignored_bettors": 16,
+      "illuminati_bettors": 5,
+      "name": "Diamondswag12",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "sum": 148033761,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 5917
+    },
+    "date": 1798162023655,
+    "duration": 86003,
+    "left": {
+      "bet_amount": 426527,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Lord of the rangs",
+      "normal_bettors": 8,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4831581,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 12,
+      "name": "Super metroid",
+      "normal_bettors": 23,
+      "win_streak": 4
+    },
+    "sum": 148066242,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
