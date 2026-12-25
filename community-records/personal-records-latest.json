@@ -1160381,5 +1160381,86 @@
     "sum": 2132,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 2389
+    },
+    "date": 1798212998072,
+    "duration": 214017,
+    "left": {
+      "bet_amount": 326933,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 15,
+      "name": "Sion tatari EX2",
+      "normal_bettors": 28,
+      "win_streak": 5
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 30217,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Hyper beast",
+      "normal_bettors": 8,
+      "win_streak": 1
+    },
+    "sum": 2389,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 2609
+    },
+    "date": 1798213228257,
+    "duration": 164007,
+    "left": {
+      "bet_amount": 43434,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Mini caster",
+      "normal_bettors": 7,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 232886,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 13,
+      "name": "Vegeta-st",
+      "normal_bettors": 26,
+      "win_streak": -4
+    },
+    "sum": 2609,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 3091
+    },
+    "date": 1798213488678,
+    "duration": 200024,
+    "left": {
+      "bet_amount": 49046,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "The world-dio EX3",
+      "normal_bettors": 9,
+      "win_streak": -7
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 247175,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 12,
+      "name": "Toatus",
+      "normal_bettors": 21,
+      "win_streak": 4
+    },
+    "sum": 3091,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
