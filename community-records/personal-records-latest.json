@@ -1154416,5 +1154416,86 @@
     "sum": 26314,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 34638
+    },
+    "date": 1798169649663,
+    "duration": 170217,
+    "left": {
+      "bet_amount": 312252,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 14,
+      "name": "Frank jr.",
+      "normal_bettors": 25,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 93012,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Xavier pendragon",
+      "normal_bettors": 11,
+      "win_streak": 2
+    },
+    "sum": 34638,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 43926
+    },
+    "date": 1798169909854,
+    "duration": 200204,
+    "left": {
+      "bet_amount": 399705,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 13,
+      "name": "Sodom sfa",
+      "normal_bettors": 25,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 94786,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Alvein",
+      "normal_bettors": 11,
+      "win_streak": 2
+    },
+    "sum": 43926,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 53312
+    },
+    "date": 1798170321451,
+    "duration": 351607,
+    "left": {
+      "bet_amount": 266030,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Frank jr.",
+      "normal_bettors": 12,
+      "win_streak": 5
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 501628,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 17,
+      "name": "Sodom sfa",
+      "normal_bettors": 30,
+      "win_streak": 4
+    },
+    "sum": 53312,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
