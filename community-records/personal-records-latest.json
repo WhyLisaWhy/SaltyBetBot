@@ -1156279,5 +1156279,113 @@
     "sum": 148308599,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 25286
+    },
+    "date": 1798183196454,
+    "duration": 106193,
+    "left": {
+      "bet_amount": 481697,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Pinocchio skinfaxi",
+      "normal_bettors": 7,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1844311,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 10,
+      "name": "Dark super sonic",
+      "normal_bettors": 19,
+      "win_streak": 1
+    },
+    "sum": 148547149,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 5394
+    },
+    "date": 1798183336451,
+    "duration": 85993,
+    "left": {
+      "bet_amount": 1302732,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 7,
+      "name": "Mr.ganon",
+      "normal_bettors": 15,
+      "win_streak": 4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 723092,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 8,
+      "name": "Yoko littner",
+      "normal_bettors": 9,
+      "win_streak": -1
+    },
+    "sum": 148553664,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 4737
+    },
+    "date": 1798183616853,
+    "duration": 210206,
+    "left": {
+      "bet_amount": 635861,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Ruccio roche",
+      "normal_bettors": 9,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2618861,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 12,
+      "name": "Capsule monster",
+      "normal_bettors": 18,
+      "win_streak": -1
+    },
+    "sum": 148548270,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 34273
+    },
+    "date": 1798183802845,
+    "duration": 125982,
+    "left": {
+      "bet_amount": 1537442,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 12,
+      "name": "Mewtwo ex",
+      "normal_bettors": 20,
+      "win_streak": 6
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 678600,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Ryu sf3",
+      "normal_bettors": 8,
+      "win_streak": -2
+    },
+    "sum": 148549419,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
