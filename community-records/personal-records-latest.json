@@ -1163540,5 +1163540,113 @@
     "sum": 3190,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 4116
+    },
+    "date": 1798235253883,
+    "duration": 370233,
+    "left": {
+      "bet_amount": 153279,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 9,
+      "name": "Goku oozaru",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 131525,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Injustice catwoman",
+      "normal_bettors": 16,
+      "win_streak": -2
+    },
+    "sum": 4116,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 7556
+    },
+    "date": 1798235464053,
+    "duration": 146003,
+    "left": {
+      "bet_amount": 111016,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Black battler",
+      "normal_bettors": 11,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 188092,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 10,
+      "name": "Ultraseven_a",
+      "normal_bettors": 25,
+      "win_streak": 2
+    },
+    "sum": 7556,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 11844
+    },
+    "date": 1798235694256,
+    "duration": 176207,
+    "left": {
+      "bet_amount": 65924,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Kabal umk3",
+      "normal_bettors": 13,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 273312,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 12,
+      "name": "Pocket batman",
+      "normal_bettors": 23,
+      "win_streak": 2
+    },
+    "sum": 11844,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 14583
+    },
+    "date": 1798235920451,
+    "duration": 166200,
+    "left": {
+      "bet_amount": 340667,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 12,
+      "name": "Juggy",
+      "normal_bettors": 27,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 48834,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Kaku",
+      "normal_bettors": 9,
+      "win_streak": 1
+    },
+    "sum": 14583,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
