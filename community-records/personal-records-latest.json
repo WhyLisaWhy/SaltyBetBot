@@ -1161029,5 +1161029,140 @@
     "sum": 148689876,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 23311
+    },
+    "date": 1798218402466,
+    "duration": 140016,
+    "left": {
+      "bet_amount": 503396,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 6,
+      "name": "Nico yazawa",
+      "normal_bettors": 8,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1269287,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Ashimiya_yu",
+      "normal_bettors": 14,
+      "win_streak": -1
+    },
+    "sum": 148654613,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 28814
+    },
+    "date": 1798218566694,
+    "duration": 104242,
+    "left": {
+      "bet_amount": 1201282,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Haggar ex",
+      "normal_bettors": 9,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1175489,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 6,
+      "name": "El stinger",
+      "normal_bettors": 15,
+      "win_streak": -2
+    },
+    "sum": 148663692,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 37704
+    },
+    "date": 1798218722645,
+    "duration": 99994,
+    "left": {
+      "bet_amount": 537266,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Anaroguma",
+      "normal_bettors": 4,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1455522,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 7,
+      "name": "Nocturne",
+      "normal_bettors": 21,
+      "win_streak": -1
+    },
+    "sum": 148691227,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 39869
+    },
+    "date": 1798218876850,
+    "duration": 93987,
+    "left": {
+      "bet_amount": 1035508,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Mewtwo-y",
+      "normal_bettors": 12,
+      "win_streak": -5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1165730,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 7,
+      "name": "Magic dunker EX FF",
+      "normal_bettors": 14,
+      "win_streak": 1
+    },
+    "sum": 148653523,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 248
+    },
+    "date": 1798219053056,
+    "duration": 120205,
+    "left": {
+      "bet_amount": 419660,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Rude spawn",
+      "normal_bettors": 6,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2827351,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 10,
+      "name": "Thau machine",
+      "normal_bettors": 19,
+      "win_streak": 1
+    },
+    "sum": 148696742,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
