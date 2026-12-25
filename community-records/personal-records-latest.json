@@ -1161164,5 +1161164,86 @@
     "sum": 148696742,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 28935
+    },
+    "date": 1798219333246,
+    "duration": 140043,
+    "left": {
+      "bet_amount": 304152,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Akiko EX",
+      "normal_bettors": 6,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1448938,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 6,
+      "name": "Himrio",
+      "normal_bettors": 12,
+      "win_streak": 1
+    },
+    "sum": 148696779,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 33028
+    },
+    "date": 1798219523445,
+    "duration": 130164,
+    "left": {
+      "bet_amount": 1220577,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 7,
+      "name": "King lion ngbc",
+      "normal_bettors": 14,
+      "win_streak": 4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 460339,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Hinako 2k3",
+      "normal_bettors": 9,
+      "win_streak": -2
+    },
+    "sum": 148667844,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 32476
+    },
+    "date": 1798219713454,
+    "duration": 133982,
+    "left": {
+      "bet_amount": 838082,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Juggernaut mvc2",
+      "normal_bettors": 6,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1143538,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 7,
+      "name": "Heart of madness",
+      "normal_bettors": 14,
+      "win_streak": 5
+    },
+    "sum": 148634816,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
