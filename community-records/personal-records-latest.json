@@ -1162541,5 +1162541,140 @@
     "sum": 148630667,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 24761
+    },
+    "date": 1798228288469,
+    "duration": 146216,
+    "left": {
+      "bet_amount": 1250168,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 8,
+      "name": "Elion",
+      "normal_bettors": 12,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1017729,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Always bet kintaro",
+      "normal_bettors": 9,
+      "win_streak": 1
+    },
+    "sum": 148633395,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 6327
+    },
+    "date": 1798228488473,
+    "duration": 140023,
+    "left": {
+      "bet_amount": 2220752,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Real shishioh",
+      "normal_bettors": 14,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 359958,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 4,
+      "name": "Eg-x soulgain",
+      "normal_bettors": 8,
+      "win_streak": 1
+    },
+    "sum": 148663089,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 4436
+    },
+    "date": 1798228598649,
+    "duration": 49977,
+    "left": {
+      "bet_amount": 2571191,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 6,
+      "name": "Gaisei",
+      "normal_bettors": 19,
+      "win_streak": 7
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3222943,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Michael",
+      "normal_bettors": 7,
+      "win_streak": 1
+    },
+    "sum": 148656762,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1798228728652,
+    "duration": 69997,
+    "left": {
+      "bet_amount": 856165,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Tails",
+      "normal_bettors": 13,
+      "win_streak": -9
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 5613132,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 10,
+      "name": "Ranmaru",
+      "normal_bettors": 13,
+      "win_streak": 2
+    },
+    "sum": 148652326,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1284
+    },
+    "date": 1798228868852,
+    "duration": 80000,
+    "left": {
+      "bet_amount": 506526,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Hyo amano",
+      "normal_bettors": 6,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1899595,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 9,
+      "name": "Eg-x soulgain",
+      "normal_bettors": 22,
+      "win_streak": -1
+    },
+    "sum": 148652327,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
