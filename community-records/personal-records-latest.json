@@ -1153986,5 +1153986,111 @@
     "sum": 148079885,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 7014
+    },
+    "date": 1798165884744,
+    "duration": 166079,
+    "left": {
+      "bet_amount": 1642829,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 10,
+      "name": "Reak.f",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 551196,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "No.6 ikazuchi",
+      "normal_bettors": 8,
+      "win_streak": 4
+    },
+    "sum": 148060523,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1798166068855,
+    "duration": 124003,
+    "left": {
+      "bet_amount": 572701,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 4,
+      "name": "Giorno giovanna ge",
+      "normal_bettors": 9,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1383719,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 10,
+      "name": "Original vega",
+      "normal_bettors": 16,
+      "win_streak": 6
+    },
+    "sum": 148053509,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1798166259063,
+    "duration": 134212,
+    "left": {
+      "bet_amount": 711806,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Mr. wheezy",
+      "normal_bettors": 8,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2617471,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 10,
+      "name": "Alpha doll",
+      "normal_bettors": 19,
+      "win_streak": 1
+    },
+    "sum": 148053512,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": "None",
+    "date": 1798166420250,
+    "duration": 101199,
+    "left": {
+      "bet_amount": 98194,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Sagastick negnin",
+      "normal_bettors": 7,
+      "win_streak": -3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 124996,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Demigod meep140",
+      "normal_bettors": 14,
+      "win_streak": 5
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
