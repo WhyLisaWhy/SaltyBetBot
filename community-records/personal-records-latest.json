@@ -1160165,5 +1160165,86 @@
     "sum": 148537308,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 14322
+    },
+    "date": 1798211055954,
+    "duration": 75502,
+    "left": {
+      "bet_amount": 3152494,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 10,
+      "name": "Yuna",
+      "normal_bettors": 17,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 275523,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Custom experimental boring laggy omk beato",
+      "normal_bettors": 3,
+      "win_streak": 4
+    },
+    "sum": 148546093,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 25193
+    },
+    "date": 1798211244851,
+    "duration": 134194,
+    "left": {
+      "bet_amount": 672651,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Rufuu ix",
+      "normal_bettors": 11,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 792746,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 9,
+      "name": "Kibanohara ethica",
+      "normal_bettors": 12,
+      "win_streak": -1
+    },
+    "sum": 148547340,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 18187
+    },
+    "date": 1798211440856,
+    "duration": 135999,
+    "left": {
+      "bet_amount": 603691,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Rascal",
+      "normal_bettors": 6,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3649024,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 9,
+      "name": "Reisen ulil",
+      "normal_bettors": 21,
+      "win_streak": 2
+    },
+    "sum": 148568059,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
