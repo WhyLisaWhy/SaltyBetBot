@@ -1161974,5 +1161974,140 @@
     "sum": 148756182,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 25456
+    },
+    "date": 1798224511453,
+    "duration": 130015,
+    "left": {
+      "bet_amount": 1268616,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Alex",
+      "normal_bettors": 6,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1846854,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 10,
+      "name": "Giant baba",
+      "normal_bettors": 19,
+      "win_streak": -2
+    },
+    "sum": 148734845,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 31343
+    },
+    "date": 1798224681451,
+    "duration": 110000,
+    "left": {
+      "bet_amount": 1146460,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Thin yusuke",
+      "normal_bettors": 11,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 643014,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 6,
+      "name": "Mari",
+      "normal_bettors": 14,
+      "win_streak": -2
+    },
+    "sum": 148709389,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 20818
+    },
+    "date": 1798224871648,
+    "duration": 129996,
+    "left": {
+      "bet_amount": 681100,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Robo-luigi",
+      "normal_bettors": 8,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1200645,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 6,
+      "name": "Batman EX3",
+      "normal_bettors": 17,
+      "win_streak": -1
+    },
+    "sum": 148678046,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 34475
+    },
+    "date": 1798225061850,
+    "duration": 130147,
+    "left": {
+      "bet_amount": 704259,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Anubis polnareff",
+      "normal_bettors": 6,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1168007,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 6,
+      "name": "Zwei EX6",
+      "normal_bettors": 18,
+      "win_streak": -1
+    },
+    "sum": 148657228,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 12972
+    },
+    "date": 1798225217851,
+    "duration": 90002,
+    "left": {
+      "bet_amount": 422161,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Sad claps",
+      "normal_bettors": 7,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2477052,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 9,
+      "name": "Stronk guy",
+      "normal_bettors": 21,
+      "win_streak": 3
+    },
+    "sum": 148622753,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
