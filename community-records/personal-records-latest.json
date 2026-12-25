@@ -1164107,5 +1164107,113 @@
     "sum": 148580229,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 20713
+    },
+    "date": 1798240726253,
+    "duration": 159993,
+    "left": {
+      "bet_amount": 702092,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 5,
+      "name": "Violator",
+      "normal_bettors": 12,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1885870,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 11,
+      "name": "Gate x6",
+      "normal_bettors": 12,
+      "win_streak": -1
+    },
+    "sum": 148582890,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 17307
+    },
+    "date": 1798240896449,
+    "duration": 114152,
+    "left": {
+      "bet_amount": 1058638,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Tannhauser",
+      "normal_bettors": 7,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1188510,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 8,
+      "name": "Kyo kusanagi sp",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "sum": 148562177,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1578
+    },
+    "date": 1798241082678,
+    "duration": 124226,
+    "left": {
+      "bet_amount": 821946,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Demiurgos",
+      "normal_bettors": 8,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1672935,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 8,
+      "name": "MB-02",
+      "normal_bettors": 19,
+      "win_streak": 1
+    },
+    "sum": 148544870,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 22215
+    },
+    "date": 1798241238652,
+    "duration": 99965,
+    "left": {
+      "bet_amount": 663448,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Chin 2002",
+      "normal_bettors": 7,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1114864,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 6,
+      "name": "Felden",
+      "normal_bettors": 18,
+      "win_streak": -1
+    },
+    "sum": 148543292,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
