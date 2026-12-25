@@ -1163648,5 +1163648,86 @@
     "sum": 14583,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 16588
+    },
+    "date": 1798236280709,
+    "duration": 300259,
+    "left": {
+      "bet_amount": 305335,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 10,
+      "name": "Another bomberman",
+      "normal_bettors": 21,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 156841,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 14,
+      "name": "Goku oozaru",
+      "normal_bettors": 13,
+      "win_streak": 2
+    },
+    "sum": 16588,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1798236530864,
+    "duration": 196015,
+    "left": {
+      "bet_amount": 252241,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 11,
+      "name": "Ultraseven_a",
+      "normal_bettors": 24,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 299294,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 11,
+      "name": "Pocket batman",
+      "normal_bettors": 13,
+      "win_streak": 3
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1798236915251,
+    "duration": 324197,
+    "left": {
+      "bet_amount": 452785,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 14,
+      "name": "Juggy",
+      "normal_bettors": 28,
+      "win_streak": 5
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 188400,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Goku oozaru",
+      "normal_bettors": 7,
+      "win_streak": 3
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
