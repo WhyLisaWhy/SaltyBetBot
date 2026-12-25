@@ -1157735,5 +1157735,140 @@
     "sum": 148614418,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 18243
+    },
+    "date": 1798194855658,
+    "duration": 101995,
+    "left": {
+      "bet_amount": 1067552,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 7,
+      "name": "Dhalsim_a",
+      "normal_bettors": 14,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 806095,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Xenophage",
+      "normal_bettors": 10,
+      "win_streak": 1
+    },
+    "sum": 148633830,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1798195019849,
+    "duration": 109996,
+    "left": {
+      "bet_amount": 637329,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "White ranger",
+      "normal_bettors": 9,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2527092,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 10,
+      "name": "Tetsuo shima",
+      "normal_bettors": 17,
+      "win_streak": 0
+    },
+    "sum": 148657456,
+    "tier": "P",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 2298
+    },
+    "date": 1798195196129,
+    "duration": 120275,
+    "left": {
+      "bet_amount": 7056164,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 9,
+      "name": "Raph",
+      "normal_bettors": 18,
+      "win_streak": 0
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 395828,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Picollo p",
+      "normal_bettors": 7,
+      "win_streak": 0
+    },
+    "sum": 148657457,
+    "tier": "P",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 20762
+    },
+    "date": 1798195380256,
+    "duration": 120196,
+    "left": {
+      "bet_amount": 412875,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Neo dark mai",
+      "normal_bettors": 7,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2014967,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 12,
+      "name": "Lilith aileron",
+      "normal_bettors": 18,
+      "win_streak": 2
+    },
+    "sum": 148657586,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1798195556263,
+    "duration": 110016,
+    "left": {
+      "bet_amount": 8864463,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 6,
+      "name": "Brazer",
+      "normal_bettors": 15,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 599671,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Geese EX3",
+      "normal_bettors": 10,
+      "win_streak": -3
+    },
+    "sum": 148661797,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
