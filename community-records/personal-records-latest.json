@@ -1163486,5 +1163486,59 @@
     "sum": 1550,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 2456
+    },
+    "date": 1798234543626,
+    "duration": 210227,
+    "left": {
+      "bet_amount": 165127,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 10,
+      "name": "Kaku",
+      "normal_bettors": 31,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 50038,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Cyborg EX",
+      "normal_bettors": 8,
+      "win_streak": 3
+    },
+    "sum": 2456,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 3190
+    },
+    "date": 1798234823652,
+    "duration": 220199,
+    "left": {
+      "bet_amount": 186794,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 11,
+      "name": "Another bomberman",
+      "normal_bettors": 26,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 55094,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Felden",
+      "normal_bettors": 9,
+      "win_streak": 1
+    },
+    "sum": 3190,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
