@@ -1157870,5 +1157870,113 @@
     "sum": 148661797,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 28764
+    },
+    "date": 1798195716836,
+    "duration": 100368,
+    "left": {
+      "bet_amount": 4716910,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 10,
+      "name": "Mecha sonic",
+      "normal_bettors": 21,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 532796,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Android 18 EX3",
+      "normal_bettors": 9,
+      "win_streak": 1
+    },
+    "sum": 148661798,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 32549
+    },
+    "date": 1798195896654,
+    "duration": 120179,
+    "left": {
+      "bet_amount": 1345973,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 7,
+      "name": "Suzushina yuriko",
+      "normal_bettors": 14,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 604072,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Setsuna 02um",
+      "normal_bettors": 11,
+      "win_streak": 2
+    },
+    "sum": 148665028,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 35184
+    },
+    "date": 1798196030650,
+    "duration": 80002,
+    "left": {
+      "bet_amount": 1300635,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 8,
+      "name": "Sundown-kid",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 793329,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Skater",
+      "normal_bettors": 8,
+      "win_streak": -2
+    },
+    "sum": 148679292,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 7876
+    },
+    "date": 1798196196851,
+    "duration": 106199,
+    "left": {
+      "bet_amount": 409958,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Deluxe lin",
+      "normal_bettors": 6,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1593101,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 10,
+      "name": "Ohga",
+      "normal_bettors": 19,
+      "win_streak": -2
+    },
+    "sum": 148644108,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
