@@ -1156009,5 +1156009,86 @@
     "sum": 148344872,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 21216
+    },
+    "date": 1798181399069,
+    "duration": 156224,
+    "left": {
+      "bet_amount": 1130067,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 6,
+      "name": "N-len",
+      "normal_bettors": 10,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1048191,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 10,
+      "name": "Meteor",
+      "normal_bettors": 8,
+      "win_streak": -1
+    },
+    "sum": 148344871,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 971
+    },
+    "date": 1798181603052,
+    "duration": 143995,
+    "left": {
+      "bet_amount": 6663114,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 18,
+      "name": "Foreigner",
+      "normal_bettors": 22,
+      "win_streak": 10
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 348883,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Battler ushiromiya",
+      "normal_bettors": 5,
+      "win_streak": -3
+    },
+    "sum": 148323655,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 25911
+    },
+    "date": 1798181873253,
+    "duration": 210000,
+    "left": {
+      "bet_amount": 1633838,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 11,
+      "name": "Lion(coh)",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1221769,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Heavy rob",
+      "normal_bettors": 9,
+      "win_streak": -12
+    },
+    "sum": 148322684,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
