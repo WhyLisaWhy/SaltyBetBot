@@ -1159247,5 +1159247,113 @@
     "sum": 148678240,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 3490
+    },
+    "date": 1798204825666,
+    "duration": 150003,
+    "left": {
+      "bet_amount": 1204655,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 6,
+      "name": "TheThing",
+      "normal_bettors": 17,
+      "win_streak": 7
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2292513,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Ryu mythos",
+      "normal_bettors": 10,
+      "win_streak": -4
+    },
+    "sum": 148700323,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 145
+    },
+    "date": 1798204985852,
+    "duration": 106047,
+    "left": {
+      "bet_amount": 2583493,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 8,
+      "name": "Maxim kischine",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 677871,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Bulleta pots",
+      "normal_bettors": 11,
+      "win_streak": -3
+    },
+    "sum": 148696833,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 35083
+    },
+    "date": 1798205125856,
+    "duration": 85987,
+    "left": {
+      "bet_amount": 2068422,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 11,
+      "name": "Last fencer",
+      "normal_bettors": 21,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 566858,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Fio germi",
+      "normal_bettors": 6,
+      "win_streak": -1
+    },
+    "sum": 148696872,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 28732
+    },
+    "date": 1798205256054,
+    "duration": 74203,
+    "left": {
+      "bet_amount": 1643181,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 9,
+      "name": "Death adder",
+      "normal_bettors": 15,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 643187,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Demonica",
+      "normal_bettors": 12,
+      "win_streak": -1
+    },
+    "sum": 148706327,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
