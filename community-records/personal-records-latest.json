@@ -1169912,5 +1169912,59 @@
     "sum": 1846,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 2123
+    },
+    "date": 1798284847250,
+    "duration": 170201,
+    "left": {
+      "bet_amount": 76874,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Ayatane michitaka",
+      "normal_bettors": 3,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 483223,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 20,
+      "name": "Miyabi",
+      "normal_bettors": 30,
+      "win_streak": 5
+    },
+    "sum": 2123,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1798285081260,
+    "duration": 174009,
+    "left": {
+      "bet_amount": 504903,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 21,
+      "name": "Johnny(ac)",
+      "normal_bettors": 26,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 260761,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Ayatane michitaka",
+      "normal_bettors": 6,
+      "win_streak": 2
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
