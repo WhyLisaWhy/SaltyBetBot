@@ -1166753,5 +1166753,86 @@
     "sum": 1808,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1798258770653,
+    "duration": 396384,
+    "left": {
+      "bet_amount": 394246,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 17,
+      "name": "Alien warrior",
+      "normal_bettors": 36,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 138133,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 15,
+      "name": "Mvc meep!?",
+      "normal_bettors": 15,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1798258960850,
+    "duration": 124197,
+    "left": {
+      "bet_amount": 342399,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Kamen rider drive",
+      "normal_bettors": 18,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 517538,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 23,
+      "name": "Elion",
+      "normal_bettors": 32,
+      "win_streak": 2
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 2573
+    },
+    "date": 1798259251057,
+    "duration": 234200,
+    "left": {
+      "bet_amount": 398346,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 15,
+      "name": "Emeralda kasim",
+      "normal_bettors": 25,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 442278,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 16,
+      "name": "Mvc meep!?",
+      "normal_bettors": 21,
+      "win_streak": 2
+    },
+    "sum": 2573,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
