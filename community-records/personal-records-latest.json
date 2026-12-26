@@ -1165511,5 +1165511,140 @@
     "sum": 148588258,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 21265
+    },
+    "date": 1798249685452,
+    "duration": 99998,
+    "left": {
+      "bet_amount": 639405,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Game master",
+      "normal_bettors": 7,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1815680,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 9,
+      "name": "Mango sentinel",
+      "normal_bettors": 23,
+      "win_streak": 3
+    },
+    "sum": 148592025,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 17699
+    },
+    "date": 1798249951658,
+    "duration": 206201,
+    "left": {
+      "bet_amount": 1319586,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 9,
+      "name": "Psylocke EX2",
+      "normal_bettors": 15,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 874376,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Qt3.14 iroha",
+      "normal_bettors": 8,
+      "win_streak": -9
+    },
+    "sum": 148570760,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1822
+    },
+    "date": 1798250111853,
+    "duration": 104201,
+    "left": {
+      "bet_amount": 682245,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Chun-li ssf2x",
+      "normal_bettors": 8,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2230608,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 9,
+      "name": "Shin aomizu",
+      "normal_bettors": 18,
+      "win_streak": -1
+    },
+    "sum": 148596941,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1798250342117,
+    "duration": 170265,
+    "left": {
+      "bet_amount": 862998,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Zhenhua lou",
+      "normal_bettors": 4,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1415827,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 7,
+      "name": "Sakuya ex",
+      "normal_bettors": 20,
+      "win_streak": -1
+    },
+    "sum": 148597498,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 29086
+    },
+    "date": 1798250532050,
+    "duration": 129996,
+    "left": {
+      "bet_amount": 695277,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Shiena bee",
+      "normal_bettors": 5,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2737856,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 10,
+      "name": "Most evil ryu",
+      "normal_bettors": 23,
+      "win_streak": -1
+    },
+    "sum": 148597500,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
