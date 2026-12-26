@@ -1171154,5 +1171154,86 @@
     "sum": 148801615,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 35702
+    },
+    "date": 1798294060453,
+    "duration": 194202,
+    "left": {
+      "bet_amount": 1859387,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 9,
+      "name": "Mvc3 alice buster",
+      "normal_bettors": 20,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 353723,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Kim EX",
+      "normal_bettors": 4,
+      "win_streak": -3
+    },
+    "sum": 148777454,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 4509
+    },
+    "date": 1798294432851,
+    "duration": 130197,
+    "left": {
+      "bet_amount": 409972,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Lunatic kaguya",
+      "normal_bettors": 5,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3092398,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 9,
+      "name": "Servant emiya",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "sum": 148784118,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 21730
+    },
+    "date": 1798294562853,
+    "duration": 66001,
+    "left": {
+      "bet_amount": 476954,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Azusa hinomori",
+      "normal_bettors": 7,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1430939,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 8,
+      "name": "Invoker",
+      "normal_bettors": 17,
+      "win_streak": 1
+    },
+    "sum": 148784715,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
