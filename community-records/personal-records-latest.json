@@ -1166375,5 +1166375,113 @@
     "sum": 148818327,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 36952
+    },
+    "date": 1798255155858,
+    "duration": 76206,
+    "left": {
+      "bet_amount": 1120306,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 9,
+      "name": "O.zero-prominence",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 738620,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Elena_n",
+      "normal_bettors": 14,
+      "win_streak": -1
+    },
+    "sum": 148818772,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 42602
+    },
+    "date": 1798255315856,
+    "duration": 100003,
+    "left": {
+      "bet_amount": 1288812,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 8,
+      "name": "Godzilla(gb)",
+      "normal_bettors": 25,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1107094,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 10,
+      "name": "Krizalid N",
+      "normal_bettors": 11,
+      "win_streak": -4
+    },
+    "sum": 148781820,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 24193
+    },
+    "date": 1798255474056,
+    "duration": 98004,
+    "left": {
+      "bet_amount": 1782196,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 10,
+      "name": "Foz",
+      "normal_bettors": 20,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 424172,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Ronove",
+      "normal_bettors": 8,
+      "win_streak": -1
+    },
+    "sum": 148739218,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1798255940454,
+    "duration": 190204,
+    "left": {
+      "bet_amount": 53639,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Kamen rider drive",
+      "normal_bettors": 14,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 126368,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 15,
+      "name": "Giorno giovanna ge",
+      "normal_bettors": 32,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
