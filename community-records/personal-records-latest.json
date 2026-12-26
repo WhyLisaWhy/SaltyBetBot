@@ -1173908,5 +1173908,113 @@
     "sum": 148600234,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 5731
+    },
+    "date": 1798314592860,
+    "duration": 134211,
+    "left": {
+      "bet_amount": 678436,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Angel-kofm",
+      "normal_bettors": 6,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1620281,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 10,
+      "name": "Shin akuma",
+      "normal_bettors": 22,
+      "win_streak": -1
+    },
+    "sum": 148600236,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 21373
+    },
+    "date": 1798314765051,
+    "duration": 112199,
+    "left": {
+      "bet_amount": 1514855,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Charlie frost",
+      "normal_bettors": 11,
+      "win_streak": -6
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2220855,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 9,
+      "name": "Scathach",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "sum": 148602628,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1830
+    },
+    "date": 1798314929050,
+    "duration": 109995,
+    "left": {
+      "bet_amount": 5483145,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 10,
+      "name": "Black widow EX",
+      "normal_bettors": 21,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 459082,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Turles",
+      "normal_bettors": 7,
+      "win_streak": 6
+    },
+    "sum": 148617068,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 24951
+    },
+    "date": 1798315075250,
+    "duration": 85996,
+    "left": {
+      "bet_amount": 1979300,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 10,
+      "name": "Deluxe tetsu yatogi",
+      "normal_bettors": 24,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 614028,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Tetsu yatogi",
+      "normal_bettors": 10,
+      "win_streak": 1
+    },
+    "sum": 148617222,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
