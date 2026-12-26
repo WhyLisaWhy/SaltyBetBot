@@ -1175852,5 +1175852,113 @@
     "sum": 1550,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 3115
+    },
+    "date": 1798327859450,
+    "duration": 204194,
+    "left": {
+      "bet_amount": 61493,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Anna kyoyama",
+      "normal_bettors": 8,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 292630,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 14,
+      "name": "Ralsei",
+      "normal_bettors": 36,
+      "win_streak": 1
+    },
+    "sum": 3115,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1798328075654,
+    "duration": 156203,
+    "left": {
+      "bet_amount": 159404,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Veigue_lungberg",
+      "normal_bettors": 10,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 245022,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 14,
+      "name": "Altima",
+      "normal_bettors": 31,
+      "win_streak": 2
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 2553
+    },
+    "date": 1798328335854,
+    "duration": 200202,
+    "left": {
+      "bet_amount": 89671,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Terry bogard",
+      "normal_bettors": 12,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 257146,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 16,
+      "name": "Mary EX3",
+      "normal_bettors": 33,
+      "win_streak": 2
+    },
+    "sum": 2553,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 3435
+    },
+    "date": 1798328566049,
+    "duration": 176199,
+    "left": {
+      "bet_amount": 354787,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 15,
+      "name": "Mask the griffon",
+      "normal_bettors": 31,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 76915,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Task force batman",
+      "normal_bettors": 10,
+      "win_streak": 1
+    },
+    "sum": 3435,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
