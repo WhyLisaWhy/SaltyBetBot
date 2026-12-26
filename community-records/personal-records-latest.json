@@ -1173260,5 +1173260,113 @@
     "sum": 148707656,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 13536
+    },
+    "date": 1798310081251,
+    "duration": 194201,
+    "left": {
+      "bet_amount": 8439910,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 9,
+      "name": "Yuri di aaaaaaa",
+      "normal_bettors": 20,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 396905,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Bra",
+      "normal_bettors": 7,
+      "win_streak": -1
+    },
+    "sum": 148707655,
+    "tier": "P",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 14482
+    },
+    "date": 1798310247452,
+    "duration": 110185,
+    "left": {
+      "bet_amount": 1722165,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 7,
+      "name": "Scorpion umk3",
+      "normal_bettors": 19,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 632702,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 10,
+      "name": "Extreme vegeta",
+      "normal_bettors": 9,
+      "win_streak": -8
+    },
+    "sum": 148708291,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 35762
+    },
+    "date": 1798310411455,
+    "duration": 110002,
+    "left": {
+      "bet_amount": 723351,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 9,
+      "name": "Shadow geist",
+      "normal_bettors": 6,
+      "win_streak": -5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1168433,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 7,
+      "name": "Reaper",
+      "normal_bettors": 22,
+      "win_streak": 2
+    },
+    "sum": 148713568,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 19708
+    },
+    "date": 1798310607653,
+    "duration": 136004,
+    "left": {
+      "bet_amount": 595712,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 8,
+      "name": "Joshua bright",
+      "normal_bettors": 9,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1203541,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 7,
+      "name": "Timothy hawk",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "sum": 148677806,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
