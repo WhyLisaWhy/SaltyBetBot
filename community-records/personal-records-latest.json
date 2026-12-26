@@ -1172828,5 +1172828,86 @@
     "sum": 7496,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 8452
+    },
+    "date": 1798305719867,
+    "duration": 190215,
+    "left": {
+      "bet_amount": 44882,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Kamen rider para-dx",
+      "normal_bettors": 9,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 316451,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 14,
+      "name": "Airi",
+      "normal_bettors": 32,
+      "win_streak": -2
+    },
+    "sum": 8452,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 9620
+    },
+    "date": 1798305990052,
+    "duration": 210197,
+    "left": {
+      "bet_amount": 135910,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 6,
+      "name": "Klonoa",
+      "normal_bettors": 22,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 266667,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 9,
+      "name": "Code k",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "sum": 9620,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 14353
+    },
+    "date": 1798306226251,
+    "duration": 180198,
+    "left": {
+      "bet_amount": 38691,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Turkey",
+      "normal_bettors": 8,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 385575,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 11,
+      "name": "Harpy eagle",
+      "normal_bettors": 29,
+      "win_streak": 4
+    },
+    "sum": 14353,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
