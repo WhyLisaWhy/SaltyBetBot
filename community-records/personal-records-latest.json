@@ -1166483,5 +1166483,113 @@
     "sum": 1550,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1798256106665,
+    "duration": 110204,
+    "left": {
+      "bet_amount": 200240,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 16,
+      "name": "Tiger mask 0d",
+      "normal_bettors": 33,
+      "win_streak": -4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 78193,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Seth ex",
+      "normal_bettors": 11,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 2151
+    },
+    "date": 1798256280651,
+    "duration": 114000,
+    "left": {
+      "bet_amount": 101116,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Starsavior",
+      "normal_bettors": 9,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 182504,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 13,
+      "name": "Elion",
+      "normal_bettors": 36,
+      "win_streak": -1
+    },
+    "sum": 2151,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 3329
+    },
+    "date": 1798256482851,
+    "duration": 140179,
+    "left": {
+      "bet_amount": 202639,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 15,
+      "name": "Vayeate",
+      "normal_bettors": 30,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 154751,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Damian shade",
+      "normal_bettors": 14,
+      "win_streak": -14
+    },
+    "sum": 3329,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1798256783053,
+    "duration": 246202,
+    "left": {
+      "bet_amount": 232852,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 14,
+      "name": "Emeralda kasim",
+      "normal_bettors": 29,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 125616,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Geisya",
+      "normal_bettors": 12,
+      "win_streak": -1
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
