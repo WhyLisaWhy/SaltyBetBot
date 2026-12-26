@@ -1166240,5 +1166240,140 @@
     "sum": 148662191,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 22420
+    },
+    "date": 1798254219045,
+    "duration": 95995,
+    "left": {
+      "bet_amount": 3558013,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 10,
+      "name": "Kukulkan",
+      "normal_bettors": 21,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 802235,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Rb2bob",
+      "normal_bettors": 12,
+      "win_streak": -11
+    },
+    "sum": 148653701,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1798254499253,
+    "duration": 226181,
+    "left": {
+      "bet_amount": 2594214,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 11,
+      "name": "Insane hiryu",
+      "normal_bettors": 16,
+      "win_streak": 0
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1037442,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 6,
+      "name": "Bingo the chao",
+      "normal_bettors": 13,
+      "win_streak": -1
+    },
+    "sum": 148658725,
+    "tier": "P",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 27224
+    },
+    "date": 1798254703452,
+    "duration": 140199,
+    "left": {
+      "bet_amount": 1417098,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 11,
+      "name": "Twin nina",
+      "normal_bettors": 26,
+      "win_streak": 5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2147706,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Tenkochan EX",
+      "normal_bettors": 7,
+      "win_streak": 1
+    },
+    "sum": 148658726,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 36362
+    },
+    "date": 1798254879653,
+    "duration": 116203,
+    "left": {
+      "bet_amount": 1794879,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 11,
+      "name": "Ramparudo",
+      "normal_bettors": 21,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 511546,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Raidou",
+      "normal_bettors": 11,
+      "win_streak": -1
+    },
+    "sum": 148699209,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 2415
+    },
+    "date": 1798255019650,
+    "duration": 80000,
+    "left": {
+      "bet_amount": 630127,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Eyelina",
+      "normal_bettors": 8,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3424396,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 14,
+      "name": "Rugal bernstein",
+      "normal_bettors": 29,
+      "win_streak": 1
+    },
+    "sum": 148818327,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
