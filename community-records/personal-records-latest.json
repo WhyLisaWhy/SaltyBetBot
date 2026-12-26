@@ -1166591,5 +1166591,59 @@
     "sum": 1550,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 2381
+    },
+    "date": 1798257093257,
+    "duration": 250206,
+    "left": {
+      "bet_amount": 406060,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 22,
+      "name": "Rin_tohsaka",
+      "normal_bettors": 35,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 35833,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Gaoh kyougoku hinowanokami",
+      "normal_bettors": 11,
+      "win_streak": -1
+    },
+    "sum": 2381,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 2590
+    },
+    "date": 1798257307454,
+    "duration": 160001,
+    "left": {
+      "bet_amount": 223362,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 13,
+      "name": "Alien warrior",
+      "normal_bettors": 33,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 142509,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 11,
+      "name": "Ryoga hibiki",
+      "normal_bettors": 14,
+      "win_streak": 2
+    },
+    "sum": 2590,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
