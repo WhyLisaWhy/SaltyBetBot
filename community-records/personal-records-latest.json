@@ -1164701,5 +1164701,86 @@
     "sum": 148543692,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 42440
+    },
+    "date": 1798244477277,
+    "duration": 119091,
+    "left": {
+      "bet_amount": 1456509,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Rai ex",
+      "normal_bettors": 13,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 837279,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 8,
+      "name": "Godzilla EX",
+      "normal_bettors": 17,
+      "win_streak": 6
+    },
+    "sum": 148546504,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 4443
+    },
+    "date": 1798244747453,
+    "duration": 214208,
+    "left": {
+      "bet_amount": 3047128,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 7,
+      "name": "True lotus master",
+      "normal_bettors": 27,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 608764,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Ssj three broli",
+      "normal_bettors": 6,
+      "win_streak": -2
+    },
+    "sum": 148616770,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 24422
+    },
+    "date": 1798244999649,
+    "duration": 189998,
+    "left": {
+      "bet_amount": 1294961,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 9,
+      "name": "Momomeno",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1160456,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Hero m",
+      "normal_bettors": 13,
+      "win_streak": -1
+    },
+    "sum": 148612327,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
