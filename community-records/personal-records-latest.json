@@ -1171964,5 +1171964,113 @@
     "sum": 148800971,
     "tier": "X",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 12003
+    },
+    "date": 1798299380889,
+    "duration": 110239,
+    "left": {
+      "bet_amount": 478857,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Nyamo EX",
+      "normal_bettors": 7,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1383909,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 6,
+      "name": "Mike macho haggar",
+      "normal_bettors": 22,
+      "win_streak": 6
+    },
+    "sum": 148811334,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 35919
+    },
+    "date": 1798299534851,
+    "duration": 93973,
+    "left": {
+      "bet_amount": 642745,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Elias patrick v1.55",
+      "normal_bettors": 7,
+      "win_streak": -5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1257113,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 7,
+      "name": "Kubiwatuki_kemono",
+      "normal_bettors": 20,
+      "win_streak": 3
+    },
+    "sum": 148815452,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 18255
+    },
+    "date": 1798299701054,
+    "duration": 106204,
+    "left": {
+      "bet_amount": 472964,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Mr.mannequin",
+      "normal_bettors": 7,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1915393,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 10,
+      "name": "Lyndis",
+      "normal_bettors": 16,
+      "win_streak": -2
+    },
+    "sum": 148779533,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1440
+    },
+    "date": 1798299901057,
+    "duration": 146002,
+    "left": {
+      "bet_amount": 2484972,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 8,
+      "name": "Bio spark",
+      "normal_bettors": 16,
+      "win_streak": 0
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 562179,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 8,
+      "name": "Kevin",
+      "normal_bettors": 11,
+      "win_streak": -1
+    },
+    "sum": 148783999,
+    "tier": "P",
+    "winner": "Left"
   }
 ]
