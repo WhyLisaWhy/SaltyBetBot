@@ -1166834,5 +1166834,32 @@
     "sum": 2573,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1798259662227,
+    "duration": 351173,
+    "left": {
+      "bet_amount": 623503,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 16,
+      "name": "Elion",
+      "normal_bettors": 31,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 249158,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Emeralda kasim",
+      "normal_bettors": 17,
+      "win_streak": 4
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
