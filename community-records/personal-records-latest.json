@@ -1164944,5 +1164944,140 @@
     "sum": 148614510,
     "tier": "P",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1798246170644,
+    "duration": 109990,
+    "left": {
+      "bet_amount": 473911,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Nami mvc",
+      "normal_bettors": 6,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 5620337,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 15,
+      "name": "Flan-b",
+      "normal_bettors": 21,
+      "win_streak": 6
+    },
+    "sum": 148614699,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 37329
+    },
+    "date": 1798246336852,
+    "duration": 106179,
+    "left": {
+      "bet_amount": 832079,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 9,
+      "name": "Maraiah",
+      "normal_bettors": 5,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1414185,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Hon-fu rb2",
+      "normal_bettors": 15,
+      "win_streak": -4
+    },
+    "sum": 148614700,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1879
+    },
+    "date": 1798246591050,
+    "duration": 194198,
+    "left": {
+      "bet_amount": 2484327,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 9,
+      "name": "Rogue SP",
+      "normal_bettors": 15,
+      "win_streak": 0
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1131006,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Nyakko",
+      "normal_bettors": 9,
+      "win_streak": 0
+    },
+    "sum": 148577371,
+    "tier": "P",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 12738
+    },
+    "date": 1798246751053,
+    "duration": 100001,
+    "left": {
+      "bet_amount": 818065,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Sanada yukimura_ch",
+      "normal_bettors": 6,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3395513,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 13,
+      "name": "Dies",
+      "normal_bettors": 23,
+      "win_streak": -1
+    },
+    "sum": 148578226,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 2407
+    },
+    "date": 1798246933283,
+    "duration": 126032,
+    "left": {
+      "bet_amount": 489722,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Arcade burnov",
+      "normal_bettors": 10,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2486262,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 15,
+      "name": "Megamami EX2",
+      "normal_bettors": 17,
+      "win_streak": 14
+    },
+    "sum": 148581284,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
