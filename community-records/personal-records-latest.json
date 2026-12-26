@@ -1166645,5 +1166645,113 @@
     "sum": 2590,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 4224
+    },
+    "date": 1798257669846,
+    "duration": 302394,
+    "left": {
+      "bet_amount": 310210,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 11,
+      "name": "Mvc meep!?",
+      "normal_bettors": 25,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 156486,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 11,
+      "name": "Iggy ex",
+      "normal_bettors": 23,
+      "win_streak": 1
+    },
+    "sum": 4224,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 6327
+    },
+    "date": 1798257894050,
+    "duration": 159307,
+    "left": {
+      "bet_amount": 67973,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Kamen rider drive",
+      "normal_bettors": 13,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 470312,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 15,
+      "name": "Tiger mask 0d",
+      "normal_bettors": 37,
+      "win_streak": 1
+    },
+    "sum": 6327,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1798258060248,
+    "duration": 106198,
+    "left": {
+      "bet_amount": 622470,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 22,
+      "name": "Elion",
+      "normal_bettors": 37,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 103474,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Damian shade",
+      "normal_bettors": 10,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1808
+    },
+    "date": 1798258320252,
+    "duration": 200001,
+    "left": {
+      "bet_amount": 234501,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Emeralda kasim",
+      "normal_bettors": 12,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 378702,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 18,
+      "name": "Rin_tohsaka",
+      "normal_bettors": 38,
+      "win_streak": 2
+    },
+    "sum": 1808,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
