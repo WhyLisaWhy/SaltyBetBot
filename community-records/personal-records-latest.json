@@ -1165079,5 +1165079,140 @@
     "sum": 148581284,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1798247057452,
+    "duration": 70198,
+    "left": {
+      "bet_amount": 347528,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Nes mario",
+      "normal_bettors": 8,
+      "win_streak": -7
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 5756228,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 14,
+      "name": "Katana 2097",
+      "normal_bettors": 21,
+      "win_streak": -1
+    },
+    "sum": 148581758,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 16654
+    },
+    "date": 1798247237454,
+    "duration": 115641,
+    "left": {
+      "bet_amount": 3658356,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 12,
+      "name": "Matou sakura EX",
+      "normal_bettors": 21,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 421039,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Kyo kusanagi 95",
+      "normal_bettors": 6,
+      "win_streak": -1
+    },
+    "sum": 148581759,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 24868
+    },
+    "date": 1798247377653,
+    "duration": 86189,
+    "left": {
+      "bet_amount": 1296077,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 6,
+      "name": "Dokuganp",
+      "normal_bettors": 19,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1119043,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Black cat",
+      "normal_bettors": 6,
+      "win_streak": -2
+    },
+    "sum": 148565105,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 29010
+    },
+    "date": 1798247593847,
+    "duration": 160196,
+    "left": {
+      "bet_amount": 1154705,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Kendo&kyudo",
+      "normal_bettors": 12,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1179237,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 9,
+      "name": "Model z",
+      "normal_bettors": 11,
+      "win_streak": -1
+    },
+    "sum": 148586173,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 8960
+    },
+    "date": 1798247727851,
+    "duration": 73997,
+    "left": {
+      "bet_amount": 2441673,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 10,
+      "name": "M. bison",
+      "normal_bettors": 18,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 345222,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Zero tifa",
+      "normal_bettors": 6,
+      "win_streak": 2
+    },
+    "sum": 148613898,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
