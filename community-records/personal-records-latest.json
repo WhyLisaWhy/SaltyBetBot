@@ -1172909,5 +1172909,113 @@
     "sum": 14353,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 15742
+    },
+    "date": 1798306450453,
+    "duration": 164203,
+    "left": {
+      "bet_amount": 396791,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 10,
+      "name": "Masked rider kabuto",
+      "normal_bettors": 28,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 57007,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Chris redfield",
+      "normal_bettors": 10,
+      "win_streak": 1
+    },
+    "sum": 15742,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1798306646455,
+    "duration": 136002,
+    "left": {
+      "bet_amount": 290383,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 17,
+      "name": "Cammy pots",
+      "normal_bettors": 23,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 237899,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Airi",
+      "normal_bettors": 15,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 2814
+    },
+    "date": 1798306840650,
+    "duration": 133999,
+    "left": {
+      "bet_amount": 205146,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Code k",
+      "normal_bettors": 12,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 411467,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 14,
+      "name": "Harpy eagle",
+      "normal_bettors": 29,
+      "win_streak": 5
+    },
+    "sum": 2814,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1798307036853,
+    "duration": 136201,
+    "left": {
+      "bet_amount": 168501,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Chris redfield",
+      "normal_bettors": 14,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 511868,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 16,
+      "name": "Cammy pots",
+      "normal_bettors": 24,
+      "win_streak": 5
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
