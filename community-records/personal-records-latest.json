@@ -1175771,5 +1175771,86 @@
     "sum": 1550,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1798327038651,
+    "duration": 185999,
+    "left": {
+      "bet_amount": 48860,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Agito bbb",
+      "normal_bettors": 8,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 193589,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 16,
+      "name": "9",
+      "normal_bettors": 40,
+      "win_streak": -3
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1798327359050,
+    "duration": 256198,
+    "left": {
+      "bet_amount": 136790,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 11,
+      "name": "Jotaro kujo (part 4)",
+      "normal_bettors": 33,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 98873,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Agrias",
+      "normal_bettors": 12,
+      "win_streak": 0
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1798327595051,
+    "duration": 181981,
+    "left": {
+      "bet_amount": 218912,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Sayia-f",
+      "normal_bettors": 13,
+      "win_streak": 5
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 215392,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 10,
+      "name": "Killa and ren",
+      "normal_bettors": 31,
+      "win_streak": 2
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
