@@ -1170128,5 +1170128,140 @@
     "sum": 148769575,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 25309
+    },
+    "date": 1798287685467,
+    "duration": 120018,
+    "left": {
+      "bet_amount": 352068,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Mizuka tank",
+      "normal_bettors": 5,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1942390,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 9,
+      "name": "Naruhodokun",
+      "normal_bettors": 18,
+      "win_streak": 2
+    },
+    "sum": 148746603,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 18138
+    },
+    "date": 1798287861650,
+    "duration": 110200,
+    "left": {
+      "bet_amount": 4935451,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 7,
+      "name": "Koumakan reisen",
+      "normal_bettors": 20,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 336605,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Ka(sa)in r. heinlein",
+      "normal_bettors": 5,
+      "win_streak": -1
+    },
+    "sum": 148721294,
+    "tier": "X",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 4002
+    },
+    "date": 1798288127851,
+    "duration": 206202,
+    "left": {
+      "bet_amount": 1993050,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Dante M",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 358003,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Rydia EX3",
+      "normal_bettors": 5,
+      "win_streak": 1
+    },
+    "sum": 148722527,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 28647
+    },
+    "date": 1798288288071,
+    "duration": 96219,
+    "left": {
+      "bet_amount": 681578,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 9,
+      "name": "Scathach",
+      "normal_bettors": 3,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1209028,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 6,
+      "name": "Dlanor a. knox kb",
+      "normal_bettors": 19,
+      "win_streak": 3
+    },
+    "sum": 148723245,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 10340
+    },
+    "date": 1798288438052,
+    "duration": 90003,
+    "left": {
+      "bet_amount": 678858,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Miu kurosaki",
+      "normal_bettors": 5,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1196509,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 7,
+      "name": "Akira",
+      "normal_bettors": 19,
+      "win_streak": 1
+    },
+    "sum": 148694598,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
