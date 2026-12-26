@@ -1173017,5 +1173017,32 @@
     "sum": 1550,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 2059
+    },
+    "date": 1798307354848,
+    "duration": 261997,
+    "left": {
+      "bet_amount": 152752,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Code k",
+      "normal_bettors": 17,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 665524,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 23,
+      "name": "Cammy pots",
+      "normal_bettors": 20,
+      "win_streak": 5
+    },
+    "sum": 2059,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
