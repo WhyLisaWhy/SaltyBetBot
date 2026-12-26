@@ -1173638,5 +1173638,113 @@
     "sum": 148642185,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 13313
+    },
+    "date": 1798312795451,
+    "duration": 84199,
+    "left": {
+      "bet_amount": 1875003,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 8,
+      "name": "Pickle",
+      "normal_bettors": 24,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 612185,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Assassin",
+      "normal_bettors": 6,
+      "win_streak": -3
+    },
+    "sum": 148617821,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 27576
+    },
+    "date": 1798313001652,
+    "duration": 140163,
+    "left": {
+      "bet_amount": 564892,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 7,
+      "name": "Blair dame n",
+      "normal_bettors": 14,
+      "win_streak": 6
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1283066,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 10,
+      "name": "George",
+      "normal_bettors": 10,
+      "win_streak": -3
+    },
+    "sum": 148622138,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 7346
+    },
+    "date": 1798313095652,
+    "duration": 50001,
+    "left": {
+      "bet_amount": 1710549,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 7,
+      "name": "Snakeeyes",
+      "normal_bettors": 23,
+      "win_streak": 4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 566356,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Gertrud",
+      "normal_bettors": 5,
+      "win_streak": -3
+    },
+    "sum": 148594562,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 21663
+    },
+    "date": 1798313231652,
+    "duration": 76001,
+    "left": {
+      "bet_amount": 674520,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Skapokan",
+      "normal_bettors": 10,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1509365,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 11,
+      "name": "Selley",
+      "normal_bettors": 16,
+      "win_streak": -2
+    },
+    "sum": 148587216,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
