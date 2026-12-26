@@ -1172369,5 +1172369,113 @@
     "sum": 148719994,
     "tier": "X",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 15956
+    },
+    "date": 1798302018880,
+    "duration": 154227,
+    "left": {
+      "bet_amount": 501350,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Orochi lightning shermie",
+      "normal_bettors": 8,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1210281,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 7,
+      "name": "Yuki ex EX3",
+      "normal_bettors": 16,
+      "win_streak": -4
+    },
+    "sum": 148725672,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 33622
+    },
+    "date": 1798302164852,
+    "duration": 85947,
+    "left": {
+      "bet_amount": 380659,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Yu-lan",
+      "normal_bettors": 7,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1425815,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 10,
+      "name": "Souji kusanagi",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "sum": 148732196,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1798302329054,
+    "duration": 110000,
+    "left": {
+      "bet_amount": 1547729,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 10,
+      "name": "Jilche",
+      "normal_bettors": 14,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 749532,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 5,
+      "name": "Shion-kofm",
+      "normal_bettors": 10,
+      "win_streak": -1
+    },
+    "sum": 148698574,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 40976
+    },
+    "date": 1798302499251,
+    "duration": 110198,
+    "left": {
+      "bet_amount": 949885,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 6,
+      "name": "Zangief maskered",
+      "normal_bettors": 12,
+      "win_streak": -5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 612341,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "M.bison sf2ww",
+      "normal_bettors": 16,
+      "win_streak": -5
+    },
+    "sum": 148698573,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
