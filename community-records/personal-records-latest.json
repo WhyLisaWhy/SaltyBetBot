@@ -1166861,5 +1166861,86 @@
     "sum": 1550,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 24482
+    },
+    "date": 1798264469250,
+    "duration": 44197,
+    "left": {
+      "bet_amount": 1061809,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 6,
+      "name": "Azazel",
+      "normal_bettors": 14,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 779904,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 10,
+      "name": "Cammy EX3",
+      "normal_bettors": 8,
+      "win_streak": 2
+    },
+    "sum": 148746448,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 11869
+    },
+    "date": 1798264635251,
+    "duration": 106000,
+    "left": {
+      "bet_amount": 464774,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Xehrnyth",
+      "normal_bettors": 5,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2930437,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 9,
+      "name": "Dr. nucleus",
+      "normal_bettors": 20,
+      "win_streak": -1
+    },
+    "sum": 148778765,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 28097
+    },
+    "date": 1798264835453,
+    "duration": 139995,
+    "left": {
+      "bet_amount": 951462,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Jobber jose",
+      "normal_bettors": 7,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1331701,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 8,
+      "name": "Akiha tohno EX",
+      "normal_bettors": 20,
+      "win_streak": 2
+    },
+    "sum": 148780640,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
