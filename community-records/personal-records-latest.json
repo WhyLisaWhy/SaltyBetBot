@@ -1170263,5 +1170263,86 @@
     "sum": 148694598,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 21968
+    },
+    "date": 1798288608272,
+    "duration": 110221,
+    "left": {
+      "bet_amount": 659165,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Shadow fiend",
+      "normal_bettors": 8,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 855321,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 6,
+      "name": "Xena",
+      "normal_bettors": 14,
+      "win_streak": -3
+    },
+    "sum": 148700415,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 2697
+    },
+    "date": 1798288768251,
+    "duration": 100001,
+    "left": {
+      "bet_amount": 495977,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Ironman",
+      "normal_bettors": 5,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1867722,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 9,
+      "name": "Hamtaro",
+      "normal_bettors": 21,
+      "win_streak": 1
+    },
+    "sum": 148716922,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 9342
+    },
+    "date": 1798288912459,
+    "duration": 84005,
+    "left": {
+      "bet_amount": 2466214,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 7,
+      "name": "Nests kyo xiii",
+      "normal_bettors": 22,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 348292,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Nadja applefield",
+      "normal_bettors": 3,
+      "win_streak": 1
+    },
+    "sum": 148727024,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
