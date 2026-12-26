@@ -1174178,5 +1174178,113 @@
     "sum": 148581821,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 20114
+    },
+    "date": 1798316346271,
+    "duration": 130226,
+    "left": {
+      "bet_amount": 1641458,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 8,
+      "name": "Jobman EX7",
+      "normal_bettors": 21,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 652026,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Sayo",
+      "normal_bettors": 6,
+      "win_streak": 1
+    },
+    "sum": 148592666,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 5137
+    },
+    "date": 1798316512471,
+    "duration": 106222,
+    "left": {
+      "bet_amount": 886287,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Jean grey",
+      "normal_bettors": 5,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2747625,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 12,
+      "name": "Heart aino EX8",
+      "normal_bettors": 24,
+      "win_streak": 1
+    },
+    "sum": 148572552,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 27731
+    },
+    "date": 1798316692453,
+    "duration": 120003,
+    "left": {
+      "bet_amount": 795293,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Mtguile",
+      "normal_bettors": 10,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1544800,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 10,
+      "name": "A-rei",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "sum": 148574206,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 4301
+    },
+    "date": 1798316886656,
+    "duration": 140004,
+    "left": {
+      "bet_amount": 1127507,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 7,
+      "name": "Uesugi kensin EX",
+      "normal_bettors": 9,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1849927,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 10,
+      "name": "Arrange_mishio",
+      "normal_bettors": 19,
+      "win_streak": 2
+    },
+    "sum": 148546475,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
