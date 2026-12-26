@@ -1167860,5 +1167860,140 @@
     "sum": 148670055,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 22998
+    },
+    "date": 1798271330660,
+    "duration": 106207,
+    "left": {
+      "bet_amount": 432247,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Kunio kun",
+      "normal_bettors": 9,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1539097,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 10,
+      "name": "Chizuru kagura",
+      "normal_bettors": 14,
+      "win_streak": -1
+    },
+    "sum": 148671917,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 4403
+    },
+    "date": 1798271510654,
+    "duration": 120002,
+    "left": {
+      "bet_amount": 5058924,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Docinho",
+      "normal_bettors": 12,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 497276,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 6,
+      "name": "Minotauro",
+      "normal_bettors": 10,
+      "win_streak": 0
+    },
+    "sum": 148648919,
+    "tier": "P",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 4840
+    },
+    "date": 1798271636847,
+    "duration": 66120,
+    "left": {
+      "bet_amount": 559111,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "A-pyron",
+      "normal_bettors": 5,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1747171,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 9,
+      "name": "Ceridwen",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "sum": 148649352,
+    "tier": "X",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 5115
+    },
+    "date": 1798271790851,
+    "duration": 93989,
+    "left": {
+      "bet_amount": 1656887,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 10,
+      "name": "Jean grey",
+      "normal_bettors": 19,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 592963,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Doppo orochi",
+      "normal_bettors": 9,
+      "win_streak": -6
+    },
+    "sum": 148644512,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 22647
+    },
+    "date": 1798271937053,
+    "duration": 96003,
+    "left": {
+      "bet_amount": 778793,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Huriken",
+      "normal_bettors": 9,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 608942,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 7,
+      "name": "Existence-less",
+      "normal_bettors": 12,
+      "win_streak": 3
+    },
+    "sum": 148646337,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
