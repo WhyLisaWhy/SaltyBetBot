@@ -1167077,5 +1167077,113 @@
     "sum": 148835663,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1798265976450,
+    "duration": 70198,
+    "left": {
+      "bet_amount": 1239560,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "H-duolon",
+      "normal_bettors": 13,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1368814,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 12,
+      "name": "God alosson",
+      "normal_bettors": 11,
+      "win_streak": -2
+    },
+    "sum": 148804281,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 29158
+    },
+    "date": 1798266106450,
+    "duration": 69878,
+    "left": {
+      "bet_amount": 733992,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 10,
+      "name": "Rajaa riesbyfe",
+      "normal_bettors": 9,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2234223,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 10,
+      "name": "Hanzor",
+      "normal_bettors": 15,
+      "win_streak": -3
+    },
+    "sum": 148804283,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 22304
+    },
+    "date": 1798266386649,
+    "duration": 220195,
+    "left": {
+      "bet_amount": 498221,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Masako(emanon)",
+      "normal_bettors": 7,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1792240,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 12,
+      "name": "Diokles",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "sum": 148813739,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 22088
+    },
+    "date": 1798266552851,
+    "duration": 90202,
+    "left": {
+      "bet_amount": 1343020,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 11,
+      "name": "Giant baba",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 514857,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "W.nut",
+      "normal_bettors": 5,
+      "win_streak": -1
+    },
+    "sum": 148819864,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
