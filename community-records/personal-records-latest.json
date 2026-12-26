@@ -1175150,5 +1175150,113 @@
     "sum": 148286057,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 26165
+    },
+    "date": 1798322691253,
+    "duration": 84003,
+    "left": {
+      "bet_amount": 673009,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Dante M",
+      "normal_bettors": 9,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 855630,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 4,
+      "name": "Rugal bernstein EX3",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "sum": 148315116,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 749
+    },
+    "date": 1798322891460,
+    "duration": 140189,
+    "left": {
+      "bet_amount": 2272802,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 10,
+      "name": "Alex mercer",
+      "normal_bettors": 18,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 633595,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "God yuri",
+      "normal_bettors": 12,
+      "win_streak": -1
+    },
+    "sum": 148288951,
+    "tier": "P",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 20235
+    },
+    "date": 1798323017452,
+    "duration": 65997,
+    "left": {
+      "bet_amount": 1284994,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 5,
+      "name": "Lomias",
+      "normal_bettors": 23,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 975014,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Another igniz",
+      "normal_bettors": 9,
+      "win_streak": -1
+    },
+    "sum": 148289160,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1875
+    },
+    "date": 1798323231649,
+    "duration": 153992,
+    "left": {
+      "bet_amount": 524908,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Dark samus",
+      "normal_bettors": 10,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1814072,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 11,
+      "name": "Slightly pissed off ryu",
+      "normal_bettors": 21,
+      "win_streak": 2
+    },
+    "sum": 148268925,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
