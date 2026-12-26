@@ -1173044,5 +1173044,86 @@
     "sum": 2059,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 10433
+    },
+    "date": 1798308474054,
+    "duration": 130200,
+    "left": {
+      "bet_amount": 3604783,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 12,
+      "name": "Evil karin",
+      "normal_bettors": 23,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 340095,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Youhei 1p",
+      "normal_bettors": 4,
+      "win_streak": -1
+    },
+    "sum": 148803630,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 22669
+    },
+    "date": 1798308684052,
+    "duration": 150000,
+    "left": {
+      "bet_amount": 559199,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Dandy j",
+      "normal_bettors": 7,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1701917,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 9,
+      "name": "Komachi_raoh",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "sum": 148804612,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 29148
+    },
+    "date": 1798308860253,
+    "duration": 116001,
+    "left": {
+      "bet_amount": 732376,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 7,
+      "name": "Stefanie",
+      "normal_bettors": 11,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1775488,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 9,
+      "name": "Guile machine",
+      "normal_bettors": 14,
+      "win_streak": 1
+    },
+    "sum": 148781943,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
