@@ -1177823,5 +1177823,113 @@
     "sum": 148373194,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 19350
+    },
+    "date": 1798344216702,
+    "duration": 126449,
+    "left": {
+      "bet_amount": 1447022,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 8,
+      "name": "Kirikou EX3",
+      "normal_bettors": 17,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1140069,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 9,
+      "name": "N-geese",
+      "normal_bettors": 13,
+      "win_streak": -1
+    },
+    "sum": 148348009,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 13164
+    },
+    "date": 1798344416648,
+    "duration": 146197,
+    "left": {
+      "bet_amount": 2088610,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 7,
+      "name": "Genkai_shihan",
+      "normal_bettors": 24,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1563167,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Blanka 0d",
+      "normal_bettors": 11,
+      "win_streak": -5
+    },
+    "sum": 148328659,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1798344656851,
+    "duration": 180199,
+    "left": {
+      "bet_amount": 1073347,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 8,
+      "name": "Musashi akatsuki",
+      "normal_bettors": 18,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2722798,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 8,
+      "name": "Shocker",
+      "normal_bettors": 11,
+      "win_streak": 1
+    },
+    "sum": 148338450,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 26076
+    },
+    "date": 1798344800854,
+    "duration": 84003,
+    "left": {
+      "bet_amount": 1676095,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 9,
+      "name": "Shizumaru ex",
+      "normal_bettors": 16,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 664163,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 8,
+      "name": "Fray",
+      "normal_bettors": 10,
+      "win_streak": -3
+    },
+    "sum": 148338449,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
