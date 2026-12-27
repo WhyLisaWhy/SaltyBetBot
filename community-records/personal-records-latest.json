@@ -1178552,5 +1178552,113 @@
     "sum": 148330501,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 26387
+    },
+    "date": 1798348718054,
+    "duration": 86202,
+    "left": {
+      "bet_amount": 715551,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Aqua mp",
+      "normal_bettors": 8,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2243506,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 9,
+      "name": "Mega weapon",
+      "normal_bettors": 25,
+      "win_streak": 1
+    },
+    "sum": 148332213,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 23066
+    },
+    "date": 1798348858053,
+    "duration": 79979,
+    "left": {
+      "bet_amount": 6743868,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 13,
+      "name": "A-agito",
+      "normal_bettors": 23,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 7081826,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 11,
+      "name": "Kenny",
+      "normal_bettors": 11,
+      "win_streak": -1
+    },
+    "sum": 148340532,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 4267
+    },
+    "date": 1798349148246,
+    "duration": 230194,
+    "left": {
+      "bet_amount": 2796516,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 14,
+      "name": "Porky minch",
+      "normal_bettors": 16,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3041667,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Nanoha takamachi EX3",
+      "normal_bettors": 16,
+      "win_streak": 2
+    },
+    "sum": 148317466,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1798349404511,
+    "duration": 196065,
+    "left": {
+      "bet_amount": 2659167,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 11,
+      "name": "Le policier",
+      "normal_bettors": 23,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 402743,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Saya IX",
+      "normal_bettors": 9,
+      "win_streak": 2
+    },
+    "sum": 148321384,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
