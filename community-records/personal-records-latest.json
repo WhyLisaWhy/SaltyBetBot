@@ -1176338,5 +1176338,140 @@
     "sum": 148270776,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 19677
+    },
+    "date": 1798334230449,
+    "duration": 79995,
+    "left": {
+      "bet_amount": 753022,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Waldstein",
+      "normal_bettors": 9,
+      "win_streak": 4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2040826,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 11,
+      "name": "Helmet",
+      "normal_bettors": 22,
+      "win_streak": 2
+    },
+    "sum": 148277086,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1798334404661,
+    "duration": 114212,
+    "left": {
+      "bet_amount": 517552,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Megamari",
+      "normal_bettors": 7,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2702999,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 13,
+      "name": "Domino bertha",
+      "normal_bettors": 21,
+      "win_streak": 1
+    },
+    "sum": 148284278,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 13575
+    },
+    "date": 1798334674850,
+    "duration": 204192,
+    "left": {
+      "bet_amount": 601738,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Sula t-k",
+      "normal_bettors": 11,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2147452,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 10,
+      "name": "Arrange_misuzu",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "sum": 148284279,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1798334797050,
+    "duration": 66197,
+    "left": {
+      "bet_amount": 8580848,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 10,
+      "name": "Chonshu ex",
+      "normal_bettors": 19,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 416752,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Nekonin",
+      "normal_bettors": 6,
+      "win_streak": -14
+    },
+    "sum": 148270704,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 34961
+    },
+    "date": 1798334971051,
+    "duration": 115999,
+    "left": {
+      "bet_amount": 921579,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 10,
+      "name": "Geese howard EX2",
+      "normal_bettors": 6,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1741771,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 9,
+      "name": "Mandoraf-f",
+      "normal_bettors": 21,
+      "win_streak": 2
+    },
+    "sum": 148270703,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
