@@ -1181306,5 +1181306,140 @@
     "sum": 148800555,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 8615
+    },
+    "date": 1798371127915,
+    "duration": 110060,
+    "left": {
+      "bet_amount": 395765,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "L.c.yubari",
+      "normal_bettors": 7,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3760680,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 11,
+      "name": "Geese rotd",
+      "normal_bettors": 20,
+      "win_streak": -1
+    },
+    "sum": 148778322,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 21866
+    },
+    "date": 1798371314078,
+    "duration": 126224,
+    "left": {
+      "bet_amount": 5725050,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 11,
+      "name": "Orchid",
+      "normal_bettors": 19,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 477350,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Fix-it felix",
+      "normal_bettors": 7,
+      "win_streak": -1
+    },
+    "sum": 148779227,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 28159
+    },
+    "date": 1798371514255,
+    "duration": 140176,
+    "left": {
+      "bet_amount": 1186140,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 5,
+      "name": "Lynia",
+      "normal_bettors": 17,
+      "win_streak": 4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1591120,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Brass",
+      "normal_bettors": 7,
+      "win_streak": -1
+    },
+    "sum": 148781044,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 19776
+    },
+    "date": 1798371724449,
+    "duration": 150195,
+    "left": {
+      "bet_amount": 1234563,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Omega shingo",
+      "normal_bettors": 6,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4967998,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 12,
+      "name": "Singlove-drg",
+      "normal_bettors": 21,
+      "win_streak": 1
+    },
+    "sum": 148752885,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 27532
+    },
+    "date": 1798371868450,
+    "duration": 89998,
+    "left": {
+      "bet_amount": 1841140,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 10,
+      "name": "Spore",
+      "normal_bettors": 19,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 635093,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Krizalid N",
+      "normal_bettors": 7,
+      "win_streak": 1
+    },
+    "sum": 148757780,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
