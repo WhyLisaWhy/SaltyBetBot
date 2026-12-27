@@ -1185327,5 +1185327,59 @@
     "sum": 7701,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1798400114076,
+    "duration": 131232,
+    "left": {
+      "bet_amount": 450541,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 12,
+      "name": "Maverick hunter zero",
+      "normal_bettors": 32,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 283728,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Reptile EX2",
+      "normal_bettors": 9,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 2523
+    },
+    "date": 1798400395249,
+    "duration": 222197,
+    "left": {
+      "bet_amount": 247675,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Kurorim-c",
+      "normal_bettors": 11,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 535547,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 10,
+      "name": "Junichi",
+      "normal_bettors": 29,
+      "win_streak": 2
+    },
+    "sum": 2523,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
