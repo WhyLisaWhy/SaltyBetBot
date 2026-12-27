@@ -1179227,5 +1179227,32 @@
     "sum": 5248,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 6194
+    },
+    "date": 1798354259054,
+    "duration": 288805,
+    "left": {
+      "bet_amount": 284773,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 14,
+      "name": "Stupido",
+      "normal_bettors": 18,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 263371,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 13,
+      "name": "A-rugal",
+      "normal_bettors": 24,
+      "win_streak": 6
+    },
+    "sum": 6194,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
