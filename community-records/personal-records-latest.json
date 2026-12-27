@@ -1185111,5 +1185111,113 @@
     "sum": 1550,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1798398181458,
+    "duration": 126208,
+    "left": {
+      "bet_amount": 153116,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Ika musume",
+      "normal_bettors": 8,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 124327,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 12,
+      "name": "Ebisumaru",
+      "normal_bettors": 36,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 3436
+    },
+    "date": 1798398395651,
+    "duration": 154142,
+    "left": {
+      "bet_amount": 260002,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 14,
+      "name": "Maverick hunter zero",
+      "normal_bettors": 32,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 62391,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Task force despero",
+      "normal_bettors": 7,
+      "win_streak": -2
+    },
+    "sum": 3436,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 4250
+    },
+    "date": 1798398611852,
+    "duration": 156199,
+    "left": {
+      "bet_amount": 234735,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 10,
+      "name": "Reptile EX2",
+      "normal_bettors": 28,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 103037,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Akebono taro",
+      "normal_bettors": 13,
+      "win_streak": -8
+    },
+    "sum": 4250,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 6083
+    },
+    "date": 1798398845850,
+    "duration": 179996,
+    "left": {
+      "bet_amount": 51073,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Ghetto Warmachine 420",
+      "normal_bettors": 8,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 351032,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 13,
+      "name": "Kurorim-c",
+      "normal_bettors": 30,
+      "win_streak": 2
+    },
+    "sum": 6083,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
