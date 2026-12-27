@@ -1183653,5 +1183653,113 @@
     "sum": 149440994,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 48321
+    },
+    "date": 1798388345660,
+    "duration": 116207,
+    "left": {
+      "bet_amount": 1819382,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 9,
+      "name": "Mvc2 ciel",
+      "normal_bettors": 27,
+      "win_streak": 4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 793086,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 10,
+      "name": "Sorluska EX2",
+      "normal_bettors": 7,
+      "win_streak": -1
+    },
+    "sum": 149432705,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 33737
+    },
+    "date": 1798388545652,
+    "duration": 146001,
+    "left": {
+      "bet_amount": 848300,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Son goku EX3",
+      "normal_bettors": 8,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1569048,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 11,
+      "name": "Ikumi amasawa",
+      "normal_bettors": 25,
+      "win_streak": 4
+    },
+    "sum": 149453224,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 16535
+    },
+    "date": 1798388685853,
+    "duration": 76002,
+    "left": {
+      "bet_amount": 2132783,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 8,
+      "name": "Natural kain",
+      "normal_bettors": 25,
+      "win_streak": 7
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 749883,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Dhalsim EX9",
+      "normal_bettors": 9,
+      "win_streak": 2
+    },
+    "sum": 149471080,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 32964
+    },
+    "date": 1798388845857,
+    "duration": 106004,
+    "left": {
+      "bet_amount": 1010789,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 5,
+      "name": "Rawr",
+      "normal_bettors": 15,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 625464,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 9,
+      "name": "Yuki morikawa",
+      "normal_bettors": 11,
+      "win_streak": -1
+    },
+    "sum": 149476849,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
