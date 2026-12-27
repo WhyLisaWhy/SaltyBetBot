@@ -1180766,5 +1180766,140 @@
     "sum": 148614045,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 11923
+    },
+    "date": 1798367595245,
+    "duration": 78195,
+    "left": {
+      "bet_amount": 2351216,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 9,
+      "name": "A-ko",
+      "normal_bettors": 19,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 474711,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Wing",
+      "normal_bettors": 6,
+      "win_streak": -1
+    },
+    "sum": 148581799,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1798367757252,
+    "duration": 110196,
+    "left": {
+      "bet_amount": 357606,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Spider-carnage",
+      "normal_bettors": 7,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4057060,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 9,
+      "name": "Kyosuke",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "sum": 148569876,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 20591
+    },
+    "date": 1798367987451,
+    "duration": 164205,
+    "left": {
+      "bet_amount": 486238,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Tio&megumi",
+      "normal_bettors": 7,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1228262,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 9,
+      "name": "Kamishiro_kunagi",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "sum": 148569877,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1798368123451,
+    "duration": 69997,
+    "left": {
+      "bet_amount": 508519,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Masked rider agito EX3",
+      "normal_bettors": 5,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3492667,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 9,
+      "name": "Kamen rider skull",
+      "normal_bettors": 19,
+      "win_streak": 8
+    },
+    "sum": 148619778,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 24825
+    },
+    "date": 1798368357679,
+    "duration": 174226,
+    "left": {
+      "bet_amount": 1142488,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 6,
+      "name": "Valvatorez",
+      "normal_bettors": 14,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 986109,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Nakozuki ruruko",
+      "normal_bettors": 6,
+      "win_streak": -6
+    },
+    "sum": 148619779,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
