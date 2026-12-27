@@ -1185678,5 +1185678,113 @@
     "sum": 149977977,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 2285
+    },
+    "date": 1798407280662,
+    "duration": 126213,
+    "left": {
+      "bet_amount": 731808,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Perfecti ex",
+      "normal_bettors": 9,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3272940,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 9,
+      "name": "Levin",
+      "normal_bettors": 26,
+      "win_streak": 5
+    },
+    "sum": 149978548,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 30123
+    },
+    "date": 1798407494852,
+    "duration": 154202,
+    "left": {
+      "bet_amount": 1869640,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 10,
+      "name": "Arrange_misuzu",
+      "normal_bettors": 25,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 805672,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Clone zero-kofm",
+      "normal_bettors": 11,
+      "win_streak": 2
+    },
+    "sum": 149979059,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 16129
+    },
+    "date": 1798407654851,
+    "duration": 99998,
+    "left": {
+      "bet_amount": 6001673,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 10,
+      "name": "Arrange sion",
+      "normal_bettors": 26,
+      "win_streak": 6
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 471155,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Senna",
+      "normal_bettors": 12,
+      "win_streak": -8
+    },
+    "sum": 149948936,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 22524
+    },
+    "date": 1798407845048,
+    "duration": 129988,
+    "left": {
+      "bet_amount": 981774,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Ash crimson",
+      "normal_bettors": 8,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1689212,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 9,
+      "name": "Maxima-xi",
+      "normal_bettors": 22,
+      "win_streak": 1
+    },
+    "sum": 149950199,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
