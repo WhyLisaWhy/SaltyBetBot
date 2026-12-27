@@ -1185975,5 +1185975,113 @@
     "sum": 149878598,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1798409158572,
+    "duration": 80476,
+    "left": {
+      "bet_amount": 660329,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Raizen",
+      "normal_bettors": 10,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2529473,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 11,
+      "name": "Gaira caffeine",
+      "normal_bettors": 20,
+      "win_streak": -3
+    },
+    "sum": 149880239,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 17897
+    },
+    "date": 1798409374251,
+    "duration": 155999,
+    "left": {
+      "bet_amount": 750416,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Sissy EX3",
+      "normal_bettors": 9,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2131406,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 11,
+      "name": "Pill",
+      "normal_bettors": 17,
+      "win_streak": -3
+    },
+    "sum": 149880238,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 6050
+    },
+    "date": 1798409498452,
+    "duration": 70002,
+    "left": {
+      "bet_amount": 1146201,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 9,
+      "name": "Zein_dael",
+      "normal_bettors": 17,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1761527,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Rugal b.",
+      "normal_bettors": 13,
+      "win_streak": 2
+    },
+    "sum": 149886487,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 20081
+    },
+    "date": 1798409694649,
+    "duration": 136196,
+    "left": {
+      "bet_amount": 392985,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Maxima ex",
+      "normal_bettors": 8,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3287649,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 13,
+      "name": "Thorn",
+      "normal_bettors": 29,
+      "win_streak": 1
+    },
+    "sum": 149880437,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
