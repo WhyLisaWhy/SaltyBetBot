@@ -1181576,5 +1181576,140 @@
     "sum": 148835082,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 10861
+    },
+    "date": 1798372945534,
+    "duration": 104250,
+    "left": {
+      "bet_amount": 2761024,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 11,
+      "name": "Birdy",
+      "normal_bettors": 20,
+      "win_streak": 6
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 480043,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Blizzard EX3",
+      "normal_bettors": 9,
+      "win_streak": 1
+    },
+    "sum": 148815732,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 28922
+    },
+    "date": 1798373111451,
+    "duration": 110002,
+    "left": {
+      "bet_amount": 1737894,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 7,
+      "name": "Rubber soul",
+      "normal_bettors": 22,
+      "win_streak": 6
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 763304,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Shimako",
+      "normal_bettors": 5,
+      "win_streak": 3
+    },
+    "sum": 148817613,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 3281
+    },
+    "date": 1798373255650,
+    "duration": 84197,
+    "left": {
+      "bet_amount": 2610449,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 9,
+      "name": "Shandera-k",
+      "normal_bettors": 17,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 578533,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Dan hibiki",
+      "normal_bettors": 11,
+      "win_streak": -1
+    },
+    "sum": 148830108,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1293
+    },
+    "date": 1798373435650,
+    "duration": 120000,
+    "left": {
+      "bet_amount": 502256,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Mhp ecoco",
+      "normal_bettors": 10,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2285656,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 11,
+      "name": "Ttro",
+      "normal_bettors": 19,
+      "win_streak": 5
+    },
+    "sum": 148826827,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 5064
+    },
+    "date": 1798373581856,
+    "duration": 86204,
+    "left": {
+      "bet_amount": 293639,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Don",
+      "normal_bettors": 5,
+      "win_streak": -7
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2614148,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 11,
+      "name": "Shin godzillen",
+      "normal_bettors": 23,
+      "win_streak": 2
+    },
+    "sum": 148827111,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
