@@ -1182168,5 +1182168,113 @@
     "sum": 1550,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1648
+    },
+    "date": 1798377328853,
+    "duration": 172202,
+    "left": {
+      "bet_amount": 19948,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Marihana",
+      "normal_bettors": 5,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 885259,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 12,
+      "name": "Miyako yoshika",
+      "normal_bettors": 30,
+      "win_streak": 5
+    },
+    "sum": 1648,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1686
+    },
+    "date": 1798377643053,
+    "duration": 260202,
+    "left": {
+      "bet_amount": 39898,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Cloud (3d)",
+      "normal_bettors": 6,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 876819,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 11,
+      "name": "Ultraman tarou_a",
+      "normal_bettors": 29,
+      "win_streak": 10
+    },
+    "sum": 1686,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1763
+    },
+    "date": 1798377873246,
+    "duration": 170195,
+    "left": {
+      "bet_amount": 827007,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 10,
+      "name": "Super better luigi",
+      "normal_bettors": 30,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 68613,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Nagato yuki",
+      "normal_bettors": 5,
+      "win_streak": 2
+    },
+    "sum": 1763,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1909
+    },
+    "date": 1798378189453,
+    "duration": 256202,
+    "left": {
+      "bet_amount": 753865,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 9,
+      "name": "Anubis hx",
+      "normal_bettors": 16,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 236239,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 13,
+      "name": "Thor",
+      "normal_bettors": 20,
+      "win_streak": 8
+    },
+    "sum": 1909,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
