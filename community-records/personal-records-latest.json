@@ -1184193,5 +1184193,140 @@
     "sum": 149719295,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 21626
+    },
+    "date": 1798391830733,
+    "duration": 130483,
+    "left": {
+      "bet_amount": 565433,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Blubberman",
+      "normal_bettors": 6,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2146967,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 13,
+      "name": "Bern and lambda",
+      "normal_bettors": 22,
+      "win_streak": -3
+    },
+    "sum": 149740141,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 18618
+    },
+    "date": 1798391956450,
+    "duration": 69999,
+    "left": {
+      "bet_amount": 1371333,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 9,
+      "name": "Purprill",
+      "normal_bettors": 19,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 769525,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Kusanagi EX",
+      "normal_bettors": 8,
+      "win_streak": 3
+    },
+    "sum": 149718515,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 9091
+    },
+    "date": 1798392120677,
+    "duration": 104160,
+    "left": {
+      "bet_amount": 964155,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Kyouken wakamoto",
+      "normal_bettors": 9,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1928696,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 10,
+      "name": "Nisego chaos",
+      "normal_bettors": 22,
+      "win_streak": -2
+    },
+    "sum": 149699897,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 40341
+    },
+    "date": 1798392396852,
+    "duration": 216200,
+    "left": {
+      "bet_amount": 1221753,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Aihara natsumi",
+      "normal_bettors": 13,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1016903,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 9,
+      "name": "Otona suzu",
+      "normal_bettors": 14,
+      "win_streak": -1
+    },
+    "sum": 149690806,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 593
+    },
+    "date": 1798392566851,
+    "duration": 109998,
+    "left": {
+      "bet_amount": 1041994,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Krizalid N",
+      "normal_bettors": 17,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1773049,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 11,
+      "name": "Ralf EX3",
+      "normal_bettors": 12,
+      "win_streak": 1
+    },
+    "sum": 149737425,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
