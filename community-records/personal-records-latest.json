@@ -1177715,5 +1177715,113 @@
     "sum": 148397800,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 10498
+    },
+    "date": 1798343443854,
+    "duration": 114202,
+    "left": {
+      "bet_amount": 3352822,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 11,
+      "name": "Liu-kang mk2",
+      "normal_bettors": 21,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 916965,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Noel vermillion",
+      "normal_bettors": 7,
+      "win_streak": -4
+    },
+    "sum": 148400833,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 12404
+    },
+    "date": 1798343653852,
+    "duration": 150002,
+    "left": {
+      "bet_amount": 745085,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Blade",
+      "normal_bettors": 12,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1915400,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 8,
+      "name": "Naruto kun",
+      "normal_bettors": 14,
+      "win_streak": 1
+    },
+    "sum": 148403696,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 18098
+    },
+    "date": 1798343820052,
+    "duration": 106001,
+    "left": {
+      "bet_amount": 1396353,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 8,
+      "name": "Matsumura karate",
+      "normal_bettors": 19,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 672771,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Date masamune_ch",
+      "normal_bettors": 8,
+      "win_streak": 1
+    },
+    "sum": 148391292,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 25185
+    },
+    "date": 1798344030253,
+    "duration": 150203,
+    "left": {
+      "bet_amount": 1471609,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 8,
+      "name": "Raven",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 788481,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 10,
+      "name": "Rob lucci",
+      "normal_bettors": 9,
+      "win_streak": -1
+    },
+    "sum": 148373194,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
