@@ -1185489,5 +1185489,59 @@
     "sum": 1550,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 7854
+    },
+    "date": 1798406063647,
+    "duration": 95996,
+    "left": {
+      "bet_amount": 411547,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Tingle",
+      "normal_bettors": 10,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4040465,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 14,
+      "name": "Tomoko",
+      "normal_bettors": 25,
+      "win_streak": -1
+    },
+    "sum": 149993636,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 26849
+    },
+    "date": 1798406197847,
+    "duration": 80190,
+    "left": {
+      "bet_amount": 1251433,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 9,
+      "name": "O-kbk",
+      "normal_bettors": 15,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1449295,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Jivai",
+      "normal_bettors": 15,
+      "win_streak": 3
+    },
+    "sum": 149994435,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
