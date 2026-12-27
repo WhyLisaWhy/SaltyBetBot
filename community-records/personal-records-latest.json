@@ -1184490,5 +1184490,113 @@
     "sum": 149770485,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 30468
+    },
+    "date": 1798393864607,
+    "duration": 236752,
+    "left": {
+      "bet_amount": 530920,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Tremor",
+      "normal_bettors": 5,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1850730,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 11,
+      "name": "Sayurin",
+      "normal_bettors": 26,
+      "win_streak": 3
+    },
+    "sum": 149770770,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 22657
+    },
+    "date": 1798394044053,
+    "duration": 124002,
+    "left": {
+      "bet_amount": 2661272,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 11,
+      "name": "G-phoenix",
+      "normal_bettors": 24,
+      "win_streak": 5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 399622,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Giganto prototype",
+      "normal_bettors": 8,
+      "win_streak": 1
+    },
+    "sum": 149779369,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 28794
+    },
+    "date": 1798394190249,
+    "duration": 85983,
+    "left": {
+      "bet_amount": 2108421,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 12,
+      "name": "Hirasaka hina",
+      "normal_bettors": 27,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 574913,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "H-m-geese",
+      "normal_bettors": 7,
+      "win_streak": -4
+    },
+    "sum": 149782743,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 25450
+    },
+    "date": 1798394314251,
+    "duration": 70004,
+    "left": {
+      "bet_amount": 582287,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 7,
+      "name": "Byrne",
+      "normal_bettors": 12,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1634191,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Guile machine",
+      "normal_bettors": 16,
+      "win_streak": 2
+    },
+    "sum": 149790489,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
