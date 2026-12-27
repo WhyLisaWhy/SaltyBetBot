@@ -1179335,5 +1179335,113 @@
     "sum": 148481708,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 35699
+    },
+    "date": 1798358528138,
+    "duration": 130488,
+    "left": {
+      "bet_amount": 557782,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Shin gouki EX2",
+      "normal_bettors": 11,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1798093,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 10,
+      "name": "Dystopia",
+      "normal_bettors": 15,
+      "win_streak": 5
+    },
+    "sum": 148483697,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 20135
+    },
+    "date": 1798358708056,
+    "duration": 120204,
+    "left": {
+      "bet_amount": 564700,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Max pq",
+      "normal_bettors": 9,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1743832,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 12,
+      "name": "Luigi wins by doing absolutely nothing",
+      "normal_bettors": 16,
+      "win_streak": 8
+    },
+    "sum": 148494556,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 715
+    },
+    "date": 1798358918250,
+    "duration": 150194,
+    "left": {
+      "bet_amount": 1328494,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 8,
+      "name": "Gun shin guan yu",
+      "normal_bettors": 13,
+      "win_streak": 6
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 425606,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Death black shot",
+      "normal_bettors": 5,
+      "win_streak": 3
+    },
+    "sum": 148501002,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 15605
+    },
+    "date": 1798359114250,
+    "duration": 140001,
+    "left": {
+      "bet_amount": 375311,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Remi",
+      "normal_bettors": 4,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2349118,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 10,
+      "name": "Doraemon EX3",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "sum": 148500287,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
