@@ -1183167,5 +1183167,86 @@
     "sum": 149102128,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 2943
+    },
+    "date": 1798384958862,
+    "duration": 133214,
+    "left": {
+      "bet_amount": 715058,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Eve prototype",
+      "normal_bettors": 8,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2328766,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 10,
+      "name": "Sakura matou",
+      "normal_bettors": 26,
+      "win_streak": 3
+    },
+    "sum": 149084571,
+    "tier": "X",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 2320
+    },
+    "date": 1798385161050,
+    "duration": 136197,
+    "left": {
+      "bet_amount": 892019,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 8,
+      "name": "Fw_gigan",
+      "normal_bettors": 19,
+      "win_streak": -5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1140086,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Snorlax EX2",
+      "normal_bettors": 11,
+      "win_streak": -2
+    },
+    "sum": 149085474,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 21104
+    },
+    "date": 1798385351251,
+    "duration": 136196,
+    "left": {
+      "bet_amount": 1275105,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Matarael",
+      "normal_bettors": 18,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 562319,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 8,
+      "name": "Ex-kyo(jin-typea)",
+      "normal_bettors": 12,
+      "win_streak": -1
+    },
+    "sum": 149087286,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
