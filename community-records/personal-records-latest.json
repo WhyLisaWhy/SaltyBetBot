@@ -1175960,5 +1175960,113 @@
     "sum": 3435,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 4173
+    },
+    "date": 1798328776197,
+    "duration": 150149,
+    "left": {
+      "bet_amount": 371954,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 15,
+      "name": "Robo-jam",
+      "normal_bettors": 32,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 49048,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Agito bbb",
+      "normal_bettors": 12,
+      "win_streak": 1
+    },
+    "sum": 4173,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 4718
+    },
+    "date": 1798329136449,
+    "duration": 300199,
+    "left": {
+      "bet_amount": 220016,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Agrias",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 184275,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 11,
+      "name": "Killa and ren",
+      "normal_bettors": 27,
+      "win_streak": 3
+    },
+    "sum": 4718,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1798329346651,
+    "duration": 150200,
+    "left": {
+      "bet_amount": 81801,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Anna kyoyama",
+      "normal_bettors": 8,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 347061,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 12,
+      "name": "Altima",
+      "normal_bettors": 34,
+      "win_streak": 3
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1914
+    },
+    "date": 1798329562850,
+    "duration": 156199,
+    "left": {
+      "bet_amount": 399743,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 15,
+      "name": "Mary EX3",
+      "normal_bettors": 30,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 133540,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 13,
+      "name": "Mask the griffon",
+      "normal_bettors": 13,
+      "win_streak": 1
+    },
+    "sum": 1914,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
