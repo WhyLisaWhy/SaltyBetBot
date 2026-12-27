@@ -1178768,5 +1178768,113 @@
     "sum": 148409467,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 6240
+    },
+    "date": 1798350495730,
+    "duration": 100437,
+    "left": {
+      "bet_amount": 7619819,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 10,
+      "name": "A ninja",
+      "normal_bettors": 23,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 336559,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Mvsn nosex",
+      "normal_bettors": 10,
+      "win_streak": -1
+    },
+    "sum": 148419705,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 17743
+    },
+    "date": 1798350675450,
+    "duration": 119999,
+    "left": {
+      "bet_amount": 463851,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Shadow agent",
+      "normal_bettors": 11,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2244192,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 10,
+      "name": "Benimaru(mkii)",
+      "normal_bettors": 24,
+      "win_streak": 4
+    },
+    "sum": 148419981,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 5866
+    },
+    "date": 1798350872853,
+    "duration": 137187,
+    "left": {
+      "bet_amount": 607284,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 5,
+      "name": "Spitfire_m",
+      "normal_bettors": 16,
+      "win_streak": 6
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1669116,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 9,
+      "name": "Anna ex",
+      "normal_bettors": 19,
+      "win_streak": 5
+    },
+    "sum": 148423620,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1798351202051,
+    "duration": 60198,
+    "left": {
+      "bet_amount": 27999,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Azure",
+      "normal_bettors": 11,
+      "win_streak": -4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 132197,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 16,
+      "name": "Stupido",
+      "normal_bettors": 32,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
