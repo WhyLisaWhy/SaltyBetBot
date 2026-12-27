@@ -1179632,5 +1179632,86 @@
     "sum": 148540952,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 9385
+    },
+    "date": 1798360541451,
+    "duration": 119997,
+    "left": {
+      "bet_amount": 428344,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Vh_mami EX",
+      "normal_bettors": 6,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3169100,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 12,
+      "name": "9",
+      "normal_bettors": 21,
+      "win_streak": -4
+    },
+    "sum": 148540953,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 26025
+    },
+    "date": 1798360751652,
+    "duration": 150197,
+    "left": {
+      "bet_amount": 2229797,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 9,
+      "name": "Ika musume",
+      "normal_bettors": 23,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 486463,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Red tigress",
+      "normal_bettors": 5,
+      "win_streak": -1
+    },
+    "sum": 148542218,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 31155
+    },
+    "date": 1798360997850,
+    "duration": 190201,
+    "left": {
+      "bet_amount": 493474,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Metalman mvc",
+      "normal_bettors": 7,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1635064,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 8,
+      "name": "Battler",
+      "normal_bettors": 17,
+      "win_streak": 2
+    },
+    "sum": 148655451,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
