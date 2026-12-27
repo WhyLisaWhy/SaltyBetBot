@@ -1186515,5 +1186515,113 @@
     "sum": 149985755,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 2688
+    },
+    "date": 1798412763071,
+    "duration": 84022,
+    "left": {
+      "bet_amount": 1135116,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 3,
+      "name": "Ralf!",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1782327,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 10,
+      "name": "Gn-pioneer",
+      "normal_bettors": 11,
+      "win_streak": -1
+    },
+    "sum": 149999746,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 17064
+    },
+    "date": 1798412929253,
+    "duration": 106204,
+    "left": {
+      "bet_amount": 2141693,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 10,
+      "name": "Kyo_99xi",
+      "normal_bettors": 22,
+      "win_streak": 5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 589405,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Simple",
+      "normal_bettors": 9,
+      "win_streak": -1
+    },
+    "sum": 150001456,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1900
+    },
+    "date": 1798413115253,
+    "duration": 132003,
+    "left": {
+      "bet_amount": 2203266,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 10,
+      "name": "Jeff howard",
+      "normal_bettors": 13,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1091401,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Piccolo",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "sum": 150006115,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 19065
+    },
+    "date": 1798413319454,
+    "duration": 144204,
+    "left": {
+      "bet_amount": 617763,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 5,
+      "name": "Sakuya ex",
+      "normal_bettors": 13,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1986275,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 8,
+      "name": "Dies irae",
+      "normal_bettors": 13,
+      "win_streak": 5
+    },
+    "sum": 150007056,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
