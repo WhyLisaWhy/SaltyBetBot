@@ -1176122,5 +1176122,32 @@
     "sum": 1550,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1798330392057,
+    "duration": 272805,
+    "left": {
+      "bet_amount": 363363,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 20,
+      "name": "Agrias",
+      "normal_bettors": 16,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 126279,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 11,
+      "name": "Altima",
+      "normal_bettors": 30,
+      "win_streak": 4
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
