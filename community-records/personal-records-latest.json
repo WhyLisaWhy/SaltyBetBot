@@ -1182276,5 +1182276,86 @@
     "sum": 1909,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 2506
+    },
+    "date": 1798378413651,
+    "duration": 164199,
+    "left": {
+      "bet_amount": 101892,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 13,
+      "name": "Kamen rider gaim",
+      "normal_bettors": 8,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 970850,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 10,
+      "name": "Miyako yoshika",
+      "normal_bettors": 27,
+      "win_streak": 6
+    },
+    "sum": 2506,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 25811
+    },
+    "date": 1798378583850,
+    "duration": 113694,
+    "left": {
+      "bet_amount": 778458,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 16,
+      "name": "Ultraman tarou_a",
+      "normal_bettors": 26,
+      "win_streak": 11
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 436085,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Super better luigi",
+      "normal_bettors": 13,
+      "win_streak": 3
+    },
+    "sum": 25811,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 39807
+    },
+    "date": 1798378870054,
+    "duration": 214201,
+    "left": {
+      "bet_amount": 442124,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 8,
+      "name": "Anubis hx",
+      "normal_bettors": 25,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 452225,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 9,
+      "name": "Kamen rider gaim",
+      "normal_bettors": 15,
+      "win_streak": 4
+    },
+    "sum": 39807,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
