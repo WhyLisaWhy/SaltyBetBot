@@ -1182114,5 +1182114,59 @@
     "sum": 19670,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 21093
+    },
+    "date": 1798376902458,
+    "duration": 236208,
+    "left": {
+      "bet_amount": 408266,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "American ninja",
+      "normal_bettors": 12,
+      "win_streak": 10
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 296643,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 11,
+      "name": "Thor",
+      "normal_bettors": 22,
+      "win_streak": 7
+    },
+    "sum": 21093,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1798377102652,
+    "duration": 136201,
+    "left": {
+      "bet_amount": 52517,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Vexen",
+      "normal_bettors": 7,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 830832,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 11,
+      "name": "Kamen rider gaim",
+      "normal_bettors": 29,
+      "win_streak": 2
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
