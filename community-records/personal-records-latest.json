@@ -1180901,5 +1180901,113 @@
     "sum": 148619779,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 24513
+    },
+    "date": 1798368583854,
+    "duration": 166204,
+    "left": {
+      "bet_amount": 2260562,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 7,
+      "name": "Medicine melancholy",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 424077,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Hagen EX7",
+      "normal_bettors": 5,
+      "win_streak": 1
+    },
+    "sum": 148647835,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1798368794053,
+    "duration": 150199,
+    "left": {
+      "bet_amount": 2003670,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 10,
+      "name": "Chintao",
+      "normal_bettors": 14,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 585177,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Kageryu",
+      "normal_bettors": 9,
+      "win_streak": -1
+    },
+    "sum": 148652385,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 30807
+    },
+    "date": 1798368960252,
+    "duration": 110195,
+    "left": {
+      "bet_amount": 642001,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Centaur man",
+      "normal_bettors": 5,
+      "win_streak": 6
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1593037,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 8,
+      "name": "Karate kenji dhq",
+      "normal_bettors": 17,
+      "win_streak": 1
+    },
+    "sum": 148652386,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 8340
+    },
+    "date": 1798369184252,
+    "duration": 164001,
+    "left": {
+      "bet_amount": 519919,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Bristol weller",
+      "normal_bettors": 7,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2203436,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 9,
+      "name": "Mvc meep!?",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "sum": 148725330,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
