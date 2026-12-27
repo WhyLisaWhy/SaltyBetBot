@@ -1183518,5 +1183518,140 @@
     "sum": 149207921,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 31874
+    },
+    "date": 1798387448851,
+    "duration": 104223,
+    "left": {
+      "bet_amount": 1137312,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Honki yuri",
+      "normal_bettors": 15,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1995303,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 10,
+      "name": "Geno",
+      "normal_bettors": 13,
+      "win_streak": 2
+    },
+    "sum": 149208216,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 24979
+    },
+    "date": 1798387605078,
+    "duration": 100227,
+    "left": {
+      "bet_amount": 499638,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Corin",
+      "normal_bettors": 5,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2913303,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 11,
+      "name": "Shinra",
+      "normal_bettors": 25,
+      "win_streak": -1
+    },
+    "sum": 149262612,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 30356
+    },
+    "date": 1798387789047,
+    "duration": 123997,
+    "left": {
+      "bet_amount": 1025618,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Rock",
+      "normal_bettors": 11,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1538502,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 9,
+      "name": "Hinata wakaba",
+      "normal_bettors": 22,
+      "win_streak": 4
+    },
+    "sum": 149401326,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 54708
+    },
+    "date": 1798387955247,
+    "duration": 109983,
+    "left": {
+      "bet_amount": 626677,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Magic dunker EX FF",
+      "normal_bettors": 10,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1674852,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 10,
+      "name": "Tukuyo",
+      "normal_bettors": 20,
+      "win_streak": 2
+    },
+    "sum": 149421171,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 8289
+    },
+    "date": 1798388169461,
+    "duration": 154210,
+    "left": {
+      "bet_amount": 707973,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Arima_miyako",
+      "normal_bettors": 17,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1132095,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 12,
+      "name": "Corpse",
+      "normal_bettors": 13,
+      "win_streak": -3
+    },
+    "sum": 149440994,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
