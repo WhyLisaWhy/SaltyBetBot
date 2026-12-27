@@ -1186623,5 +1186623,113 @@
     "sum": 150007056,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 19706
+    },
+    "date": 1798413495652,
+    "duration": 114184,
+    "left": {
+      "bet_amount": 1206483,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 9,
+      "name": "Tusk soldier",
+      "normal_bettors": 10,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1091613,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 8,
+      "name": "Deadpool",
+      "normal_bettors": 20,
+      "win_streak": -1
+    },
+    "sum": 150012930,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1798413655852,
+    "duration": 99683,
+    "left": {
+      "bet_amount": 978954,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Yuzuki yukari",
+      "normal_bettors": 17,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2384877,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 11,
+      "name": "Ossan",
+      "normal_bettors": 17,
+      "win_streak": 3
+    },
+    "sum": 150030474,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 41310
+    },
+    "date": 1798413819851,
+    "duration": 100001,
+    "left": {
+      "bet_amount": 389395,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Kamishiro_aya",
+      "normal_bettors": 7,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2303955,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 11,
+      "name": "Dark order sol",
+      "normal_bettors": 23,
+      "win_streak": -2
+    },
+    "sum": 150030475,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 21843
+    },
+    "date": 1798414050053,
+    "duration": 174202,
+    "left": {
+      "bet_amount": 621294,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Ulquiorra cifer",
+      "normal_bettors": 15,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1330147,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 7,
+      "name": "Marisa kirisame",
+      "normal_bettors": 12,
+      "win_streak": -4
+    },
+    "sum": 149989165,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
