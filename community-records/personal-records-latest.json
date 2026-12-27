@@ -1176473,5 +1176473,113 @@
     "sum": 148270703,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 44812
+    },
+    "date": 1798335237260,
+    "duration": 205965,
+    "left": {
+      "bet_amount": 1173071,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 7,
+      "name": "Pokey the penguin",
+      "normal_bettors": 14,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 882847,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 9,
+      "name": "Lian-d",
+      "normal_bettors": 9,
+      "win_streak": -1
+    },
+    "sum": 148334364,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 42344
+    },
+    "date": 1798335431453,
+    "duration": 130179,
+    "left": {
+      "bet_amount": 3079142,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 13,
+      "name": "Tyrant t-002",
+      "normal_bettors": 21,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 582459,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Abel ssf4",
+      "normal_bettors": 6,
+      "win_streak": -4
+    },
+    "sum": 148289552,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 16369
+    },
+    "date": 1798335577659,
+    "duration": 86207,
+    "left": {
+      "bet_amount": 355696,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Kyoko_typey",
+      "normal_bettors": 7,
+      "win_streak": -5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 7899859,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 13,
+      "name": "Suwako ai",
+      "normal_bettors": 28,
+      "win_streak": 1
+    },
+    "sum": 148297454,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 16965
+    },
+    "date": 1798335731653,
+    "duration": 99991,
+    "left": {
+      "bet_amount": 2278283,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 11,
+      "name": "Warakia",
+      "normal_bettors": 18,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 405101,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Lf2 - firen",
+      "normal_bettors": 8,
+      "win_streak": -1
+    },
+    "sum": 148298190,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
