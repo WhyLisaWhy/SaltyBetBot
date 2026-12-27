@@ -1184922,5 +1184922,86 @@
     "sum": 149988016,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 7519
+    },
+    "date": 1798396678250,
+    "duration": 350197,
+    "left": {
+      "bet_amount": 3225333,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 10,
+      "name": "The pacifier",
+      "normal_bettors": 21,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 627262,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "God gundam alpha 1.0",
+      "normal_bettors": 10,
+      "win_streak": 1
+    },
+    "sum": 149990914,
+    "tier": "X",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 17166
+    },
+    "date": 1798396914450,
+    "duration": 180198,
+    "left": {
+      "bet_amount": 1096172,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 10,
+      "name": "Gene",
+      "normal_bettors": 7,
+      "win_streak": -5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1258758,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 9,
+      "name": "Haoumaru",
+      "normal_bettors": 17,
+      "win_streak": -3
+    },
+    "sum": 149992373,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 4941
+    },
+    "date": 1798397114651,
+    "duration": 146203,
+    "left": {
+      "bet_amount": 1104101,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 8,
+      "name": "High dio",
+      "normal_bettors": 13,
+      "win_streak": 0
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1075573,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 6,
+      "name": "Nappa",
+      "normal_bettors": 13,
+      "win_streak": 1
+    },
+    "sum": 150007121,
+    "tier": "P",
+    "winner": "Right"
   }
 ]
