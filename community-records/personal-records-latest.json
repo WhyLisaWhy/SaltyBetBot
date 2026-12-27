@@ -1182708,5 +1182708,113 @@
     "sum": 148936955,
     "tier": "P",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 22865
+    },
+    "date": 1798382074655,
+    "duration": 164180,
+    "left": {
+      "bet_amount": 1044529,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Komachi_raoh",
+      "normal_bettors": 13,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1241005,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 9,
+      "name": "Weiss-ritter",
+      "normal_bettors": 15,
+      "win_streak": 1
+    },
+    "sum": 148933744,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 11213
+    },
+    "date": 1798382284649,
+    "duration": 149994,
+    "left": {
+      "bet_amount": 479750,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Jet-stingray",
+      "normal_bettors": 5,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2564578,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 10,
+      "name": "Boss black battler",
+      "normal_bettors": 25,
+      "win_streak": -1
+    },
+    "sum": 148952641,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 5028
+    },
+    "date": 1798382470850,
+    "duration": 125991,
+    "left": {
+      "bet_amount": 3711301,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 11,
+      "name": "Galacta knight mvc",
+      "normal_bettors": 25,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 690803,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Youkanman",
+      "normal_bettors": 9,
+      "win_streak": 1
+    },
+    "sum": 148941428,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 16111
+    },
+    "date": 1798382641049,
+    "duration": 110199,
+    "left": {
+      "bet_amount": 1019082,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Dante 4",
+      "normal_bettors": 14,
+      "win_streak": -6
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2399313,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 11,
+      "name": "Condor heads",
+      "normal_bettors": 22,
+      "win_streak": -1
+    },
+    "sum": 148942363,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
