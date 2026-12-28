@@ -1188565,5 +1188565,32 @@
     "sum": 1550,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 7014
+    },
+    "date": 1798432184451,
+    "duration": 90200,
+    "left": {
+      "bet_amount": 1305143,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 8,
+      "name": "Mizukami hokuto",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 950438,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 10,
+      "name": "Classic ryu hayabusa",
+      "normal_bettors": 11,
+      "win_streak": 2
+    },
+    "sum": 149871726,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
