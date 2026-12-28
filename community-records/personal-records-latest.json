@@ -1197664,5 +1197664,113 @@
     "sum": 9264,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1798496360652,
+    "duration": 129983,
+    "left": {
+      "bet_amount": 360524,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 10,
+      "name": "Susano'o",
+      "normal_bettors": 26,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 109825,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Abore",
+      "normal_bettors": 12,
+      "win_streak": 1
+    },
+    "sum": 12741,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 12742
+    },
+    "date": 1798496556851,
+    "duration": 129189,
+    "left": {
+      "bet_amount": 111173,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Iwaminokami",
+      "normal_bettors": 10,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 400263,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 16,
+      "name": "Hibachi",
+      "normal_bettors": 34,
+      "win_streak": 1
+    },
+    "sum": 12742,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 16172
+    },
+    "date": 1798496727050,
+    "duration": 110195,
+    "left": {
+      "bet_amount": 591640,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 15,
+      "name": "A-rugal",
+      "normal_bettors": 36,
+      "win_streak": 10
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 82592,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Sonans",
+      "normal_bettors": 9,
+      "win_streak": 2
+    },
+    "sum": 16172,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 18370
+    },
+    "date": 1798496967251,
+    "duration": 176199,
+    "left": {
+      "bet_amount": 67043,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Susano'o",
+      "normal_bettors": 9,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 528760,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 15,
+      "name": "Hibachi",
+      "normal_bettors": 37,
+      "win_streak": 2
+    },
+    "sum": 18370,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
