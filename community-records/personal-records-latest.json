@@ -1197772,5 +1197772,32 @@
     "sum": 18370,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 20621
+    },
+    "date": 1798497289855,
+    "duration": 258606,
+    "left": {
+      "bet_amount": 318582,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 13,
+      "name": "A-rugal",
+      "normal_bettors": 17,
+      "win_streak": 11
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 316685,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 19,
+      "name": "Hibachi",
+      "normal_bettors": 25,
+      "win_streak": 2
+    },
+    "sum": 20621,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
