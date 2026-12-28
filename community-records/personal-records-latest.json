@@ -1190644,5 +1190644,59 @@
     "sum": 150020545,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 6000
+    },
+    "date": 1798446267720,
+    "duration": 241232,
+    "left": {
+      "bet_amount": 382247,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Tsu-",
+      "normal_bettors": 8,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3040426,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 13,
+      "name": "Devilbat-schilt",
+      "normal_bettors": 19,
+      "win_streak": -2
+    },
+    "sum": 150035460,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 14432
+    },
+    "date": 1798446417848,
+    "duration": 90193,
+    "left": {
+      "bet_amount": 577951,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Syuren kano",
+      "normal_bettors": 6,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4158541,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 11,
+      "name": "Super metroid",
+      "normal_bettors": 21,
+      "win_streak": 6
+    },
+    "sum": 150029460,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
