@@ -1197448,5 +1197448,113 @@
     "sum": 2213,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 3058
+    },
+    "date": 1798494719455,
+    "duration": 256205,
+    "left": {
+      "bet_amount": 148572,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 12,
+      "name": "Sonans",
+      "normal_bettors": 23,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 81216,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Sparkster",
+      "normal_bettors": 12,
+      "win_streak": 1
+    },
+    "sum": 3058,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1798494873449,
+    "duration": 99996,
+    "left": {
+      "bet_amount": 202861,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 10,
+      "name": "Index(maid) ver1.16",
+      "normal_bettors": 28,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 54775,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Master fuuma",
+      "normal_bettors": 8,
+      "win_streak": 2
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1798495133649,
+    "duration": 199994,
+    "left": {
+      "bet_amount": 113635,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 8,
+      "name": "Noa",
+      "normal_bettors": 29,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 181822,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Susano'o",
+      "normal_bettors": 12,
+      "win_streak": -3
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1798495359876,
+    "duration": 170022,
+    "left": {
+      "bet_amount": 159383,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Nogami_aoi",
+      "normal_bettors": 8,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 219633,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 11,
+      "name": "Abore",
+      "normal_bettors": 29,
+      "win_streak": -1
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
