@@ -1188970,5 +1188970,113 @@
     "sum": 149735682,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 11462
+    },
+    "date": 1798435408854,
+    "duration": 60003,
+    "left": {
+      "bet_amount": 2290082,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 9,
+      "name": "Rockula",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2722919,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 6,
+      "name": "Shinobu kawasaki",
+      "normal_bettors": 7,
+      "win_streak": -4
+    },
+    "sum": 149713753,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 34053
+    },
+    "date": 1798435555053,
+    "duration": 86002,
+    "left": {
+      "bet_amount": 1388083,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 6,
+      "name": "Shaolon",
+      "normal_bettors": 15,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 505729,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 4,
+      "name": "Kyogoku majikina mioh",
+      "normal_bettors": 7,
+      "win_streak": 1
+    },
+    "sum": 149702291,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 796
+    },
+    "date": 1798435669050,
+    "duration": 60000,
+    "left": {
+      "bet_amount": 2381781,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 9,
+      "name": "Garner",
+      "normal_bettors": 14,
+      "win_streak": 4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1019892,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Kosanjou",
+      "normal_bettors": 11,
+      "win_streak": -3
+    },
+    "sum": 149668238,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 25560
+    },
+    "date": 1798435799257,
+    "duration": 74009,
+    "left": {
+      "bet_amount": 1802745,
+      "ignored_bettors": 14,
+      "illuminati_bettors": 7,
+      "name": "Saint kyo",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 704736,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Wooden_doll",
+      "normal_bettors": 8,
+      "win_streak": -5
+    },
+    "sum": 149667442,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
