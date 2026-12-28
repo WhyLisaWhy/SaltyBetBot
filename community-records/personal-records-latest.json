@@ -1189915,5 +1189915,140 @@
     "sum": 149744280,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1798441354083,
+    "duration": 150373,
+    "left": {
+      "bet_amount": 2895048,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 9,
+      "name": "Maherl",
+      "normal_bettors": 17,
+      "win_streak": 0
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 460906,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 6,
+      "name": "Rosa nl",
+      "normal_bettors": 10,
+      "win_streak": 0
+    },
+    "sum": 149745644,
+    "tier": "P",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 40621
+    },
+    "date": 1798441509850,
+    "duration": 96198,
+    "left": {
+      "bet_amount": 538104,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Mercurius",
+      "normal_bettors": 4,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3446631,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 10,
+      "name": "Roppen heimer EX",
+      "normal_bettors": 23,
+      "win_streak": 3
+    },
+    "sum": 149745643,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 22700
+    },
+    "date": 1798441660052,
+    "duration": 90202,
+    "left": {
+      "bet_amount": 740502,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Otona suzu",
+      "normal_bettors": 6,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2271408,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 11,
+      "name": "Extrahighfairy",
+      "normal_bettors": 23,
+      "win_streak": 2
+    },
+    "sum": 149705022,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 13263
+    },
+    "date": 1798441844050,
+    "duration": 124000,
+    "left": {
+      "bet_amount": 3420887,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 10,
+      "name": "Sion tatari EX2",
+      "normal_bettors": 23,
+      "win_streak": 10
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 482365,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Aya hasebe",
+      "normal_bettors": 5,
+      "win_streak": 6
+    },
+    "sum": 149682322,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 46983
+    },
+    "date": 1798442010249,
+    "duration": 99985,
+    "left": {
+      "bet_amount": 923055,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Kosanjou",
+      "normal_bettors": 10,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1730982,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 10,
+      "name": "Nu-13 EX",
+      "normal_bettors": 15,
+      "win_streak": 5
+    },
+    "sum": 149684185,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
