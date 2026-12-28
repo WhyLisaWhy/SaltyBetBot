@@ -1193479,5 +1193479,113 @@
     "sum": 149985856,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 20160
+    },
+    "date": 1798467634654,
+    "duration": 78601,
+    "left": {
+      "bet_amount": 726575,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 7,
+      "name": "Rin EX4",
+      "normal_bettors": 9,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1004967,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 5,
+      "name": "Bike myson sr.",
+      "normal_bettors": 15,
+      "win_streak": -2
+    },
+    "sum": 149985857,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 11842
+    },
+    "date": 1798467800853,
+    "duration": 106001,
+    "left": {
+      "bet_amount": 593488,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Ettoman",
+      "normal_bettors": 8,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1894231,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 8,
+      "name": "Sheana",
+      "normal_bettors": 16,
+      "win_streak": 3
+    },
+    "sum": 149965697,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 16176
+    },
+    "date": 1798467930863,
+    "duration": 75999,
+    "left": {
+      "bet_amount": 1493320,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Metal slug rugal",
+      "normal_bettors": 12,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 857804,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 5,
+      "name": "Condor heads",
+      "normal_bettors": 11,
+      "win_streak": -2
+    },
+    "sum": 149953855,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 23314
+    },
+    "date": 1798468111054,
+    "duration": 114001,
+    "left": {
+      "bet_amount": 976316,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Kamishiro_aya",
+      "normal_bettors": 8,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1745275,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 8,
+      "name": "Nono",
+      "normal_bettors": 18,
+      "win_streak": -1
+    },
+    "sum": 149963048,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
