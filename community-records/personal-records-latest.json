@@ -1188862,5 +1188862,113 @@
     "sum": 149772057,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 36128
+    },
+    "date": 1798434121852,
+    "duration": 89989,
+    "left": {
+      "bet_amount": 2417512,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 10,
+      "name": "Nim woo",
+      "normal_bettors": 24,
+      "win_streak": 6
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 530238,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Chrome dome EX",
+      "normal_bettors": 11,
+      "win_streak": -6
+    },
+    "sum": 149738361,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 11266
+    },
+    "date": 1798434312052,
+    "duration": 129953,
+    "left": {
+      "bet_amount": 24215240,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 15,
+      "name": "A-minagi",
+      "normal_bettors": 25,
+      "win_streak": 5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2528902,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Ss6 renfa",
+      "normal_bettors": 7,
+      "win_streak": 1
+    },
+    "sum": 149746169,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 11664
+    },
+    "date": 1798434498271,
+    "duration": 126219,
+    "left": {
+      "bet_amount": 972731,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 9,
+      "name": "Mallow smrpg",
+      "normal_bettors": 9,
+      "win_streak": -5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3313148,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 12,
+      "name": "Zorf giudecca",
+      "normal_bettors": 24,
+      "win_streak": -1
+    },
+    "sum": 149747346,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 21929
+    },
+    "date": 1798434784458,
+    "duration": 226201,
+    "left": {
+      "bet_amount": 1499151,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 7,
+      "name": "Helion",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1034128,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Binjyobrothers",
+      "normal_bettors": 12,
+      "win_streak": 2
+    },
+    "sum": 149735682,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
