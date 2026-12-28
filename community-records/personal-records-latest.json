@@ -1194289,5 +1194289,113 @@
     "sum": 150220535,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 25162
+    },
+    "date": 1798472903139,
+    "duration": 69288,
+    "left": {
+      "bet_amount": 552389,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 5,
+      "name": "Sagastick negnin",
+      "normal_bettors": 9,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1853859,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 9,
+      "name": "Guy_cecil",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "sum": 150223422,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1798473300253,
+    "duration": 126200,
+    "left": {
+      "bet_amount": 90501,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 9,
+      "name": "Ultimate armor x8",
+      "normal_bettors": 31,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 47752,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Amingo MVC2",
+      "normal_bettors": 8,
+      "win_streak": -2
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 2355
+    },
+    "date": 1798473500447,
+    "duration": 140197,
+    "left": {
+      "bet_amount": 79993,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Satuki cvs",
+      "normal_bettors": 15,
+      "win_streak": -3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 105309,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 9,
+      "name": "Sephiroth AK",
+      "normal_bettors": 25,
+      "win_streak": -1
+    },
+    "sum": 2355,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1798473670452,
+    "duration": 109999,
+    "left": {
+      "bet_amount": 179194,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 11,
+      "name": "Eddie mvc",
+      "normal_bettors": 28,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 60189,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Shenlong",
+      "normal_bettors": 7,
+      "win_streak": -1
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
