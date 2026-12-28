@@ -1195207,5 +1195207,113 @@
     "sum": 150060825,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 27042
+    },
+    "date": 1798480135653,
+    "duration": 120000,
+    "left": {
+      "bet_amount": 653098,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Space zero",
+      "normal_bettors": 6,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1530331,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 8,
+      "name": "Vengeful bardock",
+      "normal_bettors": 18,
+      "win_streak": 3
+    },
+    "sum": 150063897,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 27199
+    },
+    "date": 1798480319850,
+    "duration": 130169,
+    "left": {
+      "bet_amount": 1060083,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 5,
+      "name": "Hawkeye sd",
+      "normal_bettors": 17,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1463390,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Erika wagner",
+      "normal_bettors": 12,
+      "win_streak": -12
+    },
+    "sum": 150075238,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 4202
+    },
+    "date": 1798480716252,
+    "duration": 140202,
+    "left": {
+      "bet_amount": 371957,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Zwei EX6",
+      "normal_bettors": 5,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3851201,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 10,
+      "name": "Rei EX",
+      "normal_bettors": 21,
+      "win_streak": -1
+    },
+    "sum": 150111846,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 17720
+    },
+    "date": 1798480896251,
+    "duration": 123997,
+    "left": {
+      "bet_amount": 648614,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 7,
+      "name": "Garjian's el fuerte",
+      "normal_bettors": 8,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 738594,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 3,
+      "name": "Yuki_the_crimsondead",
+      "normal_bettors": 12,
+      "win_streak": 2
+    },
+    "sum": 150112252,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
