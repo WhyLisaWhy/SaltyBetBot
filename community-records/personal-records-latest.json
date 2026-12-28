@@ -1191292,5 +1191292,113 @@
     "sum": 1550,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1798451259785,
+    "duration": 280313,
+    "left": {
+      "bet_amount": 94727,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "D4 rider",
+      "normal_bettors": 6,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 176233,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 13,
+      "name": "Lambda",
+      "normal_bettors": 23,
+      "win_streak": 2
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 2376
+    },
+    "date": 1798451475852,
+    "duration": 156198,
+    "left": {
+      "bet_amount": 235914,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 12,
+      "name": "Boring kagekiyo",
+      "normal_bettors": 22,
+      "win_streak": -3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 40237,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Freddie mercury",
+      "normal_bettors": 6,
+      "win_streak": -1
+    },
+    "sum": 2376,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 2778
+    },
+    "date": 1798451659853,
+    "duration": 123974,
+    "left": {
+      "bet_amount": 165267,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Seinosuke",
+      "normal_bettors": 10,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 150477,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 10,
+      "name": "Rei ayanami",
+      "normal_bettors": 22,
+      "win_streak": -1
+    },
+    "sum": 2778,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1798451890049,
+    "duration": 169997,
+    "left": {
+      "bet_amount": 179945,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Pucca-toppo",
+      "normal_bettors": 15,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 140067,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 6,
+      "name": "Yae-k",
+      "normal_bettors": 15,
+      "win_streak": -2
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
