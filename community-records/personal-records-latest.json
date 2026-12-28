@@ -1194613,5 +1194613,86 @@
     "sum": 5692,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 8519
+    },
+    "date": 1798475558048,
+    "duration": 130191,
+    "left": {
+      "bet_amount": 111066,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 12,
+      "name": "Epyon",
+      "normal_bettors": 11,
+      "win_streak": 5
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 425672,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 14,
+      "name": "Copy x",
+      "normal_bettors": 29,
+      "win_streak": 3
+    },
+    "sum": 8519,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 10699
+    },
+    "date": 1798475754253,
+    "duration": 135490,
+    "left": {
+      "bet_amount": 549937,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 15,
+      "name": "Ultimate armor x8",
+      "normal_bettors": 31,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 121452,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Zankuro EX2",
+      "normal_bettors": 11,
+      "win_streak": 3
+    },
+    "sum": 10699,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1798475998449,
+    "duration": 184195,
+    "left": {
+      "bet_amount": 208597,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Asuras",
+      "normal_bettors": 13,
+      "win_streak": 6
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 350298,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 12,
+      "name": "Copy x",
+      "normal_bettors": 30,
+      "win_streak": 4
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
