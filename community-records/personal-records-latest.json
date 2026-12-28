@@ -1195774,5 +1195774,86 @@
     "sum": 150126356,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 14358
+    },
+    "date": 1798483916660,
+    "duration": 256206,
+    "left": {
+      "bet_amount": 2540947,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 10,
+      "name": "Lemeza",
+      "normal_bettors": 23,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 479238,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Einsatz",
+      "normal_bettors": 6,
+      "win_streak": -10
+    },
+    "sum": 150131323,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 23772
+    },
+    "date": 1798484080851,
+    "duration": 104000,
+    "left": {
+      "bet_amount": 430951,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Pinocchio skinfaxi",
+      "normal_bettors": 7,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1076929,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 6,
+      "name": "Ootani reimu",
+      "normal_bettors": 16,
+      "win_streak": 2
+    },
+    "sum": 150134016,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 28924
+    },
+    "date": 1798484220853,
+    "duration": 80004,
+    "left": {
+      "bet_amount": 564688,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Vebel",
+      "normal_bettors": 6,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2454027,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 7,
+      "name": "Aztec toki",
+      "normal_bettors": 18,
+      "win_streak": 2
+    },
+    "sum": 150143324,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
