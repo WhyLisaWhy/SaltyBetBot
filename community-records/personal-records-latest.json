@@ -1191238,5 +1191238,59 @@
     "sum": 150049298,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1798450649061,
+    "duration": 240208,
+    "left": {
+      "bet_amount": 60301,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Ditto",
+      "normal_bettors": 8,
+      "win_streak": -5
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 80390,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 9,
+      "name": "Jotaro mythos",
+      "normal_bettors": 24,
+      "win_streak": -4
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1798450913251,
+    "duration": 209999,
+    "left": {
+      "bet_amount": 102444,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Israfel",
+      "normal_bettors": 19,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 104176,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 10,
+      "name": "Noah",
+      "normal_bettors": 12,
+      "win_streak": -3
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
