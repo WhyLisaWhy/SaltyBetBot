@@ -1191022,5 +1191022,86 @@
     "sum": 149963774,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 26341
+    },
+    "date": 1798448755691,
+    "duration": 200242,
+    "left": {
+      "bet_amount": 402399,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Italian kenshiro",
+      "normal_bettors": 5,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2152882,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 13,
+      "name": "Forione",
+      "normal_bettors": 19,
+      "win_streak": -5
+    },
+    "sum": 149945252,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 10708
+    },
+    "date": 1798449055869,
+    "duration": 240212,
+    "left": {
+      "bet_amount": 363374,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Itachi uchiha",
+      "normal_bettors": 3,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3467080,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 12,
+      "name": "The jackie chan",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "sum": 150077522,
+    "tier": "X",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1798449216092,
+    "duration": 100240,
+    "left": {
+      "bet_amount": 351552,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Uzumaki naruto",
+      "normal_bettors": 6,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 7913313,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 12,
+      "name": "Makishi masao",
+      "normal_bettors": 17,
+      "win_streak": 3
+    },
+    "sum": 150078641,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
