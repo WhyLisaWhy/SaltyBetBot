@@ -1191400,5 +1191400,140 @@
     "sum": 1550,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1798452126281,
+    "duration": 176027,
+    "left": {
+      "bet_amount": 366159,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 12,
+      "name": "Diba",
+      "normal_bettors": 22,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 56971,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Dark nation",
+      "normal_bettors": 10,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1798452346464,
+    "duration": 160205,
+    "left": {
+      "bet_amount": 212470,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "SonGohan",
+      "normal_bettors": 11,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 231353,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 11,
+      "name": "Marihana",
+      "normal_bettors": 22,
+      "win_streak": -3
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 2965
+    },
+    "date": 1798452602650,
+    "duration": 196196,
+    "left": {
+      "bet_amount": 187594,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 9,
+      "name": "Ditto",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 281319,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Noah",
+      "normal_bettors": 15,
+      "win_streak": 1
+    },
+    "sum": 2965,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 7343
+    },
+    "date": 1798452812852,
+    "duration": 146198,
+    "left": {
+      "bet_amount": 323788,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 12,
+      "name": "Lambda",
+      "normal_bettors": 23,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 79621,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Boring kagekiyo",
+      "normal_bettors": 10,
+      "win_streak": 1
+    },
+    "sum": 7343,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 9109
+    },
+    "date": 1798453037050,
+    "duration": 164200,
+    "left": {
+      "bet_amount": 295227,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 10,
+      "name": "Rei ayanami",
+      "normal_bettors": 27,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 50139,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Pucca-toppo",
+      "normal_bettors": 9,
+      "win_streak": 1
+    },
+    "sum": 9109,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
