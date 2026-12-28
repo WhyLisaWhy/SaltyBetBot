@@ -1194505,5 +1194505,113 @@
     "sum": 3385,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1798474707511,
+    "duration": 140261,
+    "left": {
+      "bet_amount": 244964,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Rasho-zero",
+      "normal_bettors": 11,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 197357,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 12,
+      "name": "Copy x",
+      "normal_bettors": 28,
+      "win_streak": 2
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 3459
+    },
+    "date": 1798474921451,
+    "duration": 160001,
+    "left": {
+      "bet_amount": 349468,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 11,
+      "name": "Ultimate armor x8",
+      "normal_bettors": 30,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 104022,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Satuki cvs",
+      "normal_bettors": 10,
+      "win_streak": 1
+    },
+    "sum": 3459,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 4479
+    },
+    "date": 1798475137649,
+    "duration": 155948,
+    "left": {
+      "bet_amount": 69976,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Eddie mvc",
+      "normal_bettors": 9,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 254003,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 9,
+      "name": "Zankuro EX2",
+      "normal_bettors": 29,
+      "win_streak": 2
+    },
+    "sum": 4479,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 5692
+    },
+    "date": 1798475367849,
+    "duration": 176188,
+    "left": {
+      "bet_amount": 147160,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 15,
+      "name": "Cafelier",
+      "normal_bettors": 12,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 290655,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 10,
+      "name": "Asuras",
+      "normal_bettors": 26,
+      "win_streak": 5
+    },
+    "sum": 5692,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
