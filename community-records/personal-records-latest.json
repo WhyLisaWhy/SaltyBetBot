@@ -1193884,5 +1193884,113 @@
     "sum": 149952621,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 48577
+    },
+    "date": 1798470215120,
+    "duration": 80267,
+    "left": {
+      "bet_amount": 1328940,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 6,
+      "name": "Lumina",
+      "normal_bettors": 11,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 627972,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 6,
+      "name": "Linne z",
+      "normal_bettors": 15,
+      "win_streak": 1
+    },
+    "sum": 149953615,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 10036
+    },
+    "date": 1798470516064,
+    "duration": 86208,
+    "left": {
+      "bet_amount": 2311050,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 8,
+      "name": "Yagumo_ex",
+      "normal_bettors": 18,
+      "win_streak": 4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 824521,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Daiyousei_hsts",
+      "normal_bettors": 10,
+      "win_streak": 4
+    },
+    "sum": 150049035,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 19515
+    },
+    "date": 1798470676053,
+    "duration": 100003,
+    "left": {
+      "bet_amount": 1114614,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Sanic",
+      "normal_bettors": 10,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1569867,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 10,
+      "name": "Shiina noriko",
+      "normal_bettors": 17,
+      "win_streak": -1
+    },
+    "sum": 150076827,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 14687
+    },
+    "date": 1798470870253,
+    "duration": 140000,
+    "left": {
+      "bet_amount": 405234,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Claus",
+      "normal_bettors": 5,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2448877,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 10,
+      "name": "Ness EX3",
+      "normal_bettors": 25,
+      "win_streak": 1
+    },
+    "sum": 150057312,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
