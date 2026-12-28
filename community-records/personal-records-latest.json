@@ -1191697,5 +1191697,86 @@
     "sum": 150055846,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 5912
+    },
+    "date": 1798455901271,
+    "duration": 160013,
+    "left": {
+      "bet_amount": 2138924,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Melt koa",
+      "normal_bettors": 18,
+      "win_streak": 7
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 531299,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Lugia ex",
+      "normal_bettors": 7,
+      "win_streak": 1
+    },
+    "sum": 150038487,
+    "tier": "X",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 15296
+    },
+    "date": 1798456121452,
+    "duration": 164200,
+    "left": {
+      "bet_amount": 1709841,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 11,
+      "name": "S-yuuka",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 655630,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Kyoushirou senryou",
+      "normal_bettors": 7,
+      "win_streak": 1
+    },
+    "sum": 150039952,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 8201
+    },
+    "date": 1798456291655,
+    "duration": 114203,
+    "left": {
+      "bet_amount": 785353,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Shin 2",
+      "normal_bettors": 10,
+      "win_streak": -6
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1206132,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 9,
+      "name": "Borer",
+      "normal_bettors": 14,
+      "win_streak": 2
+    },
+    "sum": 150045766,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
