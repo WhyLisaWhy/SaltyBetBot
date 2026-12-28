@@ -1194181,5 +1194181,113 @@
     "sum": 150229867,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 35306
+    },
+    "date": 1798472203468,
+    "duration": 116212,
+    "left": {
+      "bet_amount": 1831715,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 7,
+      "name": "Flame demon",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 968827,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Arena",
+      "normal_bettors": 11,
+      "win_streak": 1
+    },
+    "sum": 150240777,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 17737
+    },
+    "date": 1798472383453,
+    "duration": 120000,
+    "left": {
+      "bet_amount": 1750239,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 9,
+      "name": "Ghost kick",
+      "normal_bettors": 21,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1176372,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Neo dio EX3",
+      "normal_bettors": 12,
+      "win_streak": 1
+    },
+    "sum": 150205471,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 16430
+    },
+    "date": 1798472557652,
+    "duration": 119999,
+    "left": {
+      "bet_amount": 2947192,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 10,
+      "name": "Lf2 - rudolf",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 588393,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Metal mario",
+      "normal_bettors": 10,
+      "win_streak": 1
+    },
+    "sum": 150217273,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 4411
+    },
+    "date": 1798472773853,
+    "duration": 156207,
+    "left": {
+      "bet_amount": 1200607,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Shanghai doll",
+      "normal_bettors": 12,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1830052,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 10,
+      "name": "Cliff-tsunade-godaime",
+      "normal_bettors": 21,
+      "win_streak": 1
+    },
+    "sum": 150220535,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
