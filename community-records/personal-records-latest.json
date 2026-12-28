@@ -1191643,5 +1191643,59 @@
     "sum": 2160,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1798455551052,
+    "duration": 90200,
+    "left": {
+      "bet_amount": 879840,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 7,
+      "name": "Madalitso",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2094691,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Xerxes",
+      "normal_bettors": 10,
+      "win_streak": -1
+    },
+    "sum": 150055847,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 17359
+    },
+    "date": 1798455691051,
+    "duration": 80002,
+    "left": {
+      "bet_amount": 605374,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 5,
+      "name": "Sekibanki",
+      "normal_bettors": 7,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1221637,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 7,
+      "name": "J lance",
+      "normal_bettors": 16,
+      "win_streak": 5
+    },
+    "sum": 150055846,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
