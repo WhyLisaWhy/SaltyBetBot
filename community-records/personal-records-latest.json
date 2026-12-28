@@ -1194694,5 +1194694,86 @@
     "sum": 1550,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 4134
+    },
+    "date": 1798476258254,
+    "duration": 199804,
+    "left": {
+      "bet_amount": 263226,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Zankuro EX2",
+      "normal_bettors": 17,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 425714,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 18,
+      "name": "Asuras",
+      "normal_bettors": 27,
+      "win_streak": 6
+    },
+    "sum": 4134,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1760
+    },
+    "date": 1798477111253,
+    "duration": 140207,
+    "left": {
+      "bet_amount": 452970,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 5,
+      "name": "Olof",
+      "normal_bettors": 8,
+      "win_streak": 0
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1643366,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 8,
+      "name": "Robin NW",
+      "normal_bettors": 15,
+      "win_streak": 0
+    },
+    "sum": 150204927,
+    "tier": "P",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 19439
+    },
+    "date": 1798477265452,
+    "duration": 90201,
+    "left": {
+      "bet_amount": 4034613,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 12,
+      "name": "Guts",
+      "normal_bettors": 25,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 404612,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Bane's a big guy",
+      "normal_bettors": 5,
+      "win_streak": -4
+    },
+    "sum": 150203167,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
