@@ -1188108,5 +1188108,111 @@
     "sum": 149886995,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 17834
+    },
+    "date": 1798423257247,
+    "duration": 117996,
+    "left": {
+      "bet_amount": 1848546,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 5,
+      "name": "Earl",
+      "normal_bettors": 18,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1880552,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 11,
+      "name": "Psychopath kyo",
+      "normal_bettors": 15,
+      "win_streak": -14
+    },
+    "sum": 149851363,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": "None",
+    "date": 1798423422077,
+    "duration": 106625,
+    "left": {
+      "bet_amount": 18351,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Goryujin",
+      "normal_bettors": 4,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 21211,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 3,
+      "name": "Anna ex",
+      "normal_bettors": 14,
+      "win_streak": 6
+    },
+    "sum": 149869333,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1798423865849,
+    "duration": 180189,
+    "left": {
+      "bet_amount": 85772,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 10,
+      "name": "C3reimu",
+      "normal_bettors": 25,
+      "win_streak": -3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 103985,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 12,
+      "name": "Nazuna_inuwaka",
+      "normal_bettors": 28,
+      "win_streak": -2
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1798424092051,
+    "duration": 170200,
+    "left": {
+      "bet_amount": 181889,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 13,
+      "name": "Nega peach EX3",
+      "normal_bettors": 42,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 88696,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Kenzo",
+      "normal_bettors": 11,
+      "win_streak": 6
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
