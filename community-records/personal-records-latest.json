@@ -1194397,5 +1194397,113 @@
     "sum": 1550,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 2067
+    },
+    "date": 1798473924666,
+    "duration": 194012,
+    "left": {
+      "bet_amount": 177979,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 9,
+      "name": "Killa and ren EX",
+      "normal_bettors": 28,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 105402,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Zankuro EX2",
+      "normal_bettors": 9,
+      "win_streak": 1
+    },
+    "sum": 2067,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1798474120852,
+    "duration": 140003,
+    "left": {
+      "bet_amount": 80342,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Takenaka hanbei",
+      "normal_bettors": 10,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 240962,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 11,
+      "name": "Cafelier",
+      "normal_bettors": 32,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 2064
+    },
+    "date": 1798474301052,
+    "duration": 124200,
+    "left": {
+      "bet_amount": 156069,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 9,
+      "name": "Warlock",
+      "normal_bettors": 25,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 241919,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Asuras",
+      "normal_bettors": 15,
+      "win_streak": 4
+    },
+    "sum": 2064,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 3385
+    },
+    "date": 1798474501270,
+    "duration": 144217,
+    "left": {
+      "bet_amount": 68286,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Epyon",
+      "normal_bettors": 9,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 346175,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 11,
+      "name": "Clarice di lanza",
+      "normal_bettors": 34,
+      "win_streak": 1
+    },
+    "sum": 3385,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
