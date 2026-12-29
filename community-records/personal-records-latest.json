@@ -1198015,5 +1198015,113 @@
     "sum": 150698815,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 5596
+    },
+    "date": 1798503502452,
+    "duration": 116000,
+    "left": {
+      "bet_amount": 1404332,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 10,
+      "name": "Laser eye",
+      "normal_bettors": 24,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 683709,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Kirigamine kiriko_k",
+      "normal_bettors": 8,
+      "win_streak": 2
+    },
+    "sum": 150696514,
+    "tier": "X",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 20672
+    },
+    "date": 1798503682652,
+    "duration": 116196,
+    "left": {
+      "bet_amount": 1082017,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Heavyarms custom",
+      "normal_bettors": 17,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2604043,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 9,
+      "name": "Ella",
+      "normal_bettors": 15,
+      "win_streak": -3
+    },
+    "sum": 150699228,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 8742
+    },
+    "date": 1798503838652,
+    "duration": 100002,
+    "left": {
+      "bet_amount": 867139,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Mushroom dad",
+      "normal_bettors": 9,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1205432,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 7,
+      "name": "Shelby cobra",
+      "normal_bettors": 23,
+      "win_streak": -2
+    },
+    "sum": 150678556,
+    "tier": "X",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 3567
+    },
+    "date": 1798504068852,
+    "duration": 169993,
+    "left": {
+      "bet_amount": 1633440,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 8,
+      "name": "Reptile mk2",
+      "normal_bettors": 20,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 641423,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Jax",
+      "normal_bettors": 8,
+      "win_streak": -2
+    },
+    "sum": 150684800,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
