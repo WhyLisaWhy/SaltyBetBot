@@ -1206078,5 +1206078,113 @@
     "sum": 151210552,
     "tier": "X",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 35656
+    },
+    "date": 1798564663262,
+    "duration": 150207,
+    "left": {
+      "bet_amount": 660306,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Reptile",
+      "normal_bettors": 9,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1283065,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 10,
+      "name": "Pocket Akuma",
+      "normal_bettors": 11,
+      "win_streak": 3
+    },
+    "sum": 151187562,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 18622
+    },
+    "date": 1798564813292,
+    "duration": 90039,
+    "left": {
+      "bet_amount": 569179,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Crystal",
+      "normal_bettors": 9,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 848998,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 6,
+      "name": "Ahau kin",
+      "normal_bettors": 10,
+      "win_streak": -3
+    },
+    "sum": 151205416,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 13253
+    },
+    "date": 1798564995450,
+    "duration": 121996,
+    "left": {
+      "bet_amount": 641461,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Saint-of-silver",
+      "normal_bettors": 6,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1984520,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 9,
+      "name": "Krizalid-kofm-kbr",
+      "normal_bettors": 21,
+      "win_streak": 1
+    },
+    "sum": 151186794,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 39384
+    },
+    "date": 1798565099451,
+    "duration": 49970,
+    "left": {
+      "bet_amount": 1142052,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 8,
+      "name": "Deuce",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 629795,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Mike EX2",
+      "normal_bettors": 8,
+      "win_streak": -3
+    },
+    "sum": 151173541,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
