@@ -1207671,5 +1207671,140 @@
     "sum": 151245619,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 17980
+    },
+    "date": 1798579036672,
+    "duration": 140220,
+    "left": {
+      "bet_amount": 985175,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 6,
+      "name": "Gen sfa",
+      "normal_bettors": 14,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 775261,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Morilen",
+      "normal_bettors": 9,
+      "win_streak": -1
+    },
+    "sum": 151259466,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 32418
+    },
+    "date": 1798579246852,
+    "duration": 144206,
+    "left": {
+      "bet_amount": 1615205,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Silver the hedgehog",
+      "normal_bettors": 9,
+      "win_streak": -5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3781855,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 9,
+      "name": "Mizuka tank",
+      "normal_bettors": 21,
+      "win_streak": -1
+    },
+    "sum": 151281797,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 2400
+    },
+    "date": 1798579396852,
+    "duration": 89998,
+    "left": {
+      "bet_amount": 1702897,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 8,
+      "name": "Kyo_sv",
+      "normal_bettors": 19,
+      "win_streak": 6
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 569313,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Gardener",
+      "normal_bettors": 9,
+      "win_streak": -5
+    },
+    "sum": 151295525,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 8184
+    },
+    "date": 1798579533050,
+    "duration": 86001,
+    "left": {
+      "bet_amount": 775735,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Pelecanus",
+      "normal_bettors": 11,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1064042,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 5,
+      "name": "Koakuma_hsts",
+      "normal_bettors": 17,
+      "win_streak": 2
+    },
+    "sum": 151296327,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 9843
+    },
+    "date": 1798579697256,
+    "duration": 104205,
+    "left": {
+      "bet_amount": 912941,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Old gouken",
+      "normal_bettors": 11,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 940804,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 7,
+      "name": "Octor",
+      "normal_bettors": 16,
+      "win_streak": 2
+    },
+    "sum": 151302248,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
