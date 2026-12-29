@@ -1200877,5 +1200877,32 @@
     "sum": 7204,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1798522965045,
+    "duration": 131195,
+    "left": {
+      "bet_amount": 580156,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 11,
+      "name": "Pocket joker",
+      "normal_bettors": 17,
+      "win_streak": 5
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 226055,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 7,
+      "name": "Yuri",
+      "normal_bettors": 23,
+      "win_streak": 3
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
