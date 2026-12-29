@@ -1208616,5 +1208616,113 @@
     "sum": 151472449,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 17858
+    },
+    "date": 1798585395670,
+    "duration": 80015,
+    "left": {
+      "bet_amount": 1046196,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 9,
+      "name": "Baldi",
+      "normal_bettors": 15,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 903440,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Lion(coh)",
+      "normal_bettors": 9,
+      "win_streak": -1
+    },
+    "sum": 151449430,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 13422
+    },
+    "date": 1798585677850,
+    "duration": 219960,
+    "left": {
+      "bet_amount": 608049,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Forecaster blackmore",
+      "normal_bettors": 9,
+      "win_streak": -5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2471970,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 11,
+      "name": "Drdoom",
+      "normal_bettors": 28,
+      "win_streak": 7
+    },
+    "sum": 151431572,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 16178
+    },
+    "date": 1798585818053,
+    "duration": 80001,
+    "left": {
+      "bet_amount": 2625217,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 8,
+      "name": "Deluxe athena",
+      "normal_bettors": 16,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2903831,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 8,
+      "name": "Washizuka b style",
+      "normal_bettors": 10,
+      "win_streak": -6
+    },
+    "sum": 151418150,
+    "tier": "X",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 16064
+    },
+    "date": 1798586152251,
+    "duration": 83999,
+    "left": {
+      "bet_amount": 3145672,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 8,
+      "name": "Getter-3",
+      "normal_bettors": 26,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1634398,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 11,
+      "name": "Maria EX2",
+      "normal_bettors": 10,
+      "win_streak": 1
+    },
+    "sum": 151435936,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
