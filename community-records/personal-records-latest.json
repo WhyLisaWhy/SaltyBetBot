@@ -1198447,5 +1198447,140 @@
     "sum": 150635798,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 770
+    },
+    "date": 1798506286948,
+    "duration": 200498,
+    "left": {
+      "bet_amount": 1199026,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Test a.i.",
+      "normal_bettors": 16,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1674763,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 8,
+      "name": "Rober pasta",
+      "normal_bettors": 17,
+      "win_streak": 0
+    },
+    "sum": 150636048,
+    "tier": "P",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 26063
+    },
+    "date": 1798506512852,
+    "duration": 170200,
+    "left": {
+      "bet_amount": 929600,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Krang",
+      "normal_bettors": 10,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1207960,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 8,
+      "name": "Gertrud",
+      "normal_bettors": 23,
+      "win_streak": 1
+    },
+    "sum": 150636600,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 13809
+    },
+    "date": 1798506649050,
+    "duration": 76200,
+    "left": {
+      "bet_amount": 528248,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Maleficent",
+      "normal_bettors": 6,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2862869,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 8,
+      "name": "Igniz 2001",
+      "normal_bettors": 31,
+      "win_streak": 1
+    },
+    "sum": 150656234,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 33315
+    },
+    "date": 1798506847092,
+    "duration": 144046,
+    "left": {
+      "bet_amount": 774684,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Green lantern lucario",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1586568,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 10,
+      "name": "Tsugumi",
+      "normal_bettors": 19,
+      "win_streak": 1
+    },
+    "sum": 150658770,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 44175
+    },
+    "date": 1798507003249,
+    "duration": 90000,
+    "left": {
+      "bet_amount": 2542987,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 12,
+      "name": "Carmilla",
+      "normal_bettors": 25,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 775681,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Wan-fu",
+      "normal_bettors": 12,
+      "win_streak": -5
+    },
+    "sum": 150724187,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
