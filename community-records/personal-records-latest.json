@@ -1199284,5 +1199284,113 @@
     "sum": 150621931,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 24241
+    },
+    "date": 1798511695075,
+    "duration": 154224,
+    "left": {
+      "bet_amount": 967075,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Line moon",
+      "normal_bettors": 11,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1527672,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 11,
+      "name": "Hopper",
+      "normal_bettors": 18,
+      "win_streak": 2
+    },
+    "sum": 150599584,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 24886
+    },
+    "date": 1798511845073,
+    "duration": 90020,
+    "left": {
+      "bet_amount": 1367155,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 8,
+      "name": "Tokisada shirou amakusa",
+      "normal_bettors": 20,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1208106,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 10,
+      "name": "Cursed bishamon",
+      "normal_bettors": 10,
+      "win_streak": -3
+    },
+    "sum": 150575343,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 30673
+    },
+    "date": 1798512041253,
+    "duration": 130203,
+    "left": {
+      "bet_amount": 1040185,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Syoryuzan kohaku",
+      "normal_bettors": 10,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1417196,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 11,
+      "name": "True k'",
+      "normal_bettors": 20,
+      "win_streak": -1
+    },
+    "sum": 150550457,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 21163
+    },
+    "date": 1798512261453,
+    "duration": 160202,
+    "left": {
+      "bet_amount": 2213927,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 12,
+      "name": "The grandmapocalypse",
+      "normal_bettors": 26,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 984202,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Omega adelheid",
+      "normal_bettors": 7,
+      "win_streak": 1
+    },
+    "sum": 150572494,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
