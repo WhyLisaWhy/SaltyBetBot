@@ -1203091,5 +1203091,113 @@
     "sum": 150775965,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 17200
+    },
+    "date": 1798542323810,
+    "duration": 184557,
+    "left": {
+      "bet_amount": 856641,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 6,
+      "name": "Taiga ex",
+      "normal_bettors": 13,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1658919,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Mizuki rashoujin",
+      "normal_bettors": 13,
+      "win_streak": 3
+    },
+    "sum": 150776989,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 2068
+    },
+    "date": 1798542529651,
+    "duration": 146201,
+    "left": {
+      "bet_amount": 1847902,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 9,
+      "name": "Kimexemaru",
+      "normal_bettors": 18,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 511643,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Arima_miyako",
+      "normal_bettors": 7,
+      "win_streak": -1
+    },
+    "sum": 150759789,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 23878
+    },
+    "date": 1798542669650,
+    "duration": 79995,
+    "left": {
+      "bet_amount": 545956,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "B.swordsman",
+      "normal_bettors": 7,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1945042,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 9,
+      "name": "Oboromaru",
+      "normal_bettors": 18,
+      "win_streak": 5
+    },
+    "sum": 150760361,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1798542953858,
+    "duration": 224004,
+    "left": {
+      "bet_amount": 2356192,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 7,
+      "name": "Scarlet dragon",
+      "normal_bettors": 24,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 420490,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Rydia EX3",
+      "normal_bettors": 4,
+      "win_streak": -1
+    },
+    "sum": 150736483,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
