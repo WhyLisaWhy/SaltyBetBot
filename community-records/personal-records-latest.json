@@ -1208481,5 +1208481,140 @@
     "sum": 151435183,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1798584503052,
+    "duration": 122178,
+    "left": {
+      "bet_amount": 3542487,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 10,
+      "name": "Popura",
+      "normal_bettors": 15,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 837314,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 8,
+      "name": "K-brad's cammy",
+      "normal_bettors": 16,
+      "win_streak": -14
+    },
+    "sum": 151443209,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 31882
+    },
+    "date": 1798584671052,
+    "duration": 109999,
+    "left": {
+      "bet_amount": 1152569,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 11,
+      "name": "Victor ortega",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 727587,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Johnny(coh)",
+      "normal_bettors": 17,
+      "win_streak": -1
+    },
+    "sum": 151443210,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1798584831253,
+    "duration": 100003,
+    "left": {
+      "bet_amount": 3724116,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 13,
+      "name": "Angel hikaru",
+      "normal_bettors": 27,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 380993,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Noroko EX3",
+      "normal_bettors": 8,
+      "win_streak": -3
+    },
+    "sum": 151491595,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 19145
+    },
+    "date": 1798585081460,
+    "duration": 196208,
+    "left": {
+      "bet_amount": 643446,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Pocket arcueid",
+      "normal_bettors": 11,
+      "win_streak": -5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1920140,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 11,
+      "name": "Blackmore",
+      "normal_bettors": 18,
+      "win_streak": -1
+    },
+    "sum": 151491594,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 23019
+    },
+    "date": 1798585255651,
+    "duration": 114191,
+    "left": {
+      "bet_amount": 1028206,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 10,
+      "name": "Ruccio roche",
+      "normal_bettors": 13,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 887895,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Kyoko_typek",
+      "normal_bettors": 17,
+      "win_streak": -5
+    },
+    "sum": 151472449,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
