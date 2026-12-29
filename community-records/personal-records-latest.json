@@ -1205079,5 +1205079,140 @@
     "sum": 150815772,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 22407
+    },
+    "date": 1798557609499,
+    "duration": 162049,
+    "left": {
+      "bet_amount": 1231190,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Opera elmer",
+      "normal_bettors": 8,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1323613,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 8,
+      "name": "Ken tek",
+      "normal_bettors": 20,
+      "win_streak": -1
+    },
+    "sum": 150818388,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 18007
+    },
+    "date": 1798557743853,
+    "duration": 80158,
+    "left": {
+      "bet_amount": 621572,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Balrog_a",
+      "normal_bettors": 6,
+      "win_streak": -8
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2064632,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 11,
+      "name": "Tumbleweed",
+      "normal_bettors": 25,
+      "win_streak": -3
+    },
+    "sum": 150842047,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 28507
+    },
+    "date": 1798557893852,
+    "duration": 90199,
+    "left": {
+      "bet_amount": 2581928,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 9,
+      "name": "Wong_dong_fei_hung",
+      "normal_bettors": 24,
+      "win_streak": 4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 477678,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Chinese gouki",
+      "normal_bettors": 5,
+      "win_streak": 1
+    },
+    "sum": 150847422,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 25703
+    },
+    "date": 1798558057848,
+    "duration": 103996,
+    "left": {
+      "bet_amount": 1026538,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 9,
+      "name": "Gate x6",
+      "normal_bettors": 13,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1260923,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 6,
+      "name": "Garagaranda",
+      "normal_bettors": 14,
+      "win_streak": 6
+    },
+    "sum": 150818915,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 31465
+    },
+    "date": 1798558224051,
+    "duration": 105984,
+    "left": {
+      "bet_amount": 910937,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 7,
+      "name": "Robo-jam",
+      "normal_bettors": 12,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1686041,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 10,
+      "name": "Masamichi oyama",
+      "normal_bettors": 14,
+      "win_streak": 1
+    },
+    "sum": 150839423,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
