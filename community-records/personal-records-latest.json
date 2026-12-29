@@ -1207401,5 +1207401,140 @@
     "sum": 151183146,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 18414
+    },
+    "date": 1798577249262,
+    "duration": 130171,
+    "left": {
+      "bet_amount": 2840955,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 9,
+      "name": "Hatsune miku",
+      "normal_bettors": 30,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 409079,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Kotetsu",
+      "normal_bettors": 4,
+      "win_streak": 1
+    },
+    "sum": 151191652,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 8614
+    },
+    "date": 1798577423460,
+    "duration": 110207,
+    "left": {
+      "bet_amount": 552659,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Ky kiske #reload",
+      "normal_bettors": 6,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2768505,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 9,
+      "name": "Amiba EX",
+      "normal_bettors": 25,
+      "win_streak": -3
+    },
+    "sum": 151194287,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 19129
+    },
+    "date": 1798577573451,
+    "duration": 90005,
+    "left": {
+      "bet_amount": 551726,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Genma",
+      "normal_bettors": 6,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1889179,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 8,
+      "name": "Enegori",
+      "normal_bettors": 25,
+      "win_streak": 1
+    },
+    "sum": 151196002,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 25210
+    },
+    "date": 1798577729650,
+    "duration": 100197,
+    "left": {
+      "bet_amount": 772448,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 5,
+      "name": "Zangeese",
+      "normal_bettors": 16,
+      "win_streak": 4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1027784,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 7,
+      "name": "Kira yoshikage",
+      "normal_bettors": 9,
+      "win_streak": 3
+    },
+    "sum": 151201533,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 18279
+    },
+    "date": 1798577895650,
+    "duration": 105978,
+    "left": {
+      "bet_amount": 1430319,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 5,
+      "name": "Krizalid-kofm-kbr",
+      "normal_bettors": 24,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 869074,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Gogeta mvc",
+      "normal_bettors": 5,
+      "win_streak": -1
+    },
+    "sum": 151220027,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
