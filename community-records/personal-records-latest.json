@@ -1198339,5 +1198339,113 @@
     "sum": 150645797,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 31118
+    },
+    "date": 1798505500065,
+    "duration": 194214,
+    "left": {
+      "bet_amount": 3240682,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 6,
+      "name": "Demon butler ronove",
+      "normal_bettors": 23,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2175425,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 10,
+      "name": "Android 16 EX3",
+      "normal_bettors": 10,
+      "win_streak": -3
+    },
+    "sum": 150645798,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 9214
+    },
+    "date": 1798505710249,
+    "duration": 150193,
+    "left": {
+      "bet_amount": 626883,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Cvs yun",
+      "normal_bettors": 6,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1503678,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 8,
+      "name": "The penguin",
+      "normal_bettors": 26,
+      "win_streak": -1
+    },
+    "sum": 150666489,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 21477
+    },
+    "date": 1798505836250,
+    "duration": 65964,
+    "left": {
+      "bet_amount": 1311543,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 9,
+      "name": "Crawdo",
+      "normal_bettors": 9,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3603449,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 10,
+      "name": "Videl fight money",
+      "normal_bettors": 22,
+      "win_streak": 3
+    },
+    "sum": 150657275,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 3798
+    },
+    "date": 1798506026451,
+    "duration": 129998,
+    "left": {
+      "bet_amount": 376319,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Tyssa willing",
+      "normal_bettors": 6,
+      "win_streak": -9
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 5717124,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 12,
+      "name": "Master sakura",
+      "normal_bettors": 28,
+      "win_streak": 8
+    },
+    "sum": 150635798,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
