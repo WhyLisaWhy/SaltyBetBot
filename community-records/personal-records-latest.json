@@ -1203847,5 +1203847,82 @@
     "sum": 1550,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 2585
+    },
+    "date": 1798547797866,
+    "duration": 220212,
+    "left": {
+      "bet_amount": 116015,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 8,
+      "name": "Rock volnutt",
+      "normal_bettors": 25,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 360038,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "No.6 hibiki",
+      "normal_bettors": 8,
+      "win_streak": 1
+    },
+    "sum": 2585,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": "None",
+    "date": 1798548088051,
+    "duration": 236200,
+    "left": {
+      "bet_amount": 405666,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Rainbow mika",
+      "normal_bettors": 7,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 88908,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Mvc2 captain america",
+      "normal_bettors": 28,
+      "win_streak": 5
+    },
+    "sum": 2585,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": "None",
+    "date": 1798548322257,
+    "duration": 180189,
+    "left": {
+      "bet_amount": 252804,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 14,
+      "name": "Comeleon",
+      "normal_bettors": 6,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 385692,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 12,
+      "name": "Tita russell",
+      "normal_bettors": 28,
+      "win_streak": 8
+    },
+    "sum": 2585,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
