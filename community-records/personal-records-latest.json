@@ -1201984,5 +1201984,113 @@
     "sum": 150454741,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 31603
+    },
+    "date": 1798534927621,
+    "duration": 100139,
+    "left": {
+      "bet_amount": 671177,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Ika musume",
+      "normal_bettors": 4,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1910526,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 7,
+      "name": "Athena heidern",
+      "normal_bettors": 24,
+      "win_streak": 3
+    },
+    "sum": 150456346,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 22713
+    },
+    "date": 1798535151652,
+    "duration": 163996,
+    "left": {
+      "bet_amount": 1003838,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Ruili kong",
+      "normal_bettors": 7,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1048275,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 6,
+      "name": "Get in the robot you idiot",
+      "normal_bettors": 15,
+      "win_streak": 2
+    },
+    "sum": 150467268,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 20608
+    },
+    "date": 1798535367853,
+    "duration": 155997,
+    "left": {
+      "bet_amount": 638310,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Ryoko",
+      "normal_bettors": 7,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3080745,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 9,
+      "name": "Sihon",
+      "normal_bettors": 21,
+      "win_streak": 1
+    },
+    "sum": 150444555,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 26233
+    },
+    "date": 1798535588051,
+    "duration": 160198,
+    "left": {
+      "bet_amount": 6711675,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 9,
+      "name": "Kula diamond iqs",
+      "normal_bettors": 25,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 318478,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Akagi shigeru",
+      "normal_bettors": 3,
+      "win_streak": 1
+    },
+    "sum": 150423947,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
