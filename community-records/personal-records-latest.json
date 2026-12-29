@@ -1206942,5 +1206942,86 @@
     "sum": 1550,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 2173
+    },
+    "date": 1798571104251,
+    "duration": 209999,
+    "left": {
+      "bet_amount": 261284,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 13,
+      "name": "Real shishioh",
+      "normal_bettors": 15,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 246288,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 11,
+      "name": "Ren-kun",
+      "normal_bettors": 29,
+      "win_streak": 7
+    },
+    "sum": 2173,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 4459
+    },
+    "date": 1798571268449,
+    "duration": 104205,
+    "left": {
+      "bet_amount": 81748,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Heracross",
+      "normal_bettors": 9,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 591777,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 20,
+      "name": "Hisame shizumaru ex2",
+      "normal_bettors": 33,
+      "win_streak": 3
+    },
+    "sum": 4459,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 5071
+    },
+    "date": 1798571629259,
+    "duration": 298811,
+    "left": {
+      "bet_amount": 238806,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 10,
+      "name": "Ren-kun",
+      "normal_bettors": 25,
+      "win_streak": 8
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 411505,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 18,
+      "name": "Hisame shizumaru ex2",
+      "normal_bettors": 19,
+      "win_streak": 3
+    },
+    "sum": 5071,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
