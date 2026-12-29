@@ -1198744,5 +1198744,113 @@
     "sum": 150670397,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 27142
+    },
+    "date": 1798508174269,
+    "duration": 94219,
+    "left": {
+      "bet_amount": 539813,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Tensi",
+      "normal_bettors": 6,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2845901,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 10,
+      "name": "Last fencer",
+      "normal_bettors": 30,
+      "win_streak": 5
+    },
+    "sum": 150647741,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 22140
+    },
+    "date": 1798508430451,
+    "duration": 196199,
+    "left": {
+      "bet_amount": 609525,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 6,
+      "name": "Italian kenshiro",
+      "normal_bettors": 11,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1592292,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 8,
+      "name": "Goro",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "sum": 150652841,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 13091
+    },
+    "date": 1798508554450,
+    "duration": 63999,
+    "left": {
+      "bet_amount": 2545004,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 10,
+      "name": "Manifest yuki",
+      "normal_bettors": 28,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 477725,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "GodzillaEX",
+      "normal_bettors": 9,
+      "win_streak": -2
+    },
+    "sum": 150708652,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 18447
+    },
+    "date": 1798508776652,
+    "duration": 162200,
+    "left": {
+      "bet_amount": 884321,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Rosemary applefield",
+      "normal_bettors": 9,
+      "win_streak": -9
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1773852,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 7,
+      "name": "Robinmask",
+      "normal_bettors": 25,
+      "win_streak": -1
+    },
+    "sum": 150711097,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
