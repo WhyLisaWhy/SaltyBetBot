@@ -1203712,5 +1203712,140 @@
     "sum": 3417,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1798546751202,
+    "duration": 200351,
+    "left": {
+      "bet_amount": 86086,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Asuka EX2",
+      "normal_bettors": 8,
+      "win_streak": -3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 170911,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 9,
+      "name": "Rainbow mika",
+      "normal_bettors": 28,
+      "win_streak": -1
+    },
+    "sum": 4204,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 4203
+    },
+    "date": 1798546925061,
+    "duration": 114005,
+    "left": {
+      "bet_amount": 237087,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Mvc2 captain america",
+      "normal_bettors": 27,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 74063,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 8,
+      "name": "Shin aino",
+      "normal_bettors": 7,
+      "win_streak": -5
+    },
+    "sum": 4203,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1798547105255,
+    "duration": 114203,
+    "left": {
+      "bet_amount": 315558,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 10,
+      "name": "Troubl g",
+      "normal_bettors": 28,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 42222,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Comeleon",
+      "normal_bettors": 7,
+      "win_streak": -9
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1798547307452,
+    "duration": 140200,
+    "left": {
+      "bet_amount": 97178,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Tita russell",
+      "normal_bettors": 13,
+      "win_streak": 7
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 235526,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 9,
+      "name": "Ss6 rinrin",
+      "normal_bettors": 19,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1798547517652,
+    "duration": 150199,
+    "left": {
+      "bet_amount": 274338,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Shigen",
+      "normal_bettors": 12,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 184104,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 8,
+      "name": "Aoba",
+      "normal_bettors": 22,
+      "win_streak": 4
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
