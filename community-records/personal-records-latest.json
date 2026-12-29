@@ -1200391,5 +1200391,140 @@
     "sum": 150449496,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 6659
+    },
+    "date": 1798518750654,
+    "duration": 49992,
+    "left": {
+      "bet_amount": 1089021,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 8,
+      "name": "Richter belmont(hd)",
+      "normal_bettors": 9,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1389332,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 7,
+      "name": "Gaogaigar: the king of braves",
+      "normal_bettors": 15,
+      "win_streak": 1
+    },
+    "sum": 150455529,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1461
+    },
+    "date": 1798518900658,
+    "duration": 88714,
+    "left": {
+      "bet_amount": 797871,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Rizot",
+      "normal_bettors": 9,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3088065,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 9,
+      "name": "Roger smith",
+      "normal_bettors": 23,
+      "win_streak": 3
+    },
+    "sum": 150448870,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 16230
+    },
+    "date": 1798519092852,
+    "duration": 130007,
+    "left": {
+      "bet_amount": 846701,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Sektor umk3",
+      "normal_bettors": 8,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2606492,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 11,
+      "name": "Eve b.c",
+      "normal_bettors": 25,
+      "win_streak": -1
+    },
+    "sum": 150449248,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 18060
+    },
+    "date": 1798519230052,
+    "duration": 77200,
+    "left": {
+      "bet_amount": 538356,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Tenkochan EX",
+      "normal_bettors": 5,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2250918,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 10,
+      "name": "Axel stone pots",
+      "normal_bettors": 19,
+      "win_streak": 1
+    },
+    "sum": 150433018,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1798519623279,
+    "duration": 126030,
+    "left": {
+      "bet_amount": 50015,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Shaky jake",
+      "normal_bettors": 10,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 112442,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 12,
+      "name": "Pocket joker",
+      "normal_bettors": 29,
+      "win_streak": 2
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
