@@ -1200580,5 +1200580,140 @@
     "sum": 1550,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 2533
+    },
+    "date": 1798520570067,
+    "duration": 220214,
+    "left": {
+      "bet_amount": 154325,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Peach mizuki",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 169032,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 11,
+      "name": "Sheng long",
+      "normal_bettors": 22,
+      "win_streak": 1
+    },
+    "sum": 2533,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 4812
+    },
+    "date": 1798520750251,
+    "duration": 126197,
+    "left": {
+      "bet_amount": 96308,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Jax mk2",
+      "normal_bettors": 12,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 260246,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 10,
+      "name": "Chariot du nord joven",
+      "normal_bettors": 25,
+      "win_streak": 2
+    },
+    "sum": 4812,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 6561
+    },
+    "date": 1798520990453,
+    "duration": 186187,
+    "left": {
+      "bet_amount": 340069,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 14,
+      "name": "Donald mcdonald",
+      "normal_bettors": 31,
+      "win_streak": 8
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 102967,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Sailor ice",
+      "normal_bettors": 8,
+      "win_streak": -1
+    },
+    "sum": 6561,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 8510
+    },
+    "date": 1798521174453,
+    "duration": 124001,
+    "left": {
+      "bet_amount": 383015,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 9,
+      "name": "Yuri",
+      "normal_bettors": 26,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 100181,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 10,
+      "name": "Arashi EX",
+      "normal_bettors": 10,
+      "win_streak": -1
+    },
+    "sum": 8510,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1798521384653,
+    "duration": 154000,
+    "left": {
+      "bet_amount": 463496,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 14,
+      "name": "Weregarurumon",
+      "normal_bettors": 30,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 38312,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Solid snake",
+      "normal_bettors": 7,
+      "win_streak": -2
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
