@@ -1199527,5 +1199527,140 @@
     "sum": 150538927,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 19693
+    },
+    "date": 1798513432790,
+    "duration": 174530,
+    "left": {
+      "bet_amount": 928260,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Nonon jakuzure",
+      "normal_bettors": 6,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2039574,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 10,
+      "name": "Gecko moriah",
+      "normal_bettors": 24,
+      "win_streak": -2
+    },
+    "sum": 150545091,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 18726
+    },
+    "date": 1798513572453,
+    "duration": 84007,
+    "left": {
+      "bet_amount": 412833,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Gorilla",
+      "normal_bettors": 7,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 6372836,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 14,
+      "name": "Sonya kmb",
+      "normal_bettors": 25,
+      "win_streak": -1
+    },
+    "sum": 150587462,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 24006
+    },
+    "date": 1798513708454,
+    "duration": 76002,
+    "left": {
+      "bet_amount": 727374,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Segalow",
+      "normal_bettors": 9,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2758762,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 14,
+      "name": "Well",
+      "normal_bettors": 27,
+      "win_streak": -1
+    },
+    "sum": 150588672,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 21322
+    },
+    "date": 1798513888659,
+    "duration": 120012,
+    "left": {
+      "bet_amount": 1074437,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Tin star",
+      "normal_bettors": 8,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1477292,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 8,
+      "name": "Default mugen character",
+      "normal_bettors": 22,
+      "win_streak": 1
+    },
+    "sum": 150564666,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 23419
+    },
+    "date": 1798514068856,
+    "duration": 120004,
+    "left": {
+      "bet_amount": 6726748,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 10,
+      "name": "Ash of blueblood",
+      "normal_bettors": 32,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 924870,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Wyvern",
+      "normal_bettors": 5,
+      "win_streak": -3
+    },
+    "sum": 150579953,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
