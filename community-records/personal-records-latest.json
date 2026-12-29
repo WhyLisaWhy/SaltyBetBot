@@ -1202281,5 +1202281,113 @@
     "sum": 150424337,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 25040
+    },
+    "date": 1798537005271,
+    "duration": 104211,
+    "left": {
+      "bet_amount": 375818,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Scylla",
+      "normal_bettors": 4,
+      "win_streak": -7
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3013089,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 10,
+      "name": "Chiester410",
+      "normal_bettors": 26,
+      "win_streak": -1
+    },
+    "sum": 150425306,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 24002
+    },
+    "date": 1798537195260,
+    "duration": 130009,
+    "left": {
+      "bet_amount": 414288,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Princess silver",
+      "normal_bettors": 5,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2391615,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 9,
+      "name": "Bang",
+      "normal_bettors": 20,
+      "win_streak": 2
+    },
+    "sum": 150428404,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 18642
+    },
+    "date": 1798537345450,
+    "duration": 90004,
+    "left": {
+      "bet_amount": 448875,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Shuvait",
+      "normal_bettors": 5,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3060851,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 10,
+      "name": "Hayate sfex",
+      "normal_bettors": 24,
+      "win_streak": -1
+    },
+    "sum": 150559376,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1798537475448,
+    "duration": 69998,
+    "left": {
+      "bet_amount": 1152994,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 6,
+      "name": "Koopa troopa djhr",
+      "normal_bettors": 14,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 7058450,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Neo dio EX3",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "sum": 150562094,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
