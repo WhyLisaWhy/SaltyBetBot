@@ -1202956,5 +1202956,140 @@
     "sum": 150607808,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1798541396665,
+    "duration": 114020,
+    "left": {
+      "bet_amount": 1998825,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 6,
+      "name": "An ogre",
+      "normal_bettors": 20,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 446072,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Yoko kurama",
+      "normal_bettors": 6,
+      "win_streak": -7
+    },
+    "sum": 150605912,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 25837
+    },
+    "date": 1798541542852,
+    "duration": 86202,
+    "left": {
+      "bet_amount": 564113,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Chris 02um",
+      "normal_bettors": 6,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1070542,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 7,
+      "name": "Yang adam",
+      "normal_bettors": 14,
+      "win_streak": -1
+    },
+    "sum": 150605913,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 35682
+    },
+    "date": 1798541783053,
+    "duration": 180202,
+    "left": {
+      "bet_amount": 2781526,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 7,
+      "name": "Orochi akiha",
+      "normal_bettors": 21,
+      "win_streak": 5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 602217,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "A_nayuki",
+      "normal_bettors": 5,
+      "win_streak": 3
+    },
+    "sum": 150619207,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 7217
+    },
+    "date": 1798541933072,
+    "duration": 90020,
+    "left": {
+      "bet_amount": 458164,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Disappointment",
+      "normal_bettors": 7,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2825406,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 9,
+      "name": "Demon sagat",
+      "normal_bettors": 18,
+      "win_streak": -2
+    },
+    "sum": 150774797,
+    "tier": "X",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 18665
+    },
+    "date": 1798542069252,
+    "duration": 76198,
+    "left": {
+      "bet_amount": 296357,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "C-aob",
+      "normal_bettors": 5,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 5384365,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 11,
+      "name": "Momo-len_ver1.39",
+      "normal_bettors": 26,
+      "win_streak": 6
+    },
+    "sum": 150775965,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
