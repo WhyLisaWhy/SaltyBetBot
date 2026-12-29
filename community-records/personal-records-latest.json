@@ -1205214,5 +1205214,113 @@
     "sum": 150839423,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 26049
+    },
+    "date": 1798558474250,
+    "duration": 190199,
+    "left": {
+      "bet_amount": 1060836,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Syoutokutaisi",
+      "normal_bettors": 7,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1455497,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 7,
+      "name": "Piccolo EX3",
+      "normal_bettors": 22,
+      "win_streak": 3
+    },
+    "sum": 150895717,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 53046
+    },
+    "date": 1798558750450,
+    "duration": 212095,
+    "left": {
+      "bet_amount": 807207,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 7,
+      "name": "Brunestud arcueid",
+      "normal_bettors": 12,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 841968,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Kamehameha",
+      "normal_bettors": 13,
+      "win_streak": -1
+    },
+    "sum": 150869668,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1133
+    },
+    "date": 1798558904653,
+    "duration": 94198,
+    "left": {
+      "bet_amount": 336105,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Rea katori EX7",
+      "normal_bettors": 3,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 7626956,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 12,
+      "name": "Ikusan",
+      "normal_bettors": 27,
+      "win_streak": 5
+    },
+    "sum": 150816622,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 4527
+    },
+    "date": 1798559070651,
+    "duration": 105997,
+    "left": {
+      "bet_amount": 1912339,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 8,
+      "name": "Stevareno",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3231092,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 9,
+      "name": "Ky-pw",
+      "normal_bettors": 10,
+      "win_streak": -3
+    },
+    "sum": 150816672,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
