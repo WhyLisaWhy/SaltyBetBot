@@ -1208238,5 +1208238,113 @@
     "sum": 151438909,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 20498
+    },
+    "date": 1798582627449,
+    "duration": 149995,
+    "left": {
+      "bet_amount": 1798408,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 9,
+      "name": "E. honda",
+      "normal_bettors": 20,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 534962,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Lee_chen",
+      "normal_bettors": 11,
+      "win_streak": 2
+    },
+    "sum": 151425823,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 28985
+    },
+    "date": 1798582813648,
+    "duration": 126178,
+    "left": {
+      "bet_amount": 1928970,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 10,
+      "name": "Gen shougo",
+      "normal_bettors": 5,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1441027,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 7,
+      "name": "P3 heroine",
+      "normal_bettors": 24,
+      "win_streak": 6
+    },
+    "sum": 151492190,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 18089
+    },
+    "date": 1798582993888,
+    "duration": 126236,
+    "left": {
+      "bet_amount": 1102284,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 7,
+      "name": "Deluxe tetsu yatogi",
+      "normal_bettors": 17,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 798862,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 10,
+      "name": "Talon",
+      "normal_bettors": 10,
+      "win_streak": 1
+    },
+    "sum": 151463205,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 15607
+    },
+    "date": 1798583147852,
+    "duration": 94004,
+    "left": {
+      "bet_amount": 3189647,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 11,
+      "name": "Tekkamann-lance",
+      "normal_bettors": 23,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 419975,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Vampire burns",
+      "normal_bettors": 7,
+      "win_streak": -1
+    },
+    "sum": 151445116,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
