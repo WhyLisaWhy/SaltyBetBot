@@ -1201147,5 +1201147,113 @@
     "sum": 150476536,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 24642
+    },
+    "date": 1798529643258,
+    "duration": 104006,
+    "left": {
+      "bet_amount": 2046413,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 7,
+      "name": "O-kbk",
+      "normal_bettors": 28,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 527856,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Kuroyukihime",
+      "normal_bettors": 4,
+      "win_streak": 2
+    },
+    "sum": 150473058,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 32011
+    },
+    "date": 1798529783467,
+    "duration": 84016,
+    "left": {
+      "bet_amount": 1353748,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Z-ton 2nd",
+      "normal_bettors": 10,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1285990,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 9,
+      "name": "Butthead sagat",
+      "normal_bettors": 14,
+      "win_streak": 1
+    },
+    "sum": 150564331,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 17966
+    },
+    "date": 1798529959664,
+    "duration": 116213,
+    "left": {
+      "bet_amount": 726879,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Saya EX",
+      "normal_bettors": 5,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1622842,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 7,
+      "name": "Gameralen",
+      "normal_bettors": 24,
+      "win_streak": 2
+    },
+    "sum": 150597211,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 27607
+    },
+    "date": 1798530199652,
+    "duration": 179992,
+    "left": {
+      "bet_amount": 2143027,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 7,
+      "name": "Pocket Ibuki",
+      "normal_bettors": 25,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 804093,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Esmeralda",
+      "normal_bettors": 6,
+      "win_streak": -4
+    },
+    "sum": 150605170,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
