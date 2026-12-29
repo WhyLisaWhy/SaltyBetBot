@@ -1207023,5 +1207023,113 @@
     "sum": 5071,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 19816
+    },
+    "date": 1798574829249,
+    "duration": 103998,
+    "left": {
+      "bet_amount": 974822,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 7,
+      "name": "Eve",
+      "normal_bettors": 16,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 642121,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Zagi EX4",
+      "normal_bettors": 6,
+      "win_streak": -1
+    },
+    "sum": 151231683,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 4785
+    },
+    "date": 1798574965453,
+    "duration": 80202,
+    "left": {
+      "bet_amount": 499611,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Divine sagat",
+      "normal_bettors": 5,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1871609,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 11,
+      "name": "Daimon 71113",
+      "normal_bettors": 23,
+      "win_streak": -1
+    },
+    "sum": 151211867,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 21666
+    },
+    "date": 1798575181454,
+    "duration": 156003,
+    "left": {
+      "bet_amount": 310269,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "March",
+      "normal_bettors": 4,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4255260,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 10,
+      "name": "Gonzales",
+      "normal_bettors": 25,
+      "win_streak": 13
+    },
+    "sum": 151207082,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 29143
+    },
+    "date": 1798575345651,
+    "duration": 103934,
+    "left": {
+      "bet_amount": 1392615,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 10,
+      "name": "Ultraman dyna",
+      "normal_bettors": 19,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 754661,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Makoto mizoguchi",
+      "normal_bettors": 8,
+      "win_streak": -1
+    },
+    "sum": 151208654,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
