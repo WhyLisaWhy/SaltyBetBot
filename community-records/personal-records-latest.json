@@ -1201579,5 +1201579,113 @@
     "sum": 150488575,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 28553
+    },
+    "date": 1798532373809,
+    "duration": 110358,
+    "left": {
+      "bet_amount": 743007,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Raymond",
+      "normal_bettors": 8,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1427351,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 9,
+      "name": "O.zero-prominence",
+      "normal_bettors": 16,
+      "win_streak": -2
+    },
+    "sum": 150469576,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 19409
+    },
+    "date": 1798532523655,
+    "duration": 90188,
+    "left": {
+      "bet_amount": 2388450,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 7,
+      "name": "Accelerator 2",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 595174,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Sensei karate kenji",
+      "normal_bettors": 10,
+      "win_streak": -3
+    },
+    "sum": 150441023,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 16812
+    },
+    "date": 1798532663652,
+    "duration": 80003,
+    "left": {
+      "bet_amount": 455583,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Lyndis",
+      "normal_bettors": 6,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3982278,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 11,
+      "name": "Maverick hunter zero",
+      "normal_bettors": 24,
+      "win_streak": 4
+    },
+    "sum": 150421614,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 41014
+    },
+    "date": 1798532813851,
+    "duration": 89998,
+    "left": {
+      "bet_amount": 302630,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Hol horse & boingo",
+      "normal_bettors": 5,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1957117,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 8,
+      "name": "Geno",
+      "normal_bettors": 23,
+      "win_streak": -1
+    },
+    "sum": 150423530,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
