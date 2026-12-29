@@ -1199824,5 +1199824,140 @@
     "sum": 150524361,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 17733
+    },
+    "date": 1798515275862,
+    "duration": 150201,
+    "left": {
+      "bet_amount": 682357,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Ripper roo",
+      "normal_bettors": 9,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1309333,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 10,
+      "name": "Ramon-kofm",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "sum": 150526368,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 20910
+    },
+    "date": 1798515425846,
+    "duration": 89997,
+    "left": {
+      "bet_amount": 1656588,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 11,
+      "name": "Rock EX2",
+      "normal_bettors": 10,
+      "win_streak": -14
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2096940,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 10,
+      "name": "Chris redfield",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "sum": 150559533,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 21003
+    },
+    "date": 1798515606049,
+    "duration": 113991,
+    "left": {
+      "bet_amount": 353445,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Claus",
+      "normal_bettors": 5,
+      "win_streak": -5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 8253187,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 16,
+      "name": "Broli",
+      "normal_bettors": 31,
+      "win_streak": 6
+    },
+    "sum": 150538623,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 29480
+    },
+    "date": 1798515728342,
+    "duration": 66291,
+    "left": {
+      "bet_amount": 1426692,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 9,
+      "name": "Hei meiling",
+      "normal_bettors": 23,
+      "win_streak": -5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1196466,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 11,
+      "name": "Gaira caffeine",
+      "normal_bettors": 5,
+      "win_streak": -4
+    },
+    "sum": 150539521,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 41801
+    },
+    "date": 1798515906249,
+    "duration": 123861,
+    "left": {
+      "bet_amount": 462625,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Join join tokiy",
+      "normal_bettors": 9,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2806434,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 13,
+      "name": "Hedorah",
+      "normal_bettors": 24,
+      "win_streak": 6
+    },
+    "sum": 150510041,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
