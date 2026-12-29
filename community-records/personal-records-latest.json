@@ -1203604,5 +1203604,113 @@
     "sum": 150659114,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1798545840274,
+    "duration": 116225,
+    "left": {
+      "bet_amount": 30201,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Taoist",
+      "normal_bettors": 5,
+      "win_streak": -4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 107828,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 11,
+      "name": "Shigen",
+      "normal_bettors": 34,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1978
+    },
+    "date": 1798546024252,
+    "duration": 123936,
+    "left": {
+      "bet_amount": 31551,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Ss6 syunran-abab",
+      "normal_bettors": 5,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 127577,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 11,
+      "name": "Aoba",
+      "normal_bettors": 29,
+      "win_streak": 3
+    },
+    "sum": 1978,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 2460
+    },
+    "date": 1798546280651,
+    "duration": 200199,
+    "left": {
+      "bet_amount": 136137,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 9,
+      "name": "Rock volnutt",
+      "normal_bettors": 31,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 53886,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Yukyuuzan anji",
+      "normal_bettors": 5,
+      "win_streak": -4
+    },
+    "sum": 2460,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 3417
+    },
+    "date": 1798546494654,
+    "duration": 160002,
+    "left": {
+      "bet_amount": 180704,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 11,
+      "name": "No.6 hibiki",
+      "normal_bettors": 31,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 42366,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Astonishing Cyclops",
+      "normal_bettors": 5,
+      "win_streak": -1
+    },
+    "sum": 3417,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
