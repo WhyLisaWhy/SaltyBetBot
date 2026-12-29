@@ -1202551,5 +1202551,86 @@
     "sum": 150592796,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 4140
+    },
+    "date": 1798538768652,
+    "duration": 146201,
+    "left": {
+      "bet_amount": 1158951,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 4,
+      "name": "Eiji kisaragi",
+      "normal_bettors": 15,
+      "win_streak": 0
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 630231,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 7,
+      "name": "Ss cham cham",
+      "normal_bettors": 9,
+      "win_streak": 1
+    },
+    "sum": 150604634,
+    "tier": "P",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1798538972855,
+    "duration": 144201,
+    "left": {
+      "bet_amount": 1015584,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 5,
+      "name": "P tier's gatekeeper",
+      "normal_bettors": 11,
+      "win_streak": 0
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3257790,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 8,
+      "name": "Red tornado",
+      "normal_bettors": 15,
+      "win_streak": 0
+    },
+    "sum": 150604634,
+    "tier": "P",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 27755
+    },
+    "date": 1798539182863,
+    "duration": 150012,
+    "left": {
+      "bet_amount": 310297,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Tony won",
+      "normal_bettors": 4,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4083751,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 9,
+      "name": "Poongko's seth",
+      "normal_bettors": 25,
+      "win_streak": -1
+    },
+    "sum": 150612197,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
