@@ -1206510,5 +1206510,113 @@
     "sum": 151053030,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 23890
+    },
+    "date": 1798567511107,
+    "duration": 107853,
+    "left": {
+      "bet_amount": 484273,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Rumine",
+      "normal_bettors": 7,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3271797,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 11,
+      "name": "Hotaride",
+      "normal_bettors": 23,
+      "win_streak": 4
+    },
+    "sum": 151023442,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 44382
+    },
+    "date": 1798567679655,
+    "duration": 110203,
+    "left": {
+      "bet_amount": 612494,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 9,
+      "name": "Bousou oni-chiduru K",
+      "normal_bettors": 6,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3058226,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 11,
+      "name": "Axel-hell",
+      "normal_bettors": 20,
+      "win_streak": 3
+    },
+    "sum": 151026953,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 36041
+    },
+    "date": 1798567859653,
+    "duration": 125998,
+    "left": {
+      "bet_amount": 756415,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Apollo",
+      "normal_bettors": 9,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1839714,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 10,
+      "name": "Childre inarabitta",
+      "normal_bettors": 22,
+      "win_streak": -1
+    },
+    "sum": 151233583,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 17991
+    },
+    "date": 1798567996855,
+    "duration": 83203,
+    "left": {
+      "bet_amount": 1146493,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "One tough koopa",
+      "normal_bettors": 8,
+      "win_streak": -7
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1810485,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 8,
+      "name": "Genkai",
+      "normal_bettors": 23,
+      "win_streak": 4
+    },
+    "sum": 151248117,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
