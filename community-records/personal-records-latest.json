@@ -1206726,5 +1206726,86 @@
     "sum": 1550,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 2478
+    },
+    "date": 1798569310850,
+    "duration": 137981,
+    "left": {
+      "bet_amount": 67701,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Jonathan joestar",
+      "normal_bettors": 10,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 273618,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 12,
+      "name": "Dorothy-albright",
+      "normal_bettors": 31,
+      "win_streak": -8
+    },
+    "sum": 2478,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1798569527052,
+    "duration": 156200,
+    "left": {
+      "bet_amount": 215068,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Heracross",
+      "normal_bettors": 13,
+      "win_streak": -4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 185252,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 11,
+      "name": "Tannhauser",
+      "normal_bettors": 28,
+      "win_streak": -1
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1798569751251,
+    "duration": 164200,
+    "left": {
+      "bet_amount": 247026,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Fio germi",
+      "normal_bettors": 8,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 195528,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 12,
+      "name": "Raoh sai",
+      "normal_bettors": 30,
+      "win_streak": 2
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
