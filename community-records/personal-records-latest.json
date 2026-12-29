@@ -1200904,5 +1200904,113 @@
     "sum": 1550,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 32247
+    },
+    "date": 1798527992050,
+    "duration": 116202,
+    "left": {
+      "bet_amount": 781522,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Fu shun",
+      "normal_bettors": 10,
+      "win_streak": -7
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1619468,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 9,
+      "name": "Mallow",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "sum": 150438855,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 21202
+    },
+    "date": 1798528226261,
+    "duration": 174209,
+    "left": {
+      "bet_amount": 2231330,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 8,
+      "name": "Maximum seraph",
+      "normal_bettors": 26,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 599717,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Evil ryu svc chaos",
+      "normal_bettors": 7,
+      "win_streak": -1
+    },
+    "sum": 150503030,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1798528362250,
+    "duration": 75998,
+    "left": {
+      "bet_amount": 4490732,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 10,
+      "name": "Cyber blue",
+      "normal_bettors": 25,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 817952,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Medjed",
+      "normal_bettors": 6,
+      "win_streak": -7
+    },
+    "sum": 150508675,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1798528504452,
+    "duration": 88008,
+    "left": {
+      "bet_amount": 299145,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Terry",
+      "normal_bettors": 7,
+      "win_streak": -14
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 8912787,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 12,
+      "name": "Chunli 3so",
+      "normal_bettors": 26,
+      "win_streak": 1
+    },
+    "sum": 150508676,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
