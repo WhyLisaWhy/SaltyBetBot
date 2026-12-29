@@ -1204161,5 +1204161,113 @@
     "sum": 150611472,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 17289
+    },
+    "date": 1798551339310,
+    "duration": 130859,
+    "left": {
+      "bet_amount": 1429786,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 6,
+      "name": "Armor jack",
+      "normal_bettors": 20,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 584077,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Fullmetal frank archer",
+      "normal_bettors": 5,
+      "win_streak": -2
+    },
+    "sum": 150597572,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 27221
+    },
+    "date": 1798551522652,
+    "duration": 124003,
+    "left": {
+      "bet_amount": 2135762,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 9,
+      "name": "Cecil_damon",
+      "normal_bettors": 23,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 613819,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Darkman",
+      "normal_bettors": 6,
+      "win_streak": -1
+    },
+    "sum": 150638678,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 6913
+    },
+    "date": 1798551788854,
+    "duration": 200003,
+    "left": {
+      "bet_amount": 760757,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Lord of the rangs",
+      "normal_bettors": 12,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1261260,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 6,
+      "name": "Magician type-0",
+      "normal_bettors": 13,
+      "win_streak": 1
+    },
+    "sum": 150646403,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 33264
+    },
+    "date": 1798551939054,
+    "duration": 89951,
+    "left": {
+      "bet_amount": 724345,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Goku",
+      "normal_bettors": 5,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2031074,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 7,
+      "name": "Domina heyley",
+      "normal_bettors": 24,
+      "win_streak": 1
+    },
+    "sum": 150639490,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
