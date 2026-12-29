@@ -1208724,5 +1208724,113 @@
     "sum": 151435936,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 46535
+    },
+    "date": 1798586422731,
+    "duration": 210280,
+    "left": {
+      "bet_amount": 1838064,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 9,
+      "name": "Kung fu rabbit",
+      "normal_bettors": 18,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1656925,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "G lancer",
+      "normal_bettors": 10,
+      "win_streak": -1
+    },
+    "sum": 151444240,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1798586664650,
+    "duration": 185996,
+    "left": {
+      "bet_amount": 3016592,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 8,
+      "name": "Snake eyes",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 613946,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Custom prier",
+      "normal_bettors": 11,
+      "win_streak": 1
+    },
+    "sum": 151397705,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 844
+    },
+    "date": 1798586844858,
+    "duration": 126005,
+    "left": {
+      "bet_amount": 1495656,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 9,
+      "name": "Nanbara_r",
+      "normal_bettors": 20,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 803338,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 5,
+      "name": "Guy mk ii",
+      "normal_bettors": 11,
+      "win_streak": -1
+    },
+    "sum": 151397704,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 24801
+    },
+    "date": 1798587059051,
+    "duration": 154200,
+    "left": {
+      "bet_amount": 488795,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Chou hi EX7",
+      "normal_bettors": 8,
+      "win_streak": -8
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 5832748,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 9,
+      "name": "Gagi_ex",
+      "normal_bettors": 26,
+      "win_streak": 3
+    },
+    "sum": 151398158,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
