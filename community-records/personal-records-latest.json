@@ -1200796,5 +1200796,86 @@
     "sum": 1550,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1784
+    },
+    "date": 1798522406336,
+    "duration": 249086,
+    "left": {
+      "bet_amount": 648427,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 10,
+      "name": "Yuri",
+      "normal_bettors": 25,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 144459,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 16,
+      "name": "Weregarurumon",
+      "normal_bettors": 14,
+      "win_streak": 4
+    },
+    "sum": 1784,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1798522581645,
+    "duration": 119996,
+    "left": {
+      "bet_amount": 176013,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 17,
+      "name": "Pocket joker",
+      "normal_bettors": 20,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 647605,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 10,
+      "name": "Sheng long",
+      "normal_bettors": 21,
+      "win_streak": 3
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 7204
+    },
+    "date": 1798522771853,
+    "duration": 130200,
+    "left": {
+      "bet_amount": 495005,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 13,
+      "name": "Donald mcdonald",
+      "normal_bettors": 27,
+      "win_streak": 10
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 200059,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Yuri",
+      "normal_bettors": 13,
+      "win_streak": 3
+    },
+    "sum": 7204,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
