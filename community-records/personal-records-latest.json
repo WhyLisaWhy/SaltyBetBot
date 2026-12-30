@@ -1216174,5 +1216174,86 @@
     "sum": 1550,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1798644811027,
+    "duration": 180327,
+    "left": {
+      "bet_amount": 186693,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 10,
+      "name": "Faust(ac)",
+      "normal_bettors": 12,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 304866,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 13,
+      "name": "Toguro 101%",
+      "normal_bettors": 24,
+      "win_streak": 3
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1798645011052,
+    "duration": 140189,
+    "left": {
+      "bet_amount": 367189,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 16,
+      "name": "Mg_snorlax",
+      "normal_bettors": 26,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 278502,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Accelerator 2",
+      "normal_bettors": 9,
+      "win_streak": 3
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 2721
+    },
+    "date": 1798645399054,
+    "duration": 324003,
+    "left": {
+      "bet_amount": 450355,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 16,
+      "name": "Faust(ac)",
+      "normal_bettors": 27,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 289353,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 9,
+      "name": "Mg_snorlax",
+      "normal_bettors": 7,
+      "win_streak": 2
+    },
+    "sum": 2721,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
