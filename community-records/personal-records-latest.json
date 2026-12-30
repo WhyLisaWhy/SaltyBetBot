@@ -1210047,5 +1210047,113 @@
     "sum": 6072,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 29576
+    },
+    "date": 1798600805851,
+    "duration": 84200,
+    "left": {
+      "bet_amount": 679585,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Duke",
+      "normal_bettors": 7,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2481485,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 12,
+      "name": "Moe yumezora",
+      "normal_bettors": 25,
+      "win_streak": 1
+    },
+    "sum": 151367237,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 4636
+    },
+    "date": 1798600915850,
+    "duration": 53984,
+    "left": {
+      "bet_amount": 492194,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Destoroyah_ex",
+      "normal_bettors": 6,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 5380855,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 12,
+      "name": "Master marco",
+      "normal_bettors": 25,
+      "win_streak": -1
+    },
+    "sum": 151375242,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 2810
+    },
+    "date": 1798601076048,
+    "duration": 104199,
+    "left": {
+      "bet_amount": 457745,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Yamazaki sk",
+      "normal_bettors": 5,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 7086249,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 12,
+      "name": "Joon deluxe",
+      "normal_bettors": 21,
+      "win_streak": -1
+    },
+    "sum": 151375666,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 25320
+    },
+    "date": 1798601246052,
+    "duration": 110001,
+    "left": {
+      "bet_amount": 1738488,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 9,
+      "name": "Kirin",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 764354,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Cyclops the dick",
+      "normal_bettors": 8,
+      "win_streak": 2
+    },
+    "sum": 151375848,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
