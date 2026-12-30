@@ -1216606,5 +1216606,86 @@
     "sum": 150953775,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 18797
+    },
+    "date": 1798648515295,
+    "duration": 139641,
+    "left": {
+      "bet_amount": 525244,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Kaonasi",
+      "normal_bettors": 6,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2170757,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 9,
+      "name": "Increase irisu",
+      "normal_bettors": 22,
+      "win_streak": 11
+    },
+    "sum": 150989491,
+    "tier": "X",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 16940
+    },
+    "date": 1798648706050,
+    "duration": 134198,
+    "left": {
+      "bet_amount": 675956,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 4,
+      "name": "Toss kong",
+      "normal_bettors": 15,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 929474,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 8,
+      "name": "Clarice_di_lanza",
+      "normal_bettors": 10,
+      "win_streak": 1
+    },
+    "sum": 150970694,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 25719
+    },
+    "date": 1798648912053,
+    "duration": 145998,
+    "left": {
+      "bet_amount": 734309,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 5,
+      "name": "Akiba",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1219145,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Ushiromiya battler",
+      "normal_bettors": 12,
+      "win_streak": -2
+    },
+    "sum": 150982794,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
