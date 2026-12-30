@@ -1209615,5 +1209615,113 @@
     "sum": 151411648,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 17674
+    },
+    "date": 1798592415853,
+    "duration": 132600,
+    "left": {
+      "bet_amount": 1560511,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 8,
+      "name": "Lizardbuckler attack!",
+      "normal_bettors": 15,
+      "win_streak": -6
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 930866,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 6,
+      "name": "Ssfiix' rainbow",
+      "normal_bettors": 15,
+      "win_streak": -2
+    },
+    "sum": 151383342,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1798592893649,
+    "duration": 205985,
+    "left": {
+      "bet_amount": 72676,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 9,
+      "name": "Nagato yuki",
+      "normal_bettors": 13,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 119472,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 14,
+      "name": "Soul ninja mk2",
+      "normal_bettors": 31,
+      "win_streak": 2
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 4045
+    },
+    "date": 1798593143849,
+    "duration": 190196,
+    "left": {
+      "bet_amount": 75911,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Batman 2",
+      "normal_bettors": 10,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 172001,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 15,
+      "name": "Kintaro",
+      "normal_bettors": 37,
+      "win_streak": -1
+    },
+    "sum": 4045,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 5790
+    },
+    "date": 1798593334056,
+    "duration": 134191,
+    "left": {
+      "bet_amount": 225446,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 14,
+      "name": "Billy lee",
+      "normal_bettors": 33,
+      "win_streak": 8
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 40836,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Gully",
+      "normal_bettors": 9,
+      "win_streak": -2
+    },
+    "sum": 5790,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
