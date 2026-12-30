@@ -1210830,5 +1210830,113 @@
     "sum": 151223867,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 8659
+    },
+    "date": 1798606109850,
+    "duration": 146007,
+    "left": {
+      "bet_amount": 6771375,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 10,
+      "name": "Bao",
+      "normal_bettors": 14,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 934599,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 9,
+      "name": "Blue mary",
+      "normal_bettors": 19,
+      "win_streak": 3
+    },
+    "sum": 151229102,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 10457
+    },
+    "date": 1798606264050,
+    "duration": 93805,
+    "left": {
+      "bet_amount": 3266745,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 7,
+      "name": "Nagato yuki EX",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 896909,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Daigo ken",
+      "normal_bettors": 12,
+      "win_streak": -1
+    },
+    "sum": 151220443,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 4213
+    },
+    "date": 1798606390244,
+    "duration": 70196,
+    "left": {
+      "bet_amount": 1835496,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 9,
+      "name": "Serena corsair",
+      "normal_bettors": 22,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 5699390,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 12,
+      "name": "Kinniku suguru",
+      "normal_bettors": 10,
+      "win_streak": -2
+    },
+    "sum": 151223305,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 23173
+    },
+    "date": 1798606594250,
+    "duration": 149997,
+    "left": {
+      "bet_amount": 1132995,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 7,
+      "name": "Arsene lupin",
+      "normal_bettors": 19,
+      "win_streak": 6
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1263785,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 10,
+      "name": "Sandrock",
+      "normal_bettors": 11,
+      "win_streak": 3
+    },
+    "sum": 151236357,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
