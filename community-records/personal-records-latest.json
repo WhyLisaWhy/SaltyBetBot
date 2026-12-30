@@ -1210425,5 +1210425,113 @@
     "sum": 151305579,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 26376
+    },
+    "date": 1798603245652,
+    "duration": 69999,
+    "left": {
+      "bet_amount": 545922,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Ruriko",
+      "normal_bettors": 7,
+      "win_streak": 6
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2348195,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 12,
+      "name": "K' 13",
+      "normal_bettors": 20,
+      "win_streak": 2
+    },
+    "sum": 151291791,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 6714
+    },
+    "date": 1798603449848,
+    "duration": 139964,
+    "left": {
+      "bet_amount": 4017504,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 13,
+      "name": "Shenlong_gundam",
+      "normal_bettors": 21,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 351965,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Rushim",
+      "normal_bettors": 5,
+      "win_streak": -2
+    },
+    "sum": 151265415,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 21594
+    },
+    "date": 1798603636049,
+    "duration": 130198,
+    "left": {
+      "bet_amount": 1073465,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 8,
+      "name": "Thin nen",
+      "normal_bettors": 10,
+      "win_streak": -8
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 865657,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 6,
+      "name": "Bombman",
+      "normal_bettors": 13,
+      "win_streak": -3
+    },
+    "sum": 151266003,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 22001
+    },
+    "date": 1798603816248,
+    "duration": 116172,
+    "left": {
+      "bet_amount": 585946,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Supermario64",
+      "normal_bettors": 6,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1911291,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 10,
+      "name": "Nightmare geese",
+      "normal_bettors": 22,
+      "win_streak": 1
+    },
+    "sum": 151244409,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
