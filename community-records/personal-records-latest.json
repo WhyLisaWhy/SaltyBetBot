@@ -1211127,5 +1211127,86 @@
     "sum": 151261662,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 4967
+    },
+    "date": 1798607987447,
+    "duration": 140198,
+    "left": {
+      "bet_amount": 2264618,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 7,
+      "name": "Dooby dummy",
+      "normal_bettors": 23,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 775334,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Astonishing Cyclops",
+      "normal_bettors": 10,
+      "win_streak": -2
+    },
+    "sum": 151243675,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1169
+    },
+    "date": 1798608187649,
+    "duration": 140200,
+    "left": {
+      "bet_amount": 947846,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 10,
+      "name": "Sakura",
+      "normal_bettors": 13,
+      "win_streak": 0
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1066685,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 4,
+      "name": "Ibuki",
+      "normal_bettors": 15,
+      "win_streak": 1
+    },
+    "sum": 151238708,
+    "tier": "P",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 18195
+    },
+    "date": 1798608417650,
+    "duration": 170001,
+    "left": {
+      "bet_amount": 619876,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Ruriko",
+      "normal_bettors": 10,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1726323,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 11,
+      "name": "Akiha EX",
+      "normal_bettors": 19,
+      "win_streak": 7
+    },
+    "sum": 151239746,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
