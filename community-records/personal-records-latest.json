@@ -1212666,5 +1212666,84 @@
     "sum": 151248426,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1798617723274,
+    "duration": 96222,
+    "left": {
+      "bet_amount": 3076896,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 7,
+      "name": "Kotiya sanae",
+      "normal_bettors": 25,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1563982,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Julius belmont",
+      "normal_bettors": 8,
+      "win_streak": 1
+    },
+    "sum": 151213190,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 10924
+    },
+    "date": 1798617883250,
+    "duration": 99925,
+    "left": {
+      "bet_amount": 728414,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Kratos aurion",
+      "normal_bettors": 7,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3173139,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 9,
+      "name": "Heart aino EX8",
+      "normal_bettors": 21,
+      "win_streak": -1
+    },
+    "sum": 151213191,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": "None",
+    "date": 1798618136653,
+    "duration": 193200,
+    "left": {
+      "bet_amount": 91932,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 8,
+      "name": "Lambdadelta",
+      "normal_bettors": 20,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 22716,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 3,
+      "name": "Renna",
+      "normal_bettors": 6,
+      "win_streak": -4
+    },
+    "sum": 3500,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
