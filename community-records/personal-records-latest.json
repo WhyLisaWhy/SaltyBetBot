@@ -1217875,5 +1217875,113 @@
     "sum": 150923622,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 21841
+    },
+    "date": 1798656598250,
+    "duration": 154200,
+    "left": {
+      "bet_amount": 923141,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Pocket ciel",
+      "normal_bettors": 10,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 902715,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 7,
+      "name": "Silk hat baron",
+      "normal_bettors": 14,
+      "win_streak": 4
+    },
+    "sum": 150931896,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 4612
+    },
+    "date": 1798656788451,
+    "duration": 123967,
+    "left": {
+      "bet_amount": 386624,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Underdog",
+      "normal_bettors": 6,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3378039,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 12,
+      "name": "Snk zangief",
+      "normal_bettors": 21,
+      "win_streak": 7
+    },
+    "sum": 150910055,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 3845
+    },
+    "date": 1798656954450,
+    "duration": 109962,
+    "left": {
+      "bet_amount": 2839128,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 14,
+      "name": "King koopa",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 593449,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Goku z2 EX3",
+      "normal_bettors": 8,
+      "win_streak": -4
+    },
+    "sum": 150905443,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1754
+    },
+    "date": 1798657154650,
+    "duration": 139987,
+    "left": {
+      "bet_amount": 676161,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Wingnut",
+      "normal_bettors": 11,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1311934,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 9,
+      "name": "Duolon",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "sum": 150906246,
+    "tier": "P",
+    "winner": "Left"
   }
 ]
