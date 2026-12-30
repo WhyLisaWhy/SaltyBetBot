@@ -1211424,5 +1211424,86 @@
     "sum": 151229202,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 19671
+    },
+    "date": 1798609915068,
+    "duration": 120217,
+    "left": {
+      "bet_amount": 1854324,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 9,
+      "name": "Stake",
+      "normal_bettors": 19,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1636355,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 10,
+      "name": "Shiki_tohno kofum",
+      "normal_bettors": 13,
+      "win_streak": 2
+    },
+    "sum": 151229270,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 20532
+    },
+    "date": 1798610071049,
+    "duration": 95997,
+    "left": {
+      "bet_amount": 2526164,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 7,
+      "name": "Alien guts",
+      "normal_bettors": 22,
+      "win_streak": 7
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 830807,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 9,
+      "name": "Lee & ryoko",
+      "normal_bettors": 11,
+      "win_streak": 1
+    },
+    "sum": 151209599,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 6867
+    },
+    "date": 1798610295250,
+    "duration": 164199,
+    "left": {
+      "bet_amount": 3861725,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 10,
+      "name": "Hikaru EX3",
+      "normal_bettors": 23,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 411790,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Anchovy",
+      "normal_bettors": 6,
+      "win_streak": -3
+    },
+    "sum": 151189067,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
