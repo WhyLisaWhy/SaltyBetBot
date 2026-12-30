@@ -1210317,5 +1210317,113 @@
     "sum": 151335434,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 31204
+    },
+    "date": 1798602643251,
+    "duration": 130200,
+    "left": {
+      "bet_amount": 2046086,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 10,
+      "name": "Belmod",
+      "normal_bettors": 21,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 709336,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Dongdong",
+      "normal_bettors": 8,
+      "win_streak": 1
+    },
+    "sum": 151333329,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 4988
+    },
+    "date": 1798602783255,
+    "duration": 80004,
+    "left": {
+      "bet_amount": 451519,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Sentro EX7",
+      "normal_bettors": 6,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2656384,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 12,
+      "name": "Mvc2 cable",
+      "normal_bettors": 21,
+      "win_streak": 3
+    },
+    "sum": 151302125,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 12195
+    },
+    "date": 1798602933452,
+    "duration": 94001,
+    "left": {
+      "bet_amount": 627208,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Butcher",
+      "normal_bettors": 9,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2921777,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 11,
+      "name": "Bristol-d",
+      "normal_bettors": 22,
+      "win_streak": -1
+    },
+    "sum": 151302972,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 13788
+    },
+    "date": 1798603115751,
+    "duration": 122300,
+    "left": {
+      "bet_amount": 759012,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Syoutokutaisi",
+      "normal_bettors": 9,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1450949,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 7,
+      "name": "Plastic man ex",
+      "normal_bettors": 21,
+      "win_streak": -2
+    },
+    "sum": 151305579,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
