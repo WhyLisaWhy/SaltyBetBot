@@ -1210020,5 +1210020,32 @@
     "sum": 3056,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 6072
+    },
+    "date": 1798596079336,
+    "duration": 271488,
+    "left": {
+      "bet_amount": 476149,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 12,
+      "name": "Billy lee",
+      "normal_bettors": 14,
+      "win_streak": 11
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 383671,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 20,
+      "name": "D4 kirby",
+      "normal_bettors": 35,
+      "win_streak": 4
+    },
+    "sum": 6072,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
