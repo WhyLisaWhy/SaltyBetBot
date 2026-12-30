@@ -1215013,5 +1215013,113 @@
     "sum": 151123842,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 14782
+    },
+    "date": 1798636858472,
+    "duration": 146222,
+    "left": {
+      "bet_amount": 1279461,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 8,
+      "name": "King lion ngbc",
+      "normal_bettors": 17,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 639830,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Ditto EX3",
+      "normal_bettors": 7,
+      "win_streak": 1
+    },
+    "sum": 151107831,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 37316
+    },
+    "date": 1798637018653,
+    "duration": 100201,
+    "left": {
+      "bet_amount": 1250192,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 7,
+      "name": "Eiji EX3",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 671438,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Evil reiji oyama",
+      "normal_bettors": 10,
+      "win_streak": -1
+    },
+    "sum": 151115139,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 7935
+    },
+    "date": 1798637218650,
+    "duration": 146002,
+    "left": {
+      "bet_amount": 1596159,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 8,
+      "name": "Rid hershel",
+      "normal_bettors": 17,
+      "win_streak": 6
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 575787,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Azusa",
+      "normal_bettors": 8,
+      "win_streak": -1
+    },
+    "sum": 151077823,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 35133
+    },
+    "date": 1798637362861,
+    "duration": 90008,
+    "left": {
+      "bet_amount": 1162678,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 7,
+      "name": "Ms.valliere",
+      "normal_bettors": 14,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 603459,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Demitri EX3",
+      "normal_bettors": 11,
+      "win_streak": -1
+    },
+    "sum": 151069888,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
