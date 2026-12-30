@@ -1215985,5 +1215985,113 @@
     "sum": 3394,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1798643267662,
+    "duration": 220205,
+    "left": {
+      "bet_amount": 229186,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 14,
+      "name": "T-h-m-a",
+      "normal_bettors": 24,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 75816,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 2,
+      "name": "Chikyuu dai sinka",
+      "normal_bettors": 10,
+      "win_streak": -1
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 2060
+    },
+    "date": 1798643413653,
+    "duration": 90000,
+    "left": {
+      "bet_amount": 69623,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Akatsuki hm",
+      "normal_bettors": 13,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 263935,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 13,
+      "name": "Ishtar",
+      "normal_bettors": 21,
+      "win_streak": 2
+    },
+    "sum": 2060,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 2600
+    },
+    "date": 1798643603850,
+    "duration": 129996,
+    "left": {
+      "bet_amount": 315004,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 12,
+      "name": "Vebel",
+      "normal_bettors": 25,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 42078,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Accelerator 2",
+      "normal_bettors": 10,
+      "win_streak": 1
+    },
+    "sum": 2600,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1798643788052,
+    "duration": 120201,
+    "left": {
+      "bet_amount": 65173,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Jazu",
+      "normal_bettors": 6,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 358484,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 11,
+      "name": "Faust(ac)",
+      "normal_bettors": 30,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
