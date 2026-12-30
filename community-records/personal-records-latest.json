@@ -1217740,5 +1217740,140 @@
     "sum": 150976054,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 26131
+    },
+    "date": 1798655683467,
+    "duration": 76014,
+    "left": {
+      "bet_amount": 1433555,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 8,
+      "name": "Deluxe cassandra",
+      "normal_bettors": 18,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 468251,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Ryona",
+      "normal_bettors": 12,
+      "win_streak": 3
+    },
+    "sum": 150978101,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 27444
+    },
+    "date": 1798655843652,
+    "duration": 106000,
+    "left": {
+      "bet_amount": 1648576,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 8,
+      "name": "Misaka mikoto EX2",
+      "normal_bettors": 17,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 810896,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Cheddah gief",
+      "normal_bettors": 12,
+      "win_streak": 1
+    },
+    "sum": 150951970,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 27396
+    },
+    "date": 1798655993851,
+    "duration": 90198,
+    "left": {
+      "bet_amount": 714398,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Cream the rabbit",
+      "normal_bettors": 9,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1846660,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 10,
+      "name": "Sigeru",
+      "normal_bettors": 24,
+      "win_streak": -1
+    },
+    "sum": 150965249,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 14231
+    },
+    "date": 1798656163853,
+    "duration": 116001,
+    "left": {
+      "bet_amount": 406261,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Neko&mech_m",
+      "normal_bettors": 8,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3928791,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 14,
+      "name": "Forte.exe",
+      "normal_bettors": 24,
+      "win_streak": 3
+    },
+    "sum": 150937853,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 30520
+    },
+    "date": 1798656384055,
+    "duration": 160001,
+    "left": {
+      "bet_amount": 2202225,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 10,
+      "name": "Puppet master",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 605232,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Joker-p",
+      "normal_bettors": 8,
+      "win_streak": -1
+    },
+    "sum": 150923622,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
