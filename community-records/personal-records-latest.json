@@ -1209939,5 +1209939,86 @@
     "sum": 2541,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1798595327449,
+    "duration": 205999,
+    "left": {
+      "bet_amount": 496227,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 18,
+      "name": "Kanade",
+      "normal_bettors": 39,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 125042,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Rohan kishibe",
+      "normal_bettors": 14,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1798595537644,
+    "duration": 155906,
+    "left": {
+      "bet_amount": 382092,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 16,
+      "name": "Kintaro",
+      "normal_bettors": 29,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 391862,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 12,
+      "name": "Billy lee",
+      "normal_bettors": 18,
+      "win_streak": 10
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 3056
+    },
+    "date": 1798595747887,
+    "duration": 150239,
+    "left": {
+      "bet_amount": 527150,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 19,
+      "name": "D4 kirby",
+      "normal_bettors": 40,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 523241,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 10,
+      "name": "Rohan kishibe",
+      "normal_bettors": 11,
+      "win_streak": 2
+    },
+    "sum": 3056,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
