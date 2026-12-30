@@ -1216255,5 +1216255,32 @@
     "sum": 2721,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 18118
+    },
+    "date": 1798646330052,
+    "duration": 118195,
+    "left": {
+      "bet_amount": 1775234,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Senna vp",
+      "normal_bettors": 14,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 550661,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 7,
+      "name": "Last adult goku",
+      "normal_bettors": 7,
+      "win_streak": -14
+    },
+    "sum": 150869661,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
