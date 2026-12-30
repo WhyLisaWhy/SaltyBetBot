@@ -1209399,5 +1209399,113 @@
     "sum": 151367960,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1230
+    },
+    "date": 1798590806273,
+    "duration": 66220,
+    "left": {
+      "bet_amount": 7195622,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 9,
+      "name": "Foreigner",
+      "normal_bettors": 27,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 406373,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Mimi(mimic)",
+      "normal_bettors": 8,
+      "win_streak": -1
+    },
+    "sum": 151373024,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 36045
+    },
+    "date": 1798590976251,
+    "duration": 110198,
+    "left": {
+      "bet_amount": 768584,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Junichi",
+      "normal_bettors": 12,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1442661,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 10,
+      "name": "Twin nina",
+      "normal_bettors": 21,
+      "win_streak": 7
+    },
+    "sum": 151373094,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 5268
+    },
+    "date": 1798591210453,
+    "duration": 174204,
+    "left": {
+      "bet_amount": 690735,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 6,
+      "name": "R_ed",
+      "normal_bettors": 10,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 940442,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 7,
+      "name": "Requiem giorno(amaai)",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "sum": 151391830,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 850
+    },
+    "date": 1798591336446,
+    "duration": 69992,
+    "left": {
+      "bet_amount": 623984,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Slash",
+      "normal_bettors": 13,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4096351,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 12,
+      "name": "Nero",
+      "normal_bettors": 18,
+      "win_streak": 3
+    },
+    "sum": 151386562,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
