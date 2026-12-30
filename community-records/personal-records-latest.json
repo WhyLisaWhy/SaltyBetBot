@@ -1213906,5 +1213906,113 @@
     "sum": 151248434,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 2006
+    },
+    "date": 1798629606651,
+    "duration": 140001,
+    "left": {
+      "bet_amount": 670063,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Trouble man, part 2",
+      "normal_bettors": 8,
+      "win_streak": -14
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1287153,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 7,
+      "name": "N.natsume",
+      "normal_bettors": 16,
+      "win_streak": -5
+    },
+    "sum": 151249746,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 23567
+    },
+    "date": 1798629806851,
+    "duration": 146198,
+    "left": {
+      "bet_amount": 650279,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 6,
+      "name": "Senel",
+      "normal_bettors": 9,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 790504,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Rodan",
+      "normal_bettors": 8,
+      "win_streak": -1
+    },
+    "sum": 151247740,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 4880
+    },
+    "date": 1798629972852,
+    "duration": 99939,
+    "left": {
+      "bet_amount": 926718,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 6,
+      "name": "General",
+      "normal_bettors": 9,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 553924,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 4,
+      "name": "Notorious b.i.g",
+      "normal_bettors": 9,
+      "win_streak": -2
+    },
+    "sum": 151224173,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1798630213062,
+    "duration": 180009,
+    "left": {
+      "bet_amount": 434410,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Cvtw sol badguy",
+      "normal_bettors": 4,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2696713,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 8,
+      "name": "Broly",
+      "normal_bettors": 13,
+      "win_streak": -1
+    },
+    "sum": 151227075,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
