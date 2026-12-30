@@ -1209507,5 +1209507,113 @@
     "sum": 151386562,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 7564
+    },
+    "date": 1798591540652,
+    "duration": 144201,
+    "left": {
+      "bet_amount": 2313552,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 8,
+      "name": "Aoba EX2",
+      "normal_bettors": 26,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1164345,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 11,
+      "name": "Akuma shogun",
+      "normal_bettors": 10,
+      "win_streak": -4
+    },
+    "sum": 151386692,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 43443
+    },
+    "date": 1798591800858,
+    "duration": 199997,
+    "left": {
+      "bet_amount": 1030490,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Future gohan",
+      "normal_bettors": 16,
+      "win_streak": -12
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1373226,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 9,
+      "name": "Nogami_aoi",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "sum": 151379128,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 4120
+    },
+    "date": 1798592027056,
+    "duration": 164203,
+    "left": {
+      "bet_amount": 2781512,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 12,
+      "name": "Spitfire_m",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 620831,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Kotoe",
+      "normal_bettors": 13,
+      "win_streak": -1
+    },
+    "sum": 151410729,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 28306
+    },
+    "date": 1798592227250,
+    "duration": 144182,
+    "left": {
+      "bet_amount": 1763770,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 11,
+      "name": "Lomias",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 831748,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Samus",
+      "normal_bettors": 13,
+      "win_streak": 2
+    },
+    "sum": 151411648,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
