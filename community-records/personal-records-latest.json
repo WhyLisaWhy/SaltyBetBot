@@ -1213312,5 +1213312,113 @@
     "sum": 151315199,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 19228
+    },
+    "date": 1798626022326,
+    "duration": 92674,
+    "left": {
+      "bet_amount": 648496,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Robinmask",
+      "normal_bettors": 8,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 940540,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 5,
+      "name": "Turn-a",
+      "normal_bettors": 14,
+      "win_streak": -1
+    },
+    "sum": 151310255,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 25190
+    },
+    "date": 1798626181863,
+    "duration": 100005,
+    "left": {
+      "bet_amount": 573087,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Tohru adachi",
+      "normal_bettors": 7,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4022009,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 8,
+      "name": "Suika_pon",
+      "normal_bettors": 19,
+      "win_streak": 1
+    },
+    "sum": 151291027,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 3216
+    },
+    "date": 1798626342052,
+    "duration": 100002,
+    "left": {
+      "bet_amount": 546252,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Robert 98",
+      "normal_bettors": 9,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1969269,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 10,
+      "name": "Yagumo_ex",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "sum": 151294594,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 6068
+    },
+    "date": 1798626522256,
+    "duration": 120203,
+    "left": {
+      "bet_amount": 1842169,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 9,
+      "name": "Mr.ganon",
+      "normal_bettors": 14,
+      "win_streak": 5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 715329,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Renna",
+      "normal_bettors": 11,
+      "win_streak": -5
+    },
+    "sum": 151295485,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
