@@ -1212234,5 +1212234,113 @@
     "sum": 151314112,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 45785
+    },
+    "date": 1798615099148,
+    "duration": 150095,
+    "left": {
+      "bet_amount": 1339741,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 5,
+      "name": "Drdoom",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 640282,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 10,
+      "name": "M.a.d",
+      "normal_bettors": 7,
+      "win_streak": -2
+    },
+    "sum": 151336844,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 21050
+    },
+    "date": 1798615249249,
+    "duration": 90197,
+    "left": {
+      "bet_amount": 850721,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 4,
+      "name": "Cyclops_cota",
+      "normal_bettors": 16,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 763941,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 9,
+      "name": "Axel",
+      "normal_bettors": 9,
+      "win_streak": -2
+    },
+    "sum": 151291059,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 23643
+    },
+    "date": 1798615449449,
+    "duration": 136201,
+    "left": {
+      "bet_amount": 1535810,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 6,
+      "name": "Dark arcueid mk2",
+      "normal_bettors": 21,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 668103,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Broly n",
+      "normal_bettors": 9,
+      "win_streak": -3
+    },
+    "sum": 151309506,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 2468
+    },
+    "date": 1798615663453,
+    "duration": 154001,
+    "left": {
+      "bet_amount": 901072,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Masked rider den-o",
+      "normal_bettors": 9,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1415718,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 8,
+      "name": "Chun li hd",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "sum": 151319636,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
