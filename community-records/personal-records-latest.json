@@ -1209723,5 +1209723,140 @@
     "sum": 5790,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 6813
+    },
+    "date": 1798593514048,
+    "duration": 119998,
+    "left": {
+      "bet_amount": 214776,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 12,
+      "name": "Pacman",
+      "normal_bettors": 29,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 90218,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Adon ca",
+      "normal_bettors": 14,
+      "win_streak": -3
+    },
+    "sum": 6813,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 9587
+    },
+    "date": 1798593724243,
+    "duration": 153874,
+    "left": {
+      "bet_amount": 40674,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Jin CVS",
+      "normal_bettors": 9,
+      "win_streak": -3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 327605,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 18,
+      "name": "Shizuka",
+      "normal_bettors": 38,
+      "win_streak": -1
+    },
+    "sum": 9587,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 10744
+    },
+    "date": 1798593930451,
+    "duration": 146002,
+    "left": {
+      "bet_amount": 71639,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Majin vegeta EX3",
+      "normal_bettors": 10,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 329377,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 15,
+      "name": "D4 kirby",
+      "normal_bettors": 33,
+      "win_streak": 2
+    },
+    "sum": 10744,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 13007
+    },
+    "date": 1798594104657,
+    "duration": 120211,
+    "left": {
+      "bet_amount": 123365,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Kanade",
+      "normal_bettors": 16,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 304070,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 14,
+      "name": "Luigi wins by doing absolutely nothing",
+      "normal_bettors": 31,
+      "win_streak": 9
+    },
+    "sum": 13007,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1798594426851,
+    "duration": 262203,
+    "left": {
+      "bet_amount": 163885,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Rohan kishibe",
+      "normal_bettors": 15,
+      "win_streak": -3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 191394,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 10,
+      "name": "Dr. mashirito",
+      "normal_bettors": 31,
+      "win_streak": 2
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
