@@ -1213015,5 +1213015,59 @@
     "sum": 5339,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 5654
+    },
+    "date": 1798620791650,
+    "duration": 284200,
+    "left": {
+      "bet_amount": 549667,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Tenchu rikimaru",
+      "normal_bettors": 8,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 491334,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 9,
+      "name": "Honoka",
+      "normal_bettors": 28,
+      "win_streak": 3
+    },
+    "sum": 5654,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1798621063851,
+    "duration": 212196,
+    "left": {
+      "bet_amount": 1140265,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 14,
+      "name": "Judas",
+      "normal_bettors": 9,
+      "win_streak": 5
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 88955,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "P3 heroine",
+      "normal_bettors": 24,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
