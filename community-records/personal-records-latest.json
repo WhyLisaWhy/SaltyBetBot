@@ -1212126,5 +1212126,113 @@
     "sum": 151355961,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 27442
+    },
+    "date": 1798614252461,
+    "duration": 136210,
+    "left": {
+      "bet_amount": 468632,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Ando",
+      "normal_bettors": 13,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1463817,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 7,
+      "name": "Hades izanami",
+      "normal_bettors": 10,
+      "win_streak": -3
+    },
+    "sum": 151369522,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 25570
+    },
+    "date": 1798614412450,
+    "duration": 99998,
+    "left": {
+      "bet_amount": 710261,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Zonu",
+      "normal_bettors": 9,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1425501,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 9,
+      "name": "Cap.com",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "sum": 151342080,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 2398
+    },
+    "date": 1798614658846,
+    "duration": 182199,
+    "left": {
+      "bet_amount": 1509315,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Sazabi EX3",
+      "normal_bettors": 6,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1838069,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 7,
+      "name": "Gyan",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "sum": 151316510,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 20509
+    },
+    "date": 1798614892856,
+    "duration": 180005,
+    "left": {
+      "bet_amount": 1101448,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Vexen",
+      "normal_bettors": 9,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 973253,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 5,
+      "name": "Chunli_a",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "sum": 151314112,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
