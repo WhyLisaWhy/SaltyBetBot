@@ -1221817,5 +1221817,113 @@
     "sum": 151287838,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 4751
+    },
+    "date": 1798752020154,
+    "duration": 156203,
+    "left": {
+      "bet_amount": 954783,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Vallah",
+      "normal_bettors": 13,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2068603,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 12,
+      "name": "Woody woodpecker",
+      "normal_bettors": 23,
+      "win_streak": -2
+    },
+    "sum": 151448549,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 35386
+    },
+    "date": 1798752214154,
+    "duration": 133999,
+    "left": {
+      "bet_amount": 1047551,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 7,
+      "name": "Blender",
+      "normal_bettors": 19,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 792243,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Harry EX3",
+      "normal_bettors": 12,
+      "win_streak": -1
+    },
+    "sum": 151443798,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 35806
+    },
+    "date": 1798752420351,
+    "duration": 146190,
+    "left": {
+      "bet_amount": 1758338,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 12,
+      "name": "Mia touma",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 546279,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Sounanda",
+      "normal_bettors": 11,
+      "win_streak": 1
+    },
+    "sum": 151408412,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 31102
+    },
+    "date": 1798752680552,
+    "duration": 200201,
+    "left": {
+      "bet_amount": 927592,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Kishimax EX2",
+      "normal_bettors": 9,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1825087,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 10,
+      "name": "Megaman plus",
+      "normal_bettors": 22,
+      "win_streak": -1
+    },
+    "sum": 151372606,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
