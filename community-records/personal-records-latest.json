@@ -1219657,5 +1219657,59 @@
     "sum": 151272863,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 27469
+    },
+    "date": 1798733955749,
+    "duration": 170201,
+    "left": {
+      "bet_amount": 1183987,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 7,
+      "name": "Terry bongaro",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 773970,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Parsee mb",
+      "normal_bettors": 8,
+      "win_streak": -3
+    },
+    "sum": 151289189,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 29821
+    },
+    "date": 1798734151952,
+    "duration": 136203,
+    "left": {
+      "bet_amount": 1633986,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 9,
+      "name": "Asha",
+      "normal_bettors": 16,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 572485,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Lyzer spinel",
+      "normal_bettors": 10,
+      "win_streak": -1
+    },
+    "sum": 151306739,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
