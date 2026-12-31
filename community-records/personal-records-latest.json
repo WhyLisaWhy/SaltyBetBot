@@ -1219846,5 +1219846,113 @@
     "sum": 151415229,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1798735538951,
+    "duration": 220199,
+    "left": {
+      "bet_amount": 54151,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Shantae",
+      "normal_bettors": 17,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 98192,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 11,
+      "name": "Jack13",
+      "normal_bettors": 23,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 2392
+    },
+    "date": 1798735733152,
+    "duration": 134201,
+    "left": {
+      "bet_amount": 114746,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 8,
+      "name": "Real beavis",
+      "normal_bettors": 24,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 85532,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Alex_a",
+      "normal_bettors": 17,
+      "win_streak": -1
+    },
+    "sum": 2392,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 4139
+    },
+    "date": 1798735939353,
+    "duration": 146203,
+    "left": {
+      "bet_amount": 187118,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 9,
+      "name": "Scorpion umk3",
+      "normal_bettors": 29,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 87707,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Milan flare",
+      "normal_bettors": 14,
+      "win_streak": -3
+    },
+    "sum": 4139,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 6038
+    },
+    "date": 1798736255553,
+    "duration": 256202,
+    "left": {
+      "bet_amount": 189825,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 11,
+      "name": "Tessa",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 140929,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Gouken sf4",
+      "normal_bettors": 23,
+      "win_streak": -14
+    },
+    "sum": 6038,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
