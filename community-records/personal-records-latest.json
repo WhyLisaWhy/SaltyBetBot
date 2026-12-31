@@ -1220089,5 +1220089,113 @@
     "sum": 1550,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 12011
+    },
+    "date": 1798737396358,
+    "duration": 120006,
+    "left": {
+      "bet_amount": 518103,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 10,
+      "name": "Scorpion umk3",
+      "normal_bettors": 27,
+      "win_streak": 5
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 67704,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Gouken sf4",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "sum": 12011,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 13545
+    },
+    "date": 1798737616556,
+    "duration": 160002,
+    "left": {
+      "bet_amount": 535768,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 14,
+      "name": "Bubblun",
+      "normal_bettors": 29,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 36916,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Joe A",
+      "normal_bettors": 11,
+      "win_streak": 1
+    },
+    "sum": 13545,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 14456
+    },
+    "date": 1798737882756,
+    "duration": 210205,
+    "left": {
+      "bet_amount": 365264,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 17,
+      "name": "Aprile",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 286331,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Lion",
+      "normal_bettors": 20,
+      "win_streak": 2
+    },
+    "sum": 14456,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1798738086955,
+    "duration": 143997,
+    "left": {
+      "bet_amount": 480133,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 13,
+      "name": "Jack13",
+      "normal_bettors": 20,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 162372,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 12,
+      "name": "Scorpion umk3",
+      "normal_bettors": 21,
+      "win_streak": 6
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
