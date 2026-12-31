@@ -1221034,5 +1221034,86 @@
     "sum": 151387045,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 24210
+    },
+    "date": 1798746431554,
+    "duration": 120000,
+    "left": {
+      "bet_amount": 598992,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 6,
+      "name": "Accelerator",
+      "normal_bettors": 10,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1102586,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Gengar_type_ghost",
+      "normal_bettors": 17,
+      "win_streak": 1
+    },
+    "sum": 151396379,
+    "tier": "X",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 14604
+    },
+    "date": 1798746705750,
+    "duration": 213992,
+    "left": {
+      "bet_amount": 1286728,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 7,
+      "name": "Hirasaka hatsune-if",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 546009,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Marilyn sue dae jie",
+      "normal_bettors": 6,
+      "win_streak": 1
+    },
+    "sum": 151409249,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 32934
+    },
+    "date": 1798746905953,
+    "duration": 133977,
+    "left": {
+      "bet_amount": 1765728,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 10,
+      "name": "Special edition rock",
+      "normal_bettors": 20,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 517787,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Linne",
+      "normal_bettors": 9,
+      "win_streak": -2
+    },
+    "sum": 151415377,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
