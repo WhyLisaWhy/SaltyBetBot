@@ -1219792,5 +1219792,59 @@
     "sum": 151401689,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 26207
+    },
+    "date": 1798734848344,
+    "duration": 95992,
+    "left": {
+      "bet_amount": 511648,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Joker EX3",
+      "normal_bettors": 8,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1839819,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 9,
+      "name": "Kouyalen",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "sum": 151441436,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 35747
+    },
+    "date": 1798735050356,
+    "duration": 142007,
+    "left": {
+      "bet_amount": 1510936,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Custom experimental boring laggy omk beato",
+      "normal_bettors": 10,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1169620,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 8,
+      "name": "A_nayuki",
+      "normal_bettors": 16,
+      "win_streak": 4
+    },
+    "sum": 151415229,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
