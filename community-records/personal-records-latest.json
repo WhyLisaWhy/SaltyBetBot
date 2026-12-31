@@ -1221547,5 +1221547,113 @@
     "sum": 151305048,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 7324
+    },
+    "date": 1798750162551,
+    "duration": 200163,
+    "left": {
+      "bet_amount": 2745847,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 12,
+      "name": "Kuroyukihime",
+      "normal_bettors": 25,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 456604,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Legion",
+      "normal_bettors": 9,
+      "win_streak": -5
+    },
+    "sum": 151301897,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 25399
+    },
+    "date": 1798750346752,
+    "duration": 114198,
+    "left": {
+      "bet_amount": 914111,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 8,
+      "name": "Servant emiya",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1148822,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Brawl meta knight",
+      "normal_bettors": 12,
+      "win_streak": -2
+    },
+    "sum": 151303112,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 20835
+    },
+    "date": 1798750596953,
+    "duration": 194197,
+    "left": {
+      "bet_amount": 5803748,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 12,
+      "name": "Pikopiko EX3",
+      "normal_bettors": 21,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 487869,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Curadoros",
+      "normal_bettors": 11,
+      "win_streak": 2
+    },
+    "sum": 151277713,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 21746
+    },
+    "date": 1798750756953,
+    "duration": 103998,
+    "left": {
+      "bet_amount": 726363,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Hitosyura EX3",
+      "normal_bettors": 15,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1767050,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 9,
+      "name": "Mr.r",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "sum": 151279459,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
