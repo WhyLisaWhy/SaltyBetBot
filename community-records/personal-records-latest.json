@@ -1220224,5 +1220224,32 @@
     "sum": 2073,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1798738920352,
+    "duration": 390997,
+    "left": {
+      "bet_amount": 711070,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 13,
+      "name": "Jack13",
+      "normal_bettors": 23,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 163273,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 12,
+      "name": "Lion",
+      "normal_bettors": 18,
+      "win_streak": 3
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
