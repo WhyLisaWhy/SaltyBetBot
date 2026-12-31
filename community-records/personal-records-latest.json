@@ -1219090,5 +1219090,113 @@
     "sum": 151288593,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 37955
+    },
+    "date": 1798730500943,
+    "duration": 85996,
+    "left": {
+      "bet_amount": 1644153,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 6,
+      "name": "Arabian moon",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 952055,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 9,
+      "name": "Ultimate warrior",
+      "normal_bettors": 10,
+      "win_streak": -2
+    },
+    "sum": 151287761,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 26430
+    },
+    "date": 1798730685144,
+    "duration": 124200,
+    "left": {
+      "bet_amount": 1615232,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 8,
+      "name": "Sorluska",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 396442,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Bagira_ex",
+      "normal_bettors": 8,
+      "win_streak": 1
+    },
+    "sum": 151350795,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 10502
+    },
+    "date": 1798730847143,
+    "duration": 102002,
+    "left": {
+      "bet_amount": 378753,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Grievous",
+      "normal_bettors": 9,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3159601,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 8,
+      "name": "Keiji",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "sum": 151324365,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 29061
+    },
+    "date": 1798730987342,
+    "duration": 75998,
+    "left": {
+      "bet_amount": 2293162,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 7,
+      "name": "Koryu fu man",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 466523,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Rashou mon",
+      "normal_bettors": 9,
+      "win_streak": -6
+    },
+    "sum": 151325620,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
