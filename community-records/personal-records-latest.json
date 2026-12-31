@@ -1220764,5 +1220764,113 @@
     "sum": 151447502,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 35100
+    },
+    "date": 1798744722152,
+    "duration": 124000,
+    "left": {
+      "bet_amount": 1812311,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 9,
+      "name": "Machinegun unit",
+      "normal_bettors": 19,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 497611,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Jill ex",
+      "normal_bettors": 10,
+      "win_streak": 1
+    },
+    "sum": 151423011,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 21648
+    },
+    "date": 1798744864346,
+    "duration": 80199,
+    "left": {
+      "bet_amount": 1138265,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 7,
+      "name": "Renna",
+      "normal_bettors": 19,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 645492,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Geese howard EX2",
+      "normal_bettors": 10,
+      "win_streak": 1
+    },
+    "sum": 151432466,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 10310
+    },
+    "date": 1798745014554,
+    "duration": 90207,
+    "left": {
+      "bet_amount": 779005,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Trigger",
+      "normal_bettors": 9,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2133322,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 10,
+      "name": "Waka moto man",
+      "normal_bettors": 21,
+      "win_streak": 9
+    },
+    "sum": 151410818,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 20903
+    },
+    "date": 1798745188555,
+    "duration": 120002,
+    "left": {
+      "bet_amount": 2372144,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 9,
+      "name": "Dq5-daughter",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 355651,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Cracker jack",
+      "normal_bettors": 10,
+      "win_streak": -1
+    },
+    "sum": 151414565,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
