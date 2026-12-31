@@ -1222330,5 +1222330,113 @@
     "sum": 151404794,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 27627
+    },
+    "date": 1798755620956,
+    "duration": 136203,
+    "left": {
+      "bet_amount": 597926,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Bloodia",
+      "normal_bettors": 10,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2432355,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 13,
+      "name": "Kenny",
+      "normal_bettors": 31,
+      "win_streak": 1
+    },
+    "sum": 151466876,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 23311
+    },
+    "date": 1798755771155,
+    "duration": 90201,
+    "left": {
+      "bet_amount": 1571731,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 7,
+      "name": "Sachiel type-l",
+      "normal_bettors": 23,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 759567,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Abigail",
+      "normal_bettors": 15,
+      "win_streak": 1
+    },
+    "sum": 151574299,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 19088
+    },
+    "date": 1798755915157,
+    "duration": 90002,
+    "left": {
+      "bet_amount": 1031351,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 6,
+      "name": "Luffy's rose",
+      "normal_bettors": 25,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 805373,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Miko sd",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "sum": 151550988,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 28582
+    },
+    "date": 1798756061359,
+    "duration": 90205,
+    "left": {
+      "bet_amount": 2685290,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 10,
+      "name": "Akaneko EX6",
+      "normal_bettors": 28,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1236497,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Roll MVC",
+      "normal_bettors": 15,
+      "win_streak": 1
+    },
+    "sum": 151531900,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
