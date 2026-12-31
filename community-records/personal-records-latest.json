@@ -1222762,5 +1222762,113 @@
     "sum": 151568732,
     "tier": "P",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 17775
+    },
+    "date": 1798758138954,
+    "duration": 124001,
+    "left": {
+      "bet_amount": 913359,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Human kazuya",
+      "normal_bettors": 11,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2704030,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 13,
+      "name": "Stardust utsuho",
+      "normal_bettors": 28,
+      "win_streak": -2
+    },
+    "sum": 151568830,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 40079
+    },
+    "date": 1798758309155,
+    "duration": 110202,
+    "left": {
+      "bet_amount": 1443024,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 9,
+      "name": "Storm-owl",
+      "normal_bettors": 10,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1311514,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 9,
+      "name": "Reika kitakami",
+      "normal_bettors": 26,
+      "win_streak": -2
+    },
+    "sum": 151551055,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 25852
+    },
+    "date": 1798758479359,
+    "duration": 104208,
+    "left": {
+      "bet_amount": 766271,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Shin akuma dd",
+      "normal_bettors": 17,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1865854,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 12,
+      "name": "Fragrant310",
+      "normal_bettors": 22,
+      "win_streak": -5
+    },
+    "sum": 151510976,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 8001
+    },
+    "date": 1798758765555,
+    "duration": 226201,
+    "left": {
+      "bet_amount": 1325181,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 10,
+      "name": "Mvc meep!?",
+      "normal_bettors": 12,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1771458,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 8,
+      "name": "K9999-kofm",
+      "normal_bettors": 27,
+      "win_streak": 6
+    },
+    "sum": 151521448,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
