@@ -1230822,5 +1230822,113 @@
     "sum": 151674388,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 29753
+    },
+    "date": 1798825820759,
+    "duration": 144204,
+    "left": {
+      "bet_amount": 1369007,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 9,
+      "name": "Thomas the tanky engine",
+      "normal_bettors": 15,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1856324,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 11,
+      "name": "Trouble man",
+      "normal_bettors": 13,
+      "win_streak": -14
+    },
+    "sum": 151675928,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 23261
+    },
+    "date": 1798826040752,
+    "duration": 159998,
+    "left": {
+      "bet_amount": 1493214,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 10,
+      "name": "Grievous",
+      "normal_bettors": 13,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 957211,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Super gotenks",
+      "normal_bettors": 13,
+      "win_streak": -5
+    },
+    "sum": 151646175,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 4486
+    },
+    "date": 1798826210952,
+    "duration": 109997,
+    "left": {
+      "bet_amount": 3020096,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 10,
+      "name": "Benson",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 521834,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 7,
+      "name": "Caesar",
+      "normal_bettors": 7,
+      "win_streak": 1
+    },
+    "sum": 151660858,
+    "tier": "P",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 21777
+    },
+    "date": 1798826443155,
+    "duration": 170201,
+    "left": {
+      "bet_amount": 999768,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 11,
+      "name": "Monkey.d.luffy",
+      "normal_bettors": 12,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2543862,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Kfm",
+      "normal_bettors": 18,
+      "win_streak": -1
+    },
+    "sum": 151656372,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
