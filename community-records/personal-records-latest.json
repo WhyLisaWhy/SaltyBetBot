@@ -1229364,5 +1229364,140 @@
     "sum": 151586565,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 17388
+    },
+    "date": 1798816607352,
+    "duration": 126197,
+    "left": {
+      "bet_amount": 685809,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 8,
+      "name": "Kotetsu",
+      "normal_bettors": 15,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 891513,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 6,
+      "name": "Reptile EX2",
+      "normal_bettors": 13,
+      "win_streak": -1
+    },
+    "sum": 151596690,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 2088
+    },
+    "date": 1798816781561,
+    "duration": 120206,
+    "left": {
+      "bet_amount": 3797596,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 12,
+      "name": "Aussie kano",
+      "normal_bettors": 23,
+      "win_streak": 9
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 581613,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Diglett",
+      "normal_bettors": 10,
+      "win_streak": -1
+    },
+    "sum": 151618735,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 34014
+    },
+    "date": 1798816947555,
+    "duration": 105992,
+    "left": {
+      "bet_amount": 513416,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Ronove",
+      "normal_bettors": 9,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1459051,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 9,
+      "name": "Ryu XIII",
+      "normal_bettors": 23,
+      "win_streak": -1
+    },
+    "sum": 151616647,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 21883
+    },
+    "date": 1798817111756,
+    "duration": 110000,
+    "left": {
+      "bet_amount": 746697,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 3,
+      "name": "Rario",
+      "normal_bettors": 12,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1504955,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 10,
+      "name": "Carnage MMV",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "sum": 151582633,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 2363
+    },
+    "date": 1798817231757,
+    "duration": 60005,
+    "left": {
+      "bet_amount": 699412,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Judgment EX3",
+      "normal_bettors": 4,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 7464578,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 14,
+      "name": "Aka-saber",
+      "normal_bettors": 26,
+      "win_streak": 1
+    },
+    "sum": 151593335,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
