@@ -1231659,5 +1231659,86 @@
     "sum": 151680362,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 28941
+    },
+    "date": 1798831138951,
+    "duration": 69996,
+    "left": {
+      "bet_amount": 3441943,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 13,
+      "name": "Strike freedom nitori",
+      "normal_bettors": 19,
+      "win_streak": 4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 392241,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Kaen",
+      "normal_bettors": 5,
+      "win_streak": 3
+    },
+    "sum": 151684746,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 27600
+    },
+    "date": 1798831294953,
+    "duration": 95998,
+    "left": {
+      "bet_amount": 1228625,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Darkman",
+      "normal_bettors": 6,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3083047,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 13,
+      "name": "Tewi?",
+      "normal_bettors": 20,
+      "win_streak": 9
+    },
+    "sum": 151688017,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 22302
+    },
+    "date": 1798831575352,
+    "duration": 220399,
+    "left": {
+      "bet_amount": 971695,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 9,
+      "name": "Holhorse asb",
+      "normal_bettors": 12,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1847732,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 10,
+      "name": "Electro recharged",
+      "normal_bettors": 14,
+      "win_streak": 2
+    },
+    "sum": 151698919,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
