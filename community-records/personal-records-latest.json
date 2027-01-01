@@ -1227301,5 +1227301,105 @@
     "sum": 9833,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": "None",
+    "date": 1798799805954,
+    "duration": 140202,
+    "left": {
+      "bet_amount": 815412,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Peter griffin",
+      "normal_bettors": 10,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1543422,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 9,
+      "name": "Usapi-",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "sum": 9833,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": "None",
+    "date": 1798799956156,
+    "duration": 90205,
+    "left": {
+      "bet_amount": 659403,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Shenlong",
+      "normal_bettors": 11,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 769338,
+      "ignored_bettors": 14,
+      "illuminati_bettors": 5,
+      "name": "King EX3",
+      "normal_bettors": 11,
+      "win_streak": 3
+    },
+    "sum": 9833,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": "None",
+    "date": 1798800136151,
+    "duration": 125999,
+    "left": {
+      "bet_amount": 636678,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Princess silver",
+      "normal_bettors": 10,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1622731,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 12,
+      "name": "Crocodile sir",
+      "normal_bettors": 14,
+      "win_streak": -1
+    },
+    "sum": 9833,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": "None",
+    "date": 1798800320353,
+    "duration": 124000,
+    "left": {
+      "bet_amount": 320793,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Kanae EX3",
+      "normal_bettors": 9,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2984734,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 12,
+      "name": "Chipp",
+      "normal_bettors": 21,
+      "win_streak": 1
+    },
+    "sum": 9833,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
