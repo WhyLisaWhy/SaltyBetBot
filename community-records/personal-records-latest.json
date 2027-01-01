@@ -1224193,5 +1224193,86 @@
     "sum": 151626453,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 3036
+    },
+    "date": 1798773649353,
+    "duration": 206200,
+    "left": {
+      "bet_amount": 4429946,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 13,
+      "name": "Sf2 guile",
+      "normal_bettors": 30,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 838388,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Mtguile",
+      "normal_bettors": 9,
+      "win_streak": 1
+    },
+    "sum": 151626454,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 7016
+    },
+    "date": 1798773979554,
+    "duration": 270203,
+    "left": {
+      "bet_amount": 934112,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "True saber",
+      "normal_bettors": 13,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2380606,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 12,
+      "name": "Zero nightmare",
+      "normal_bettors": 26,
+      "win_streak": 4
+    },
+    "sum": 151627029,
+    "tier": "X",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 18126
+    },
+    "date": 1798774169750,
+    "duration": 128196,
+    "left": {
+      "bet_amount": 1014447,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Andromeda shun",
+      "normal_bettors": 9,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1872177,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 11,
+      "name": "Akari kamigishi EX3",
+      "normal_bettors": 30,
+      "win_streak": -1
+    },
+    "sum": 151620013,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
