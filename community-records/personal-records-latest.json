@@ -1227626,5 +1227626,130 @@
     "sum": 9833,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": "None",
+    "date": 1798802239752,
+    "duration": 85999,
+    "left": {
+      "bet_amount": 258463,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 1,
+      "name": "Youhei 1p",
+      "normal_bettors": 6,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 6319820,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 15,
+      "name": "Spera",
+      "normal_bettors": 26,
+      "win_streak": 10
+    },
+    "sum": 9833,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": "None",
+    "date": 1798802433953,
+    "duration": 139999,
+    "left": {
+      "bet_amount": 262701,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 1,
+      "name": "Joker EX3",
+      "normal_bettors": 8,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2506749,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 13,
+      "name": "Shar-makai EX3",
+      "normal_bettors": 18,
+      "win_streak": -1
+    },
+    "sum": 9833,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": "None",
+    "date": 1798802574156,
+    "duration": 84000,
+    "left": {
+      "bet_amount": 2729779,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 13,
+      "name": "Z-akuma EX",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 545822,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Seth ex",
+      "normal_bettors": 11,
+      "win_streak": -1
+    },
+    "sum": 9833,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": "None",
+    "date": 1798802784352,
+    "duration": 154198,
+    "left": {
+      "bet_amount": 2361846,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 12,
+      "name": "No.6 inazuma",
+      "normal_bettors": 21,
+      "win_streak": 5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 333572,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Momimomi",
+      "normal_bettors": 6,
+      "win_streak": -3
+    },
+    "sum": 9833,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": "None",
+    "date": 1798802904361,
+    "duration": 60008,
+    "left": {
+      "bet_amount": 3457493,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 12,
+      "name": "Flan-b",
+      "normal_bettors": 21,
+      "win_streak": 7
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 360914,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Chaos hiryu",
+      "normal_bettors": 9,
+      "win_streak": -2
+    },
+    "sum": 9833,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
