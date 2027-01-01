@@ -1226081,5 +1226081,86 @@
     "sum": 2696,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1798787069953,
+    "duration": 230201,
+    "left": {
+      "bet_amount": 437157,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 11,
+      "name": "Maoh",
+      "normal_bettors": 35,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 149323,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Mahvel ryu",
+      "normal_bettors": 11,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 2078
+    },
+    "date": 1798787356157,
+    "duration": 216206,
+    "left": {
+      "bet_amount": 204445,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Asamiya saki x",
+      "normal_bettors": 14,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 379876,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 13,
+      "name": "Rei EX",
+      "normal_bettors": 35,
+      "win_streak": 2
+    },
+    "sum": 2078,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1798787506351,
+    "duration": 90200,
+    "left": {
+      "bet_amount": 256959,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Shaia hishizaki",
+      "normal_bettors": 12,
+      "win_streak": -7
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 241120,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 15,
+      "name": "Igniz 2001",
+      "normal_bettors": 39,
+      "win_streak": 2
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
