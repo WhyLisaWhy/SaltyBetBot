@@ -1225759,5 +1225759,113 @@
     "sum": 151555739,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 17242
+    },
+    "date": 1798784315753,
+    "duration": 159999,
+    "left": {
+      "bet_amount": 1805583,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 12,
+      "name": "Blender",
+      "normal_bettors": 20,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 699792,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Ghiaccio",
+      "normal_bettors": 12,
+      "win_streak": 1
+    },
+    "sum": 151571274,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 7099
+    },
+    "date": 1798784525974,
+    "duration": 150222,
+    "left": {
+      "bet_amount": 973764,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 7,
+      "name": "Julius belmont",
+      "normal_bettors": 13,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2331212,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 12,
+      "name": "Meld-ac",
+      "normal_bettors": 19,
+      "win_streak": 1
+    },
+    "sum": 151614692,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 5588
+    },
+    "date": 1798784796154,
+    "duration": 214199,
+    "left": {
+      "bet_amount": 848499,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 8,
+      "name": "Darkwing duck EX",
+      "normal_bettors": 18,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1862861,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 6,
+      "name": "Fou-lu",
+      "normal_bettors": 10,
+      "win_streak": -1
+    },
+    "sum": 151607593,
+    "tier": "P",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 3190
+    },
+    "date": 1798784966352,
+    "duration": 110200,
+    "left": {
+      "bet_amount": 1989946,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 11,
+      "name": "Dark super sonic",
+      "normal_bettors": 16,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1076699,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 6,
+      "name": "Sylveon_var1",
+      "normal_bettors": 18,
+      "win_streak": 2
+    },
+    "sum": 151602005,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
