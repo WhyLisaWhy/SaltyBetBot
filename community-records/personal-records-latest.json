@@ -1225973,5 +1225973,113 @@
     "sum": 1550,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1798786129154,
+    "duration": 156003,
+    "left": {
+      "bet_amount": 213788,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Sarashina",
+      "normal_bettors": 17,
+      "win_streak": -8
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 576535,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 11,
+      "name": "Wild iori",
+      "normal_bettors": 31,
+      "win_streak": -1
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 2124
+    },
+    "date": 1798786313355,
+    "duration": 124003,
+    "left": {
+      "bet_amount": 710647,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 12,
+      "name": "Labyrinth",
+      "normal_bettors": 34,
+      "win_streak": -4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 129303,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Rosa - deep crimson vixen",
+      "normal_bettors": 10,
+      "win_streak": 1
+    },
+    "sum": 2124,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 2510
+    },
+    "date": 1798786453552,
+    "duration": 84199,
+    "left": {
+      "bet_amount": 824095,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 12,
+      "name": "Sniper joe",
+      "normal_bettors": 36,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 61052,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Saint kyo",
+      "normal_bettors": 10,
+      "win_streak": -3
+    },
+    "sum": 2510,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 2696
+    },
+    "date": 1798786779751,
+    "duration": 266198,
+    "left": {
+      "bet_amount": 63391,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Nokia 3310",
+      "normal_bettors": 23,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 858667,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 11,
+      "name": "Simonkin2019",
+      "normal_bettors": 31,
+      "win_streak": -1
+    },
+    "sum": 2696,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
