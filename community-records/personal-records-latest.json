@@ -1232334,5 +1232334,32 @@
     "sum": 62267,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 58255
+    },
+    "date": 1798836657555,
+    "duration": 228405,
+    "left": {
+      "bet_amount": 437406,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 17,
+      "name": "Ray mcdogall",
+      "normal_bettors": 23,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 463407,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 13,
+      "name": "Medicine melancholy",
+      "normal_bettors": 24,
+      "win_streak": 4
+    },
+    "sum": 66873,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
