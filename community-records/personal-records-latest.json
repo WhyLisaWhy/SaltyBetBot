@@ -1228959,5 +1228959,113 @@
     "sum": 3718,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 4859
+    },
+    "date": 1798812133757,
+    "duration": 153926,
+    "left": {
+      "bet_amount": 45516,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Carol",
+      "normal_bettors": 9,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 233924,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 12,
+      "name": "Karate kenji dhq",
+      "normal_bettors": 30,
+      "win_streak": -1
+    },
+    "sum": 4859,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 5786
+    },
+    "date": 1798812339954,
+    "duration": 146200,
+    "left": {
+      "bet_amount": 211248,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 10,
+      "name": "Lowtiergod's urien",
+      "normal_bettors": 29,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 108770,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Evil reiji oyama",
+      "normal_bettors": 10,
+      "win_streak": -2
+    },
+    "sum": 5786,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1798812506152,
+    "duration": 106196,
+    "left": {
+      "bet_amount": 59170,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Moses maddigan",
+      "normal_bettors": 11,
+      "win_streak": -2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 331302,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 11,
+      "name": "Akainu sakazuki",
+      "normal_bettors": 32,
+      "win_streak": -1
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1826
+    },
+    "date": 1798812750355,
+    "duration": 194202,
+    "left": {
+      "bet_amount": 127878,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Inverno",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 211521,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Lyzer",
+      "normal_bettors": 19,
+      "win_streak": -2
+    },
+    "sum": 1826,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
