@@ -1230930,5 +1230930,113 @@
     "sum": 151656372,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 5618
+    },
+    "date": 1798826653352,
+    "duration": 156200,
+    "left": {
+      "bet_amount": 1271464,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 9,
+      "name": "Mettaton",
+      "normal_bettors": 14,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1368372,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 10,
+      "name": "Sakura svc chaos",
+      "normal_bettors": 11,
+      "win_streak": 1
+    },
+    "sum": 151710602,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 36449
+    },
+    "date": 1798826903552,
+    "duration": 190178,
+    "left": {
+      "bet_amount": 2570105,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 9,
+      "name": "Konata EX",
+      "normal_bettors": 19,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1242785,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 10,
+      "name": "Noel vermillion",
+      "normal_bettors": 7,
+      "win_streak": -6
+    },
+    "sum": 151716622,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 17709
+    },
+    "date": 1798827047755,
+    "duration": 94204,
+    "left": {
+      "bet_amount": 2546669,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 11,
+      "name": "Suparfcmeirin ver.1.15",
+      "normal_bettors": 21,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 570215,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Chinese doge",
+      "normal_bettors": 7,
+      "win_streak": 1
+    },
+    "sum": 151680173,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 31567
+    },
+    "date": 1798827233750,
+    "duration": 125995,
+    "left": {
+      "bet_amount": 791290,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Naruto kun hr",
+      "normal_bettors": 13,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1785758,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 12,
+      "name": "Taskmaster",
+      "normal_bettors": 13,
+      "win_streak": -2
+    },
+    "sum": 151756882,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
