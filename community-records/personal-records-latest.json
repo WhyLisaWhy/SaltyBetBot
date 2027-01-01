@@ -1223194,5 +1223194,86 @@
     "sum": 3616,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1798761859951,
+    "duration": 110202,
+    "left": {
+      "bet_amount": 542427,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 13,
+      "name": "Ouyang feng",
+      "normal_bettors": 33,
+      "win_streak": 6
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 101716,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 11,
+      "name": "Vp frey",
+      "normal_bettors": 21,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 1840
+    },
+    "date": 1798762086152,
+    "duration": 166203,
+    "left": {
+      "bet_amount": 533830,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 18,
+      "name": "Jack-hamma ex",
+      "normal_bettors": 34,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 110738,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 9,
+      "name": "Kim 98",
+      "normal_bettors": 15,
+      "win_streak": 3
+    },
+    "sum": 1840,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 2221
+    },
+    "date": 1798762286352,
+    "duration": 146199,
+    "left": {
+      "bet_amount": 549018,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 14,
+      "name": "Garmraid",
+      "normal_bettors": 27,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 103350,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 10,
+      "name": "Ouyang feng",
+      "normal_bettors": 23,
+      "win_streak": 7
+    },
+    "sum": 2221,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
