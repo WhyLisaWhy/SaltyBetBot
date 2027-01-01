@@ -1233171,5 +1233171,113 @@
     "sum": 151735504,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 8331
+    },
+    "date": 1798842904147,
+    "duration": 89993,
+    "left": {
+      "bet_amount": 1382250,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Shigen EX3",
+      "normal_bettors": 12,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1035137,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 8,
+      "name": "Billy kane rb2",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "sum": 151748382,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 23729
+    },
+    "date": 1798843074352,
+    "duration": 110005,
+    "left": {
+      "bet_amount": 997769,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Corpse",
+      "normal_bettors": 11,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 996015,
+      "ignored_bettors": 14,
+      "illuminati_bettors": 6,
+      "name": "Matoi ryuko",
+      "normal_bettors": 16,
+      "win_streak": -3
+    },
+    "sum": 151740051,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 22343
+    },
+    "date": 1798843308554,
+    "duration": 174200,
+    "left": {
+      "bet_amount": 1334478,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 8,
+      "name": "Majic-pot",
+      "normal_bettors": 13,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1745625,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Catwoman EX",
+      "normal_bettors": 14,
+      "win_streak": 1
+    },
+    "sum": 151716322,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 32556
+    },
+    "date": 1798843498753,
+    "duration": 130197,
+    "left": {
+      "bet_amount": 584460,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 7,
+      "name": "Ositi",
+      "normal_bettors": 6,
+      "win_streak": 7
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1447817,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 9,
+      "name": "Jumping jackal",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "sum": 151745068,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
