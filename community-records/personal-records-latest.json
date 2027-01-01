@@ -1228851,5 +1228851,113 @@
     "sum": 9833,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1798811269163,
+    "duration": 166211,
+    "left": {
+      "bet_amount": 34601,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 4,
+      "name": "Masked rider 555_z",
+      "normal_bettors": 9,
+      "win_streak": -4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 120279,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 14,
+      "name": "Super-8",
+      "normal_bettors": 30,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1991
+    },
+    "date": 1798811513357,
+    "duration": 184199,
+    "left": {
+      "bet_amount": 45511,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Ami bf",
+      "normal_bettors": 10,
+      "win_streak": -13
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 133364,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 11,
+      "name": "Di gi charat",
+      "normal_bettors": 29,
+      "win_streak": 1
+    },
+    "sum": 1991,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 2661
+    },
+    "date": 1798811733555,
+    "duration": 160198,
+    "left": {
+      "bet_amount": 160734,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 13,
+      "name": "Darinku",
+      "normal_bettors": 28,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 64855,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Ash crimson",
+      "normal_bettors": 14,
+      "win_streak": -3
+    },
+    "sum": 2661,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 3718
+    },
+    "date": 1798811923552,
+    "duration": 129995,
+    "left": {
+      "bet_amount": 187412,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 11,
+      "name": "Senator",
+      "normal_bettors": 34,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 58612,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Rizot",
+      "normal_bettors": 10,
+      "win_streak": -3
+    },
+    "sum": 3718,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
