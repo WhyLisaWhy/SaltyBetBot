@@ -1230093,5 +1230093,113 @@
     "sum": 151680152,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 26653
+    },
+    "date": 1798821445151,
+    "duration": 186197,
+    "left": {
+      "bet_amount": 698566,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 7,
+      "name": "Green lantern js",
+      "normal_bettors": 11,
+      "win_streak": -5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2132451,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 9,
+      "name": "Spider-man",
+      "normal_bettors": 15,
+      "win_streak": -2
+    },
+    "sum": 151683341,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 29607
+    },
+    "date": 1798821599360,
+    "duration": 94204,
+    "left": {
+      "bet_amount": 567766,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Morgiana EX2",
+      "normal_bettors": 6,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2186119,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 9,
+      "name": "Junichi",
+      "normal_bettors": 22,
+      "win_streak": -2
+    },
+    "sum": 151656688,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 21913
+    },
+    "date": 1798821789554,
+    "duration": 130193,
+    "left": {
+      "bet_amount": 396308,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Kubikiri basara EX",
+      "normal_bettors": 7,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2376581,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 11,
+      "name": "Overdose superman",
+      "normal_bettors": 22,
+      "win_streak": -1
+    },
+    "sum": 151765037,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 3866
+    },
+    "date": 1798821979556,
+    "duration": 134008,
+    "left": {
+      "bet_amount": 1734215,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 10,
+      "name": "Maoh-lavos",
+      "normal_bettors": 17,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 595884,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Eve justice",
+      "normal_bettors": 10,
+      "win_streak": -2
+    },
+    "sum": 151768658,
+    "tier": "X",
+    "winner": "Left"
   }
 ]
