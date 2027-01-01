@@ -1232361,5 +1232361,113 @@
     "sum": 66873,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 51898
+    },
+    "date": 1798837720002,
+    "duration": 196052,
+    "left": {
+      "bet_amount": 1247865,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Master barnes",
+      "normal_bettors": 11,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2702707,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 10,
+      "name": "Tyrant t-002",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "sum": 151654628,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 22026
+    },
+    "date": 1798837910152,
+    "duration": 129998,
+    "left": {
+      "bet_amount": 1035539,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Adler-a",
+      "normal_bettors": 13,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2767199,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 14,
+      "name": "Ikemen",
+      "normal_bettors": 15,
+      "win_streak": -3
+    },
+    "sum": 151678139,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 10406
+    },
+    "date": 1798838046354,
+    "duration": 75989,
+    "left": {
+      "bet_amount": 4427713,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 15,
+      "name": "Cursehead",
+      "normal_bettors": 25,
+      "win_streak": 4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 4474055,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "King koopa",
+      "normal_bettors": 7,
+      "win_streak": 1
+    },
+    "sum": 151656113,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 3567
+    },
+    "date": 1798838240565,
+    "duration": 134213,
+    "left": {
+      "bet_amount": 1720613,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Tongpoo",
+      "normal_bettors": 9,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3925316,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 18,
+      "name": "Cool choi",
+      "normal_bettors": 21,
+      "win_streak": -1
+    },
+    "sum": 151666604,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
