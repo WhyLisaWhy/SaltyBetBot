@@ -1228301,5 +1228301,105 @@
     "sum": 9833,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": "None",
+    "date": 1798806821554,
+    "duration": 70003,
+    "left": {
+      "bet_amount": 1535656,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 8,
+      "name": "Youhei",
+      "normal_bettors": 14,
+      "win_streak": 16
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 865033,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Mindcrasher",
+      "normal_bettors": 8,
+      "win_streak": 3
+    },
+    "sum": 9833,
+    "tier": "X",
+    "winner": "Left"
+  },
+  {
+    "bet": "None",
+    "date": 1798806971755,
+    "duration": 96201,
+    "left": {
+      "bet_amount": 2112492,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 8,
+      "name": "Remilia scarlet",
+      "normal_bettors": 21,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 457559,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Senel",
+      "normal_bettors": 7,
+      "win_streak": 1
+    },
+    "sum": 9833,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": "None",
+    "date": 1798807145752,
+    "duration": 113996,
+    "left": {
+      "bet_amount": 2162565,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 11,
+      "name": "Rindou",
+      "normal_bettors": 18,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 780360,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Matarael",
+      "normal_bettors": 10,
+      "win_streak": -5
+    },
+    "sum": 9833,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": "None",
+    "date": 1798807371954,
+    "duration": 164198,
+    "left": {
+      "bet_amount": 1281690,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Juri han qyc",
+      "normal_bettors": 12,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1582768,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 10,
+      "name": "Zero Marrow",
+      "normal_bettors": 15,
+      "win_streak": -2
+    },
+    "sum": 9833,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
