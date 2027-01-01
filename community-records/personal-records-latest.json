@@ -1224409,5 +1224409,86 @@
     "sum": 151635748,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 2163
+    },
+    "date": 1798775256550,
+    "duration": 145918,
+    "left": {
+      "bet_amount": 755681,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 5,
+      "name": "Nyaonyao",
+      "normal_bettors": 15,
+      "win_streak": 0
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 5070980,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 12,
+      "name": "Zarbom",
+      "normal_bettors": 19,
+      "win_streak": 1
+    },
+    "sum": 151645083,
+    "tier": "P",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1798775610953,
+    "duration": 120199,
+    "left": {
+      "bet_amount": 582303,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 6,
+      "name": "Cyber akuma mvc",
+      "normal_bettors": 17,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1695277,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 7,
+      "name": "Dio di musca",
+      "normal_bettors": 17,
+      "win_streak": 3
+    },
+    "sum": 151645406,
+    "tier": "P",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 34875
+    },
+    "date": 1798775817155,
+    "duration": 146202,
+    "left": {
+      "bet_amount": 1059394,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Kotonoha katsura",
+      "normal_bettors": 18,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1497697,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 8,
+      "name": "Harman",
+      "normal_bettors": 18,
+      "win_streak": -4
+    },
+    "sum": 151645409,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
