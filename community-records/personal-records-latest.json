@@ -1229256,5 +1229256,113 @@
     "sum": 1550,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 10859
+    },
+    "date": 1798815980754,
+    "duration": 110000,
+    "left": {
+      "bet_amount": 2815211,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 10,
+      "name": "Mokou fujiwara",
+      "normal_bettors": 19,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 547945,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Super queen beryl p",
+      "normal_bettors": 6,
+      "win_streak": 1
+    },
+    "sum": 151610984,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 23877
+    },
+    "date": 1798816076951,
+    "duration": 35994,
+    "left": {
+      "bet_amount": 720878,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Creeper",
+      "normal_bettors": 14,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 12124587,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 11,
+      "name": "Jotaro kujo (part 4)",
+      "normal_bettors": 15,
+      "win_streak": -3
+    },
+    "sum": 151613090,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 27942
+    },
+    "date": 1798816251155,
+    "duration": 110195,
+    "left": {
+      "bet_amount": 1851071,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 10,
+      "name": "Violent gunter",
+      "normal_bettors": 16,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 605304,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Human kazuya",
+      "normal_bettors": 9,
+      "win_streak": -3
+    },
+    "sum": 151614507,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 24712
+    },
+    "date": 1798816427155,
+    "duration": 115999,
+    "left": {
+      "bet_amount": 1878555,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 11,
+      "name": "Mvc3 alice buster",
+      "normal_bettors": 24,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 779757,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Jean grey",
+      "normal_bettors": 9,
+      "win_streak": -1
+    },
+    "sum": 151586565,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
