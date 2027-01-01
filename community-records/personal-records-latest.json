@@ -1232145,5 +1232145,86 @@
     "sum": 2813,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 3277
+    },
+    "date": 1798834865754,
+    "duration": 206002,
+    "left": {
+      "bet_amount": 295657,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 14,
+      "name": "Michael max ff1",
+      "normal_bettors": 30,
+      "win_streak": -1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 146894,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Uppercut",
+      "normal_bettors": 13,
+      "win_streak": 1
+    },
+    "sum": 3277,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 4888
+    },
+    "date": 1798835099951,
+    "duration": 179994,
+    "left": {
+      "bet_amount": 318336,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 14,
+      "name": "Billy 2 moons",
+      "normal_bettors": 23,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 190448,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Akari ichijo",
+      "normal_bettors": 23,
+      "win_streak": 1
+    },
+    "sum": 4888,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 12854
+    },
+    "date": 1798835296157,
+    "duration": 134174,
+    "left": {
+      "bet_amount": 169569,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 13,
+      "name": "Ray mcdogall",
+      "normal_bettors": 29,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 391770,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Psychotic ryu",
+      "normal_bettors": 18,
+      "win_streak": 1
+    },
+    "sum": 12854,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
