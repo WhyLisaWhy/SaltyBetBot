@@ -1223545,5 +1223545,113 @@
     "sum": 151705298,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 20110
+    },
+    "date": 1798769131753,
+    "duration": 85997,
+    "left": {
+      "bet_amount": 3179168,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 11,
+      "name": "Spiral mvc2",
+      "normal_bettors": 26,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 882098,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Heidiorn",
+      "normal_bettors": 10,
+      "win_streak": -2
+    },
+    "sum": 151717241,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 26061
+    },
+    "date": 1798769265752,
+    "duration": 73999,
+    "left": {
+      "bet_amount": 992261,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 8,
+      "name": "Made multi",
+      "normal_bettors": 10,
+      "win_streak": -6
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1405824,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 7,
+      "name": "Ringo aomori",
+      "normal_bettors": 23,
+      "win_streak": 5
+    },
+    "sum": 151722786,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 37559
+    },
+    "date": 1798769421947,
+    "duration": 93995,
+    "left": {
+      "bet_amount": 891200,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Chloe valens",
+      "normal_bettors": 12,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1845282,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 11,
+      "name": "Maoko",
+      "normal_bettors": 24,
+      "win_streak": -2
+    },
+    "sum": 151758764,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 35426
+    },
+    "date": 1798769582150,
+    "duration": 104197,
+    "left": {
+      "bet_amount": 1720689,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 9,
+      "name": "Kabal mkt",
+      "normal_bettors": 22,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 835922,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Phoenix_connexion",
+      "normal_bettors": 11,
+      "win_streak": 3
+    },
+    "sum": 151721205,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
