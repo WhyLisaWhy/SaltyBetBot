@@ -1232226,5 +1232226,113 @@
     "sum": 12854,
     "tier": "A",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 40460
+    },
+    "date": 1798835636353,
+    "duration": 280199,
+    "left": {
+      "bet_amount": 92506,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Rouga(coh)",
+      "normal_bettors": 11,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 462462,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 13,
+      "name": "Dragon EX3",
+      "normal_bettors": 31,
+      "win_streak": 1
+    },
+    "sum": 40460,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 47903
+    },
+    "date": 1798835846554,
+    "duration": 149998,
+    "left": {
+      "bet_amount": 643887,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 18,
+      "name": "Medicine melancholy",
+      "normal_bettors": 36,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 80478,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 10,
+      "name": "Michael max ff1",
+      "normal_bettors": 8,
+      "win_streak": 1
+    },
+    "sum": 47903,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 53476
+    },
+    "date": 1798836036754,
+    "duration": 134001,
+    "left": {
+      "bet_amount": 94933,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Akari ichijo",
+      "normal_bettors": 19,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 524019,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 17,
+      "name": "Ray mcdogall",
+      "normal_bettors": 29,
+      "win_streak": 3
+    },
+    "sum": 53476,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 59620
+    },
+    "date": 1798836372951,
+    "duration": 276197,
+    "left": {
+      "bet_amount": 56364,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Dragon EX3",
+      "normal_bettors": 12,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 670054,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 23,
+      "name": "Medicine melancholy",
+      "normal_bettors": 34,
+      "win_streak": 4
+    },
+    "sum": 62267,
+    "tier": "A",
+    "winner": "Right"
   }
 ]
