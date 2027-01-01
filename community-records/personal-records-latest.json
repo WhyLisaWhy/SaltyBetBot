@@ -1223275,5 +1223275,32 @@
     "sum": 2221,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 13772
+    },
+    "date": 1798762562356,
+    "duration": 222006,
+    "left": {
+      "bet_amount": 280657,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 13,
+      "name": "Jack-hamma ex",
+      "normal_bettors": 29,
+      "win_streak": 3
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 459900,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Ouyang feng",
+      "normal_bettors": 20,
+      "win_streak": 7
+    },
+    "sum": 13772,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
