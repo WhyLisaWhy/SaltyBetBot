@@ -1229229,5 +1229229,32 @@
     "sum": 1810,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1798814763367,
+    "duration": 415812,
+    "left": {
+      "bet_amount": 487726,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 16,
+      "name": "Darinku",
+      "normal_bettors": 22,
+      "win_streak": 5
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 289686,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 10,
+      "name": "Akainu sakazuki",
+      "normal_bettors": 14,
+      "win_streak": 2
+    },
+    "sum": 1550,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
