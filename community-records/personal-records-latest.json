@@ -1229796,5 +1229796,113 @@
     "sum": 151539391,
     "tier": "P",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 26251
+    },
+    "date": 1798819405554,
+    "duration": 140200,
+    "left": {
+      "bet_amount": 2443994,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 13,
+      "name": "Bellyache",
+      "normal_bettors": 19,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 539866,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Vexen",
+      "normal_bettors": 8,
+      "win_streak": -3
+    },
+    "sum": 151539633,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 21772
+    },
+    "date": 1798819565761,
+    "duration": 100208,
+    "left": {
+      "bet_amount": 2949709,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 10,
+      "name": "Pop",
+      "normal_bettors": 24,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 431327,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Amakusa",
+      "normal_bettors": 7,
+      "win_streak": -4
+    },
+    "sum": 151652962,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 23188
+    },
+    "date": 1798819815953,
+    "duration": 190199,
+    "left": {
+      "bet_amount": 363353,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 3,
+      "name": "Ice climbers",
+      "normal_bettors": 7,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3441069,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 15,
+      "name": "Arietta",
+      "normal_bettors": 25,
+      "win_streak": 5
+    },
+    "sum": 151656123,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 17399
+    },
+    "date": 1798819951955,
+    "duration": 80004,
+    "left": {
+      "bet_amount": 3396204,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 13,
+      "name": "Shiki_sv",
+      "normal_bettors": 20,
+      "win_streak": 18
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 438856,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Adelheid 2003",
+      "normal_bettors": 9,
+      "win_streak": -1
+    },
+    "sum": 151632935,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
