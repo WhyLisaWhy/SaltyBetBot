@@ -1231200,5 +1231200,113 @@
     "sum": 151757114,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1
+    },
+    "date": 1798828294754,
+    "duration": 74205,
+    "left": {
+      "bet_amount": 579361,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Grandmaster miyako",
+      "normal_bettors": 10,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 7242641,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 11,
+      "name": "Misaka dbfc",
+      "normal_bettors": 21,
+      "win_streak": 1
+    },
+    "sum": 151732217,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 14716
+    },
+    "date": 1798828460754,
+    "duration": 106004,
+    "left": {
+      "bet_amount": 735046,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Tatami",
+      "normal_bettors": 7,
+      "win_streak": -3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3385606,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 15,
+      "name": "Youko",
+      "normal_bettors": 23,
+      "win_streak": -6
+    },
+    "sum": 151732218,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1835
+    },
+    "date": 1798828680955,
+    "duration": 166199,
+    "left": {
+      "bet_amount": 4070473,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 6,
+      "name": "Green lantern",
+      "normal_bettors": 15,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1032178,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 9,
+      "name": "E Ryu",
+      "normal_bettors": 10,
+      "win_streak": -5
+    },
+    "sum": 151735400,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 20945
+    },
+    "date": 1798828891155,
+    "duration": 146203,
+    "left": {
+      "bet_amount": 1846121,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 11,
+      "name": "Margaretha_solin",
+      "normal_bettors": 18,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 902902,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "A'",
+      "normal_bettors": 7,
+      "win_streak": -1
+    },
+    "sum": 151735866,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
