@@ -1236141,5 +1236141,113 @@
     "sum": 151767895,
     "tier": "S",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 17986
+    },
+    "date": 1798867197348,
+    "duration": 75996,
+    "left": {
+      "bet_amount": 1002358,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 6,
+      "name": "Yami_miko EX",
+      "normal_bettors": 20,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1307924,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 11,
+      "name": "Dhaos RD",
+      "normal_bettors": 12,
+      "win_streak": 4
+    },
+    "sum": 151755566,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 24614
+    },
+    "date": 1798867327552,
+    "duration": 70000,
+    "left": {
+      "bet_amount": 1311610,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 11,
+      "name": "More Evil Ryu",
+      "normal_bettors": 14,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1356606,
+      "ignored_bettors": 13,
+      "illuminati_bettors": 8,
+      "name": "Mion",
+      "normal_bettors": 20,
+      "win_streak": 2
+    },
+    "sum": 151737580,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 50377
+    },
+    "date": 1798867587754,
+    "duration": 206201,
+    "left": {
+      "bet_amount": 1072886,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Ice climbers",
+      "normal_bettors": 21,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3111264,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 14,
+      "name": "K' dempsey",
+      "normal_bettors": 19,
+      "win_streak": 1
+    },
+    "sum": 151712966,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 16351
+    },
+    "date": 1798867791953,
+    "duration": 140186,
+    "left": {
+      "bet_amount": 942165,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Evil karin",
+      "normal_bettors": 12,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3318068,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 11,
+      "name": "Silversamurai mvc2",
+      "normal_bettors": 29,
+      "win_streak": -1
+    },
+    "sum": 151852503,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
