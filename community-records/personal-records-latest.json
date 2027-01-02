@@ -1235007,5 +1235007,113 @@
     "sum": 151791412,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 6298
+    },
+    "date": 1798854571555,
+    "duration": 103937,
+    "left": {
+      "bet_amount": 14010087,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 11,
+      "name": "Temjin 747j",
+      "normal_bettors": 9,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 37625978,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 14,
+      "name": "Omega red mvc2",
+      "normal_bettors": 29,
+      "win_streak": -1
+    },
+    "sum": 151768116,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 15186
+    },
+    "date": 1798854744954,
+    "duration": 107385,
+    "left": {
+      "bet_amount": 2237966,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 9,
+      "name": "Blizzard EX3",
+      "normal_bettors": 17,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3298424,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 15,
+      "name": "Cco",
+      "normal_bettors": 27,
+      "win_streak": -1
+    },
+    "sum": 151770461,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1798855177951,
+    "duration": 159997,
+    "left": {
+      "bet_amount": 45591,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Einsatz",
+      "normal_bettors": 12,
+      "win_streak": -11
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 196588,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 25,
+      "name": "God rugal",
+      "normal_bettors": 41,
+      "win_streak": -3
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1798855372165,
+    "duration": 134015,
+    "left": {
+      "bet_amount": 113401,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Broadway",
+      "normal_bettors": 17,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 234094,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 23,
+      "name": "T-h-m-a",
+      "normal_bettors": 37,
+      "win_streak": -1
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Right"
   }
 ]
