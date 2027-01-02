@@ -1238787,5 +1238787,113 @@
     "sum": 151518390,
     "tier": "B",
     "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 2361
+    },
+    "date": 1798886836954,
+    "duration": 69999,
+    "left": {
+      "bet_amount": 1410718,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 6,
+      "name": "Rubber soul",
+      "normal_bettors": 12,
+      "win_streak": 7
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1385444,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 8,
+      "name": "Garner",
+      "normal_bettors": 12,
+      "win_streak": 5
+    },
+    "sum": 151518645,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 8037
+    },
+    "date": 1798887093151,
+    "duration": 196195,
+    "left": {
+      "bet_amount": 611014,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Mysterious heroine x",
+      "normal_bettors": 8,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2452441,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 13,
+      "name": "Miyuki_k",
+      "normal_bettors": 16,
+      "win_streak": 5
+    },
+    "sum": 151516284,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 17830
+    },
+    "date": 1798887269354,
+    "duration": 116198,
+    "left": {
+      "bet_amount": 2146515,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Vanguard zero",
+      "normal_bettors": 11,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1128366,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 8,
+      "name": "Sniper joe",
+      "normal_bettors": 13,
+      "win_streak": 5
+    },
+    "sum": 151518280,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 1224
+    },
+    "date": 1798887519549,
+    "duration": 190191,
+    "left": {
+      "bet_amount": 1010450,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 4,
+      "name": "Doparmin",
+      "normal_bettors": 12,
+      "win_streak": -12
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1387093,
+      "ignored_bettors": 4,
+      "illuminati_bettors": 11,
+      "name": "Donpatch-mvc",
+      "normal_bettors": 11,
+      "win_streak": -2
+    },
+    "sum": 151527576,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
