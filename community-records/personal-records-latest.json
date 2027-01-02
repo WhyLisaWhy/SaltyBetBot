@@ -1238895,5 +1238895,86 @@
     "sum": 151527576,
     "tier": "B",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 481
+    },
+    "date": 1798887683762,
+    "duration": 110209,
+    "left": {
+      "bet_amount": 416746,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 3,
+      "name": "Oro",
+      "normal_bettors": 5,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3382571,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 12,
+      "name": "Jubei",
+      "normal_bettors": 20,
+      "win_streak": -1
+    },
+    "sum": 151528467,
+    "tier": "B",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 21093
+    },
+    "date": 1798887833750,
+    "duration": 89999,
+    "left": {
+      "bet_amount": 1064091,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 10,
+      "name": "Kanako ohta",
+      "normal_bettors": 10,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 701840,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 4,
+      "name": "Precure",
+      "normal_bettors": 12,
+      "win_streak": 1
+    },
+    "sum": 151528527,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 25067
+    },
+    "date": 1798888069953,
+    "duration": 176200,
+    "left": {
+      "bet_amount": 422855,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "O. warrior",
+      "normal_bettors": 8,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2023272,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 11,
+      "name": "Sean sf3",
+      "normal_bettors": 17,
+      "win_streak": -4
+    },
+    "sum": 151507434,
+    "tier": "B",
+    "winner": "Right"
   }
 ]
