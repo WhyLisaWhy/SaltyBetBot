@@ -1234737,5 +1234737,113 @@
     "sum": 151674485,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 36715
+    },
+    "date": 1798852868154,
+    "duration": 69988,
+    "left": {
+      "bet_amount": 1059843,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 13,
+      "name": "Puss in boots",
+      "normal_bettors": 16,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1196253,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Oserotto",
+      "normal_bettors": 17,
+      "win_streak": -3
+    },
+    "sum": 151764178,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 11376
+    },
+    "date": 1798853064354,
+    "duration": 134195,
+    "left": {
+      "bet_amount": 521309,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Yuyuko",
+      "normal_bettors": 12,
+      "win_streak": -4
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2867067,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 15,
+      "name": "Tio&megumi",
+      "normal_bettors": 23,
+      "win_streak": 2
+    },
+    "sum": 151804231,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 29362
+    },
+    "date": 1798853200553,
+    "duration": 76199,
+    "left": {
+      "bet_amount": 475404,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 5,
+      "name": "Yoma komatsu",
+      "normal_bettors": 12,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3194154,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 12,
+      "name": "Junpei iori",
+      "normal_bettors": 25,
+      "win_streak": 1
+    },
+    "sum": 151806292,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 9709
+    },
+    "date": 1798853374552,
+    "duration": 109999,
+    "left": {
+      "bet_amount": 33525739,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 17,
+      "name": "Goku-hell",
+      "normal_bettors": 25,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 21364602,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Aselia",
+      "normal_bettors": 9,
+      "win_streak": -1
+    },
+    "sum": 151776930,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
