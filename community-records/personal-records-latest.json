@@ -1235466,5 +1235466,86 @@
     "sum": 7213,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 23539
+    },
+    "date": 1798863096152,
+    "duration": 136202,
+    "left": {
+      "bet_amount": 874514,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Bloo xiii EX7",
+      "normal_bettors": 11,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1485741,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 11,
+      "name": "Asamiya saki x",
+      "normal_bettors": 22,
+      "win_streak": -1
+    },
+    "sum": 151756833,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 20164
+    },
+    "date": 1798863240351,
+    "duration": 90201,
+    "left": {
+      "bet_amount": 3071658,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 14,
+      "name": "Rogue",
+      "normal_bettors": 21,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 553907,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Jon talbain",
+      "normal_bettors": 11,
+      "win_streak": -3
+    },
+    "sum": 151733294,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 25439
+    },
+    "date": 1798863390359,
+    "duration": 90009,
+    "left": {
+      "bet_amount": 1951652,
+      "ignored_bettors": 7,
+      "illuminati_bettors": 12,
+      "name": "Ryumaou",
+      "normal_bettors": 15,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 540855,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Sion_wrestling",
+      "normal_bettors": 16,
+      "win_streak": -3
+    },
+    "sum": 151736907,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
