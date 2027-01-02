@@ -1238571,5 +1238571,113 @@
     "sum": 5146,
     "tier": "X",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1
+    },
+    "date": 1798885185754,
+    "duration": 96200,
+    "left": {
+      "bet_amount": 1675128,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 7,
+      "name": "Shermie bc",
+      "normal_bettors": 11,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 680708,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Filea EX3",
+      "normal_bettors": 11,
+      "win_streak": -5
+    },
+    "sum": 151526298,
+    "tier": "A",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 3252
+    },
+    "date": 1798885335755,
+    "duration": 86002,
+    "left": {
+      "bet_amount": 1889203,
+      "ignored_bettors": 12,
+      "illuminati_bettors": 8,
+      "name": "Ted broiler",
+      "normal_bettors": 16,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 642137,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Es",
+      "normal_bettors": 8,
+      "win_streak": -2
+    },
+    "sum": 151526299,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 24960
+    },
+    "date": 1798885549989,
+    "duration": 154234,
+    "left": {
+      "bet_amount": 1538747,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 7,
+      "name": "Devilbat-schilt",
+      "normal_bettors": 14,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 807878,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 9,
+      "name": "Sannomiya_shiho",
+      "normal_bettors": 10,
+      "win_streak": -1
+    },
+    "sum": 151527403,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Right": 24541
+    },
+    "date": 1798885740153,
+    "duration": 130198,
+    "left": {
+      "bet_amount": 868847,
+      "ignored_bettors": 9,
+      "illuminati_bettors": 9,
+      "name": "Nukesaku EX2",
+      "normal_bettors": 9,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1103774,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 5,
+      "name": "Pazuzu",
+      "normal_bettors": 12,
+      "win_streak": 2
+    },
+    "sum": 151502443,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
