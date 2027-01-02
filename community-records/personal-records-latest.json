@@ -1238382,5 +1238382,86 @@
     "sum": 2208,
     "tier": "X",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 2848
+    },
+    "date": 1798882591553,
+    "duration": 226200,
+    "left": {
+      "bet_amount": 465210,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 15,
+      "name": "I wanna be the ryu",
+      "normal_bettors": 37,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 19878,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 2,
+      "name": "Leopaldon",
+      "normal_bettors": 4,
+      "win_streak": 2
+    },
+    "sum": 2848,
+    "tier": "X",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 2969
+    },
+    "date": 1798882705754,
+    "duration": 53999,
+    "left": {
+      "bet_amount": 365425,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 12,
+      "name": "President rugal",
+      "normal_bettors": 29,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 45624,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 4,
+      "name": "Mushroom dad",
+      "normal_bettors": 10,
+      "win_streak": 1
+    },
+    "sum": 2969,
+    "tier": "X",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 1550
+    },
+    "date": 1798882881752,
+    "duration": 115997,
+    "left": {
+      "bet_amount": 250851,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 16,
+      "name": "Grand master krauser",
+      "normal_bettors": 11,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 274758,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 10,
+      "name": "Anubis chaka",
+      "normal_bettors": 31,
+      "win_streak": 3
+    },
+    "sum": 1550,
+    "tier": "X",
+    "winner": "Right"
   }
 ]
