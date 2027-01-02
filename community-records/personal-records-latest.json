@@ -1235304,5 +1235304,140 @@
     "sum": 3110,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 4181
+    },
+    "date": 1798857111552,
+    "duration": 110200,
+    "left": {
+      "bet_amount": 454251,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 14,
+      "name": "Garou terry",
+      "normal_bettors": 28,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 110340,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 11,
+      "name": "Corrupted shinnok",
+      "normal_bettors": 21,
+      "win_streak": 2
+    },
+    "sum": 4181,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 1550
+    },
+    "date": 1798857315754,
+    "duration": 140199,
+    "left": {
+      "bet_amount": 167627,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "C_krizalid",
+      "normal_bettors": 10,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 460896,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 19,
+      "name": "Nightmare geese",
+      "normal_bettors": 41,
+      "win_streak": 1
+    },
+    "sum": 1550,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 2112
+    },
+    "date": 1798857485755,
+    "duration": 114002,
+    "left": {
+      "bet_amount": 487405,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 22,
+      "name": "Eltnum srt",
+      "normal_bettors": 33,
+      "win_streak": 1
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 181971,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 12,
+      "name": "Matou kariya",
+      "normal_bettors": 16,
+      "win_streak": 2
+    },
+    "sum": 2112,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 2898
+    },
+    "date": 1798857725961,
+    "duration": 180010,
+    "left": {
+      "bet_amount": 393879,
+      "ignored_bettors": 3,
+      "illuminati_bettors": 21,
+      "name": "T-h-m-a",
+      "normal_bettors": 26,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 368330,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 14,
+      "name": "Corrupted shinnok",
+      "normal_bettors": 26,
+      "win_streak": 3
+    },
+    "sum": 2898,
+    "tier": "S",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 5589
+    },
+    "date": 1798857912175,
+    "duration": 120010,
+    "left": {
+      "bet_amount": 515989,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 16,
+      "name": "Nightmare geese",
+      "normal_bettors": 30,
+      "win_streak": 2
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 151536,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 13,
+      "name": "Eltnum srt",
+      "normal_bettors": 18,
+      "win_streak": 2
+    },
+    "sum": 5589,
+    "tier": "S",
+    "winner": "Left"
   }
 ]
