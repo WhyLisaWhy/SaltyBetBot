@@ -1238544,5 +1238544,32 @@
     "sum": 2307,
     "tier": "X",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 5146
+    },
+    "date": 1798884179753,
+    "duration": 347203,
+    "left": {
+      "bet_amount": 491834,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 22,
+      "name": "I wanna be the ryu",
+      "normal_bettors": 30,
+      "win_streak": 4
+    },
+    "mode": "Tournament",
+    "right": {
+      "bet_amount": 343117,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 8,
+      "name": "Gyaos",
+      "normal_bettors": 9,
+      "win_streak": 4
+    },
+    "sum": 5146,
+    "tier": "X",
+    "winner": "Right"
   }
 ]
