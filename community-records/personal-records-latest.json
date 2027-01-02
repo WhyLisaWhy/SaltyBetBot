@@ -1237383,5 +1237383,113 @@
     "sum": 151686225,
     "tier": "A",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 31315
+    },
+    "date": 1798875219753,
+    "duration": 80000,
+    "left": {
+      "bet_amount": 795115,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 6,
+      "name": "Hero m",
+      "normal_bettors": 10,
+      "win_streak": -2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1933822,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 11,
+      "name": "Balrog EX4",
+      "normal_bettors": 20,
+      "win_streak": 3
+    },
+    "sum": 151647199,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 24360
+    },
+    "date": 1798875409955,
+    "duration": 136203,
+    "left": {
+      "bet_amount": 2148681,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 14,
+      "name": "Doctor strange",
+      "normal_bettors": 15,
+      "win_streak": 1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 848102,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 5,
+      "name": "Hasshie",
+      "normal_bettors": 10,
+      "win_streak": -4
+    },
+    "sum": 151659870,
+    "tier": "B",
+    "winner": "Left"
+  },
+  {
+    "bet": {
+      "Left": 14405
+    },
+    "date": 1798875543965,
+    "duration": 80013,
+    "left": {
+      "bet_amount": 761069,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 7,
+      "name": "Polnareff (part 5)",
+      "normal_bettors": 11,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2091549,
+      "ignored_bettors": 8,
+      "illuminati_bettors": 12,
+      "name": "Ohaou",
+      "normal_bettors": 17,
+      "win_streak": -2
+    },
+    "sum": 151669378,
+    "tier": "A",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 7390
+    },
+    "date": 1798875720153,
+    "duration": 116192,
+    "left": {
+      "bet_amount": 4354454,
+      "ignored_bettors": 5,
+      "illuminati_bettors": 15,
+      "name": "Nanaya_reaver",
+      "normal_bettors": 17,
+      "win_streak": -1
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 563537,
+      "ignored_bettors": 1,
+      "illuminati_bettors": 6,
+      "name": "Rethi",
+      "normal_bettors": 13,
+      "win_streak": 1
+    },
+    "sum": 151654973,
+    "tier": "A",
+    "winner": "Left"
   }
 ]
