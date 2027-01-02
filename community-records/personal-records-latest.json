@@ -1238085,5 +1238085,86 @@
     "sum": 151596420,
     "tier": "S",
     "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 35091
+    },
+    "date": 1798879721354,
+    "duration": 120201,
+    "left": {
+      "bet_amount": 697344,
+      "ignored_bettors": 2,
+      "illuminati_bettors": 5,
+      "name": "Bousou oni-chiduru K",
+      "normal_bettors": 9,
+      "win_streak": 2
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 3635221,
+      "ignored_bettors": 10,
+      "illuminati_bettors": 12,
+      "name": "Dies irae",
+      "normal_bettors": 14,
+      "win_streak": 6
+    },
+    "sum": 151576756,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Left": 22668
+    },
+    "date": 1798879847352,
+    "duration": 65998,
+    "left": {
+      "bet_amount": 2110747,
+      "ignored_bettors": 6,
+      "illuminati_bettors": 11,
+      "name": "Vergil umvc3",
+      "normal_bettors": 18,
+      "win_streak": 3
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 1974563,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 10,
+      "name": "F-4 phantom",
+      "normal_bettors": 10,
+      "win_streak": 5
+    },
+    "sum": 151541665,
+    "tier": "S",
+    "winner": "Right"
+  },
+  {
+    "bet": {
+      "Right": 5111
+    },
+    "date": 1798880034553,
+    "duration": 132998,
+    "left": {
+      "bet_amount": 1016854,
+      "ignored_bettors": 0,
+      "illuminati_bettors": 7,
+      "name": "Akito",
+      "normal_bettors": 8,
+      "win_streak": -5
+    },
+    "mode": "Matchmaking",
+    "right": {
+      "bet_amount": 2426007,
+      "ignored_bettors": 11,
+      "illuminati_bettors": 13,
+      "name": "Zangoose",
+      "normal_bettors": 19,
+      "win_streak": 1
+    },
+    "sum": 151518997,
+    "tier": "B",
+    "winner": "Left"
   }
 ]
